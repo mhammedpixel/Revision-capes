@@ -82,6 +82,61 @@ window.AUDIO = {
    "titre": "Chapitre 8. Bilan du cinquième siècle",
    "duree": "2 min",
    "fichier": "h1-08.mp3"
+  },
+  {
+   "titre": "Chapitre 9. L'hégémonie de Sparte, de la victoire à la paix d'Antalcidas",
+   "duree": "2 min",
+   "fichier": "h1-09.mp3"
+  },
+  {
+   "titre": "Chapitre 10. La fin de l'hégémonie spartiate, de la paix d'Antalcidas à Leuctres",
+   "duree": "2 min",
+   "fichier": "h1-10.mp3"
+  },
+  {
+   "titre": "Chapitre 11. L'hégémonie de Thèbes",
+   "duree": "2 min",
+   "fichier": "h1-11.mp3"
+  },
+  {
+   "titre": "Chapitre 12. L'ascension de Philippe de Macédoine",
+   "duree": "2 min",
+   "fichier": "h1-12.mp3"
+  },
+  {
+   "titre": "Chapitre 13. L'établissement de la domination macédonienne en Grèce",
+   "duree": "2 min",
+   "fichier": "h1-13.mp3"
+  },
+  {
+   "titre": "Chapitre 14. La conquête de l'Orient par Alexandre",
+   "duree": "2 min",
+   "fichier": "h1-14.mp3"
+  },
+  {
+   "titre": "Chapitre 15. La Grèce d'Occident au quatrième siècle",
+   "duree": "2 min",
+   "fichier": "h1-15.mp3"
+  },
+  {
+   "titre": "Chapitre 16. Sociétés et économies en Grèce au quatrième siècle",
+   "duree": "3 min",
+   "fichier": "h1-16.mp3"
+  },
+  {
+   "titre": "Chapitre 17. Institutions et vie politique au quatrième siècle",
+   "duree": "3 min",
+   "fichier": "h1-17.mp3"
+  },
+  {
+   "titre": "Chapitre 18. Réflexion politique, monarchie et formes au-delà de la cité",
+   "duree": "2 min",
+   "fichier": "h1-18.mp3"
+  },
+  {
+   "titre": "Chapitre 19. Religion et culture grecques au quatrième siècle",
+   "duree": "3 min",
+   "fichier": "h1-19.mp3"
   }
  ],
  "h2": [
