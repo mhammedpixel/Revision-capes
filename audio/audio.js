@@ -37,6 +37,88 @@ window.AUDIO = {
    "fichier": "g3-06.mp3"
   }
  ],
+ "h5": [
+  {
+   "titre": "Introduction. Penser la Renaissance, de 1453 à 1559",
+   "duree": "2 min",
+   "fichier": "h5-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. Une religion flamboyante et le désir de réforme",
+   "duree": "3 min",
+   "fichier": "h5-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. Le projet humaniste",
+   "duree": "3 min",
+   "fichier": "h5-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. L'imprimé, une révolution ?",
+   "duree": "4 min",
+   "fichier": "h5-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. Langue, lettres et arts de la Renaissance",
+   "duree": "4 min",
+   "fichier": "h5-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. Pourquoi la Réforme ?",
+   "duree": "3 min",
+   "fichier": "h5-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. Luther et la Réforme allemande",
+   "duree": "4 min",
+   "fichier": "h5-06.mp3"
+  },
+  {
+   "titre": "Chapitre 7. Calvin et l'expansion de la Réforme en Europe",
+   "duree": "4 min",
+   "fichier": "h5-07.mp3"
+  },
+  {
+   "titre": "Chapitre 8. La Réforme française, de 1520 à 1559",
+   "duree": "3 min",
+   "fichier": "h5-08.mp3"
+  },
+  {
+   "titre": "Chapitre 9. Religion et pouvoir des princes : l'Empire, l'Angleterre et la réception de Trente",
+   "duree": "4 min",
+   "fichier": "h5-09.mp3"
+  },
+  {
+   "titre": "Chapitre 10. Contre-Réforme et conflits religieux en France",
+   "duree": "4 min",
+   "fichier": "h5-10.mp3"
+  },
+  {
+   "titre": "Chapitre 11. Débats d'historiens sur la Réforme",
+   "duree": "4 min",
+   "fichier": "h5-11.mp3"
+  },
+  {
+   "titre": "Chapitre 12. Le désenclavement du monde et la conquête de l'Amérique",
+   "duree": "3 min",
+   "fichier": "h5-12.mp3"
+  },
+  {
+   "titre": "Chapitre 13. L'empire portugais d'Asie",
+   "duree": "3 min",
+   "fichier": "h5-13.mp3"
+  },
+  {
+   "titre": "Chapitre 14. Les compagnies des Indes au dix-septième siècle",
+   "duree": "3 min",
+   "fichier": "h5-14.mp3"
+  },
+  {
+   "titre": "Chapitre 15. Français, Anglais et Hollandais en Amérique du Nord",
+   "duree": "3 min",
+   "fichier": "h5-15.mp3"
+  }
+ ],
  "h6": [
   {
    "titre": "Introduction. Penser l'Europe des Lumières et la Révolution",
