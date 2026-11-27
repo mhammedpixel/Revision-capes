@@ -37,6 +37,88 @@ window.AUDIO = {
    "fichier": "g3-06.mp3"
   }
  ],
+ "h6": [
+  {
+   "titre": "Introduction. Penser l'Europe des Lumières et la Révolution",
+   "duree": "4 min",
+   "fichier": "h6-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. République des Lettres, académies et bonne société",
+   "duree": "4 min",
+   "fichier": "h6-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. Un espace de circulation : presse, livres, lettres et voyages",
+   "duree": "4 min",
+   "fichier": "h6-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. L'Europe des francs-maçons",
+   "duree": "3 min",
+   "fichier": "h6-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. Unité et divisions de l'Europe des Lumières",
+   "duree": "3 min",
+   "fichier": "h6-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. La crise de l'Ancien Régime, de 1787 à 1789",
+   "duree": "4 min",
+   "fichier": "h6-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. 1789 et la monarchie constitutionnelle, de 1789 à 1792",
+   "duree": "4 min",
+   "fichier": "h6-06.mp3"
+  },
+  {
+   "titre": "Chapitre 7. La République, la guerre et la Terreur, de 1792 à 1795",
+   "duree": "5 min",
+   "fichier": "h6-07.mp3"
+  },
+  {
+   "titre": "Chapitre 8. Le Directoire, de 1795 à 1799 : une République des propriétaires",
+   "duree": "4 min",
+   "fichier": "h6-08.mp3"
+  },
+  {
+   "titre": "Chapitre 9. Le Consulat, de 1799 à 1804 : terminer la Révolution",
+   "duree": "4 min",
+   "fichier": "h6-09.mp3"
+  },
+  {
+   "titre": "Chapitre 10. L'Empire, de 1804 à 1815 : société, Europe et chute",
+   "duree": "4 min",
+   "fichier": "h6-10.mp3"
+  },
+  {
+   "titre": "Chapitre 11. L'économie et la société : propriété, assignats, guerre économique",
+   "duree": "4 min",
+   "fichier": "h6-11.mp3"
+  },
+  {
+   "titre": "Chapitre 12. La Révolution, les cultes et les contre-révolutions",
+   "duree": "4 min",
+   "fichier": "h6-12.mp3"
+  },
+  {
+   "titre": "Chapitre 13. La France, l'Europe et les colonies : guerres, frontières, esclavage",
+   "duree": "4 min",
+   "fichier": "h6-13.mp3"
+  },
+  {
+   "titre": "Chapitre 14. L'omniprésence de la guerre, de 1792 à 1815",
+   "duree": "5 min",
+   "fichier": "h6-14.mp3"
+  },
+  {
+   "titre": "Chapitre 15. Débats et historiographie : femmes, Terreur, interprétations",
+   "duree": "5 min",
+   "fichier": "h6-15.mp3"
+  }
+ ],
  "h7": [
   {
    "titre": "Introduction : penser le siècle, de 1815 à 1914",
