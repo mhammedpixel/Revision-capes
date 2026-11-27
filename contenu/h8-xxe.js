@@ -16,7 +16,7 @@ L.push({
         "Pour Pautet, les années **1912-1946** peuvent être pensées comme un tout : des **guerres balkaniques** (1912-1913), prélude à la Grande Guerre, aux **procès de Tokyo** (1946). Certains historiens parlent d’une **« guerre de Trente Ans »** (l’expression est employée par Ernst Nolte, auteur par ailleurs très contesté) et Churchill, Trotski ou Jünger parlaient déjà d’une **« guerre civile européenne »**."
       ],
       points: [
-        "**Bornes possibles** : 1914-1991 (Hobsbawm) ; 1912-1946 (Pautet, pour le cycle des guerres) ; 1917-1991 (cycle soviétique) ; 1945-1990 (décolonisations, crise, mondialisation, cours de M. Embarech).",
+        "**Bornes possibles** : 1914-1991 (Hobsbawm) ; 1912-1946 (Pautet, pour le cycle des guerres) ; 1917-1991 (cycle soviétique) ; 1945-1990 (décolonisations, crise, mondialisation, notes de cours).",
         "Au CAPES, **les bornes se justifient toujours** dans l’introduction : dire pourquoi elles s’imposent et ce qu’elles laissent de côté."
       ]
     },
@@ -1502,7 +1502,7 @@ const X = [
         "**c. Sékou Touré devant le général de Gaulle, Conakry, 25 août 1958** : « Nous préférons la pauvreté dans la liberté à la richesse dans l’esclavage. »",
         "**d. Référendum du 28 septembre 1958 en Guinée** : non 95,22 % des suffrages exprimés, oui 4,78 % ; participation 85,47 %. En métropole, le oui l’emporte avec 79,25 %. La Guinée proclame son indépendance le 2 octobre 1958."
       ],
-      source: "Sujet d’étude de documents « La France face à la décolonisation de l’Afrique subsaharienne (1944-1960) », préparation au CAPES L3. Textes : *La Conférence africaine française*, Alger, 1944 ; résultats du référendum d’après Wikipedia et le CVCE."
+      source: "Sujet d’étude de documents « La France face à la décolonisation de l’Afrique subsaharienne (1944-1960) », notes de cours de M’hammed. Textes : *La Conférence africaine française*, Alger, 1944 ; résultats du référendum d’après Wikipedia et le CVCE."
     },
     questions: [
       { q: "Présente les documents a et b : auteur, date, contexte.", r: "Le général de Gaulle préside le Comité français de libération nationale ; la conférence réunit à Brazzaville, capitale de l’Afrique-Équatoriale française ralliée à la France libre, les gouverneurs des colonies d’Afrique, en pleine guerre. L’Empire a été la base de la France libre et la France veut le garder tout en le réformant, alors que les États-Unis et l’URSS sont hostiles au colonialisme." },
@@ -1522,7 +1522,7 @@ const X = [
         "**a. Walter Ulbricht, premier secrétaire du SED, conférence de presse, Berlin-Est, 15 juin 1961.** À une journaliste qui lui demande si la frontière d’État sera établie à la porte de Brandebourg, il répond : « Je n’ai pas connaissance d’une telle intention. Personne n’a l’intention de construire un mur. »",
         "**b. John F. Kennedy, discours à Berlin-Ouest, 26 juin 1963 (extraits).** « La liberté connaît bien des difficultés et la démocratie n’est pas parfaite, mais nous n’avons jamais eu à construire un mur pour garder notre peuple chez nous. […] Tous les hommes libres, où qu’ils vivent, sont citoyens de Berlin, et c’est pourquoi, en homme libre, je suis fier de dire : Ich bin ein Berliner ! »"
       ],
-      source: "Sujet d’étude de documents « Berlin, ville-symbole de la guerre froide (1948-1963) », préparation au CAPES L3. Sources : *Dokumente zur Deutschlandpolitik* (d’après *Chronik der Mauer*) ; John F. Kennedy Presidential Library."
+      source: "Sujet d’étude de documents « Berlin, ville-symbole de la guerre froide (1948-1963) », notes de cours de M’hammed. Sources : *Dokumente zur Deutschlandpolitik* (d’après *Chronik der Mauer*) ; John F. Kennedy Presidential Library."
     },
     questions: [
       { q: "Pourquoi la question de la journaliste est-elle posée en juin 1961 ?", r: "Depuis 1949, des centaines de milliers d’Allemands de l’Est passent à l’Ouest, surtout par Berlin, où la frontière entre secteurs reste ouverte. L’URSS et la RDA veulent faire de Berlin-Ouest une « ville libre » démilitarisée. La rumeur d’une fermeture de la frontière circule." },
@@ -1584,11 +1584,11 @@ const S = [
   "**Jean-Christophe Pautet**, *Précis d’histoire des XXe et XXIe siècles*, Ellipses (introduction générale, chapitres 1, 2, 3, 7 et 14 ; clefs de lecture du thème 2).",
   "**Johann Chapoutot**, *Fascisme, nazisme et régimes autoritaires en Europe (1918-1945)*, PUF (fascicule fourni par M’hammed).",
   "**Johann Chapoutot**, *Le Grand Récit. Introduction à l’histoire de notre temps*, PUF.",
-  "**Cours L3 CAPES, M. Embarech, Université Côte d’Azur** : « Décolonisations, crise et mondialisation : la recomposition du monde (1945-1990) » (cours du 20 octobre et diaporama) ; « Construction européenne : les débuts et l’approfondissement de l’intégration (1945-1992) », avec la fiche de travail.",
-  "**Sujets d’étude de documents du 3 novembre** : « La France face à la décolonisation de l’Afrique subsaharienne (1944-1960) » et « Berlin, ville-symbole de la guerre froide (1948-1963) » ; sujet « Violences et totalitarismes ».",
-  "**Préparation au CAPES (L3)**, « Épreuves écrites histoire contemporaine : problématiques et plans » (sujets XXe siècle 1 à 23).",
+  "**Notes de cours de M’hammed** : « Décolonisations, crise et mondialisation : la recomposition du monde (1945-1990) » (cours et diaporama) ; « Construction européenne : les débuts et l’approfondissement de l’intégration (1945-1992) », avec la fiche de travail.",
+  "**Notes de cours de M’hammed**, sujets d’étude de documents : « La France face à la décolonisation de l’Afrique subsaharienne (1944-1960) » et « Berlin, ville-symbole de la guerre froide (1948-1963) » ; sujet « Violences et totalitarismes ».",
+  "**Notes de cours de M’hammed**, « Épreuves écrites histoire contemporaine : problématiques et plans » (sujets XXe siècle 1 à 23).",
   "Les citations (Hobsbawm, Aron, De Gaulle, Sékou Touré, Ulbricht, Kennedy) sont reprises telles que les citent ces sources. Les documents des exercices sont des documents authentiques, abrégés."
 ];
 
-CONTENU.h8 = { intro: "Le XXe siècle de 1914 à 1992 : guerres totales, totalitarismes et régimes autoritaires, Seconde Guerre mondiale et génocides, guerre froide, décolonisations et tiers-monde, crise des années 1970 et mondialisation, construction européenne. Quatorze leçons, dont une introduction au siècle et un chapitre de méthode, rédigées à partir de Pautet, Chapoutot et des cours de M. Embarech, puis un quiz et des exercices sur les sujets de ta liste.", lecons: L, quiz: Q, exercices: X, sources: S };
+CONTENU.h8 = { intro: "Le XXe siècle de 1914 à 1992 : guerres totales, totalitarismes et régimes autoritaires, Seconde Guerre mondiale et génocides, guerre froide, décolonisations et tiers-monde, crise des années 1970 et mondialisation, construction européenne. Quatorze leçons, dont une introduction au siècle et un chapitre de méthode, rédigées à partir de Pautet, Chapoutot et des notes de cours de M’hammed, puis un quiz et des exercices sur les sujets de ta liste.", lecons: L, quiz: Q, exercices: X, sources: S };
 })();

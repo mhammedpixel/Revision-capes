@@ -5,7 +5,7 @@ L.push({
   titre: "Introduction. Penser le XIXe siècle français (1815-1914)",
   texte: [
     "Le thème couvre un siècle entier, de la chute de Napoléon à la Première Guerre mondiale, et associe économie, société, politique, métropole et colonies. Avant d’entrer dans le détail, il faut comprendre comment les contemporains puis les historiens ont pensé ce siècle, comment on peut le borner et quelles grandes questions le traversent. Ce cadrage sert directement en introduction de dissertation.",
-    "Cette leçon s’appuie sur les sources fournies : les deux cours de L3 (Université Côte d’Azur) et leurs fiches, le résumé détaillé du manuel de **Claire Fredj** (*La France au XIXe siècle*, PUF), le livre d’**Emmanuel Fureix et François Jarrige** (*La Modernité désenchantée. Relire l’histoire du XIXe siècle français*) et les plans de sujets du concours."
+    "Cette leçon s’appuie sur les sources fournies : les notes de cours de M’hammed (deux cours et leurs fiches), le résumé détaillé du manuel de **Claire Fredj** (*La France au XIXe siècle*, PUF), le livre d’**Emmanuel Fureix et François Jarrige** (*La Modernité désenchantée. Relire l’histoire du XIXe siècle français*) et les plans de sujets du concours."
   ],
   parties: [
     {
@@ -1695,7 +1695,7 @@ const X = [
         "« Le Président de la République a tous les pouvoirs de la royauté [...], il a tous les moyens d’action, toutes les forces actives qu’avait le dernier roi. Mais ce que n’avait pas le roi, c’est qu’il sera l’élu du suffrage universel, c’est qu’il aura la force immense que donnent des millions de voix. [...]",
         "Êtes-vous bien sûrs que parmi les personnages qui se succéderont tous les quatre ans au trône de la présidence, il ne s’y trouvera jamais un audacieux tenté de s’y perpétuer ? Et si cet ambitieux est un homme qui a su se rendre populaire ; si c’est un général victorieux [...] ; si c’est le rejeton d’une de ces familles qui ont régné sur la France et s’il n’a jamais renoncé expressément à ce qu’elle appelle ses droits [...] »"
       ],
-      source: "Extrait tel que cité dans le cours « De la Deuxième République au Second Empire » (L3 CAPES, 2026). Source authentique, citée de seconde main."
+      source: "Extrait tel que cité dans les notes de cours de M’hammed (« De la Deuxième République au Second Empire »). Source authentique, citée de seconde main."
     },
     questions: [
       { q: "Présente le document : auteur, date, contexte.", r: "Discours du député républicain Jules Grévy, futur président de la Troisième République, le 6 octobre 1848, pendant la discussion de la Constitution, après les journées de Juin, dans une Assemblée constituante dominée par les modérés et les conservateurs." },
@@ -1757,10 +1757,10 @@ const X = [
 ];
 
 const S = [
-  "**Cours L3 CAPES, Université Côte d’Azur** : « Les monarchies constitutionnelles (1815-1848) » et « De la Deuxième République au Second Empire (1848-1870) », avec les fiches de révision du 22 septembre 2026.",
+  "**Notes de cours de M’hammed** : « Les monarchies constitutionnelles (1815-1848) » et « De la Deuxième République au Second Empire (1848-1870) », avec les fiches de révision du 22 septembre 2026.",
   "**Résumé détaillé de Claire Fredj**, *La France au XIXe siècle*, PUF, coll. « Quadrige Manuels » (résumé rédigé par M’hammed).",
   "**Emmanuel Fureix et François Jarrige**, *La Modernité désenchantée. Relire l’histoire du XIXe siècle français*, La Découverte (introduction, chapitres 5 et 7).",
-  "**Préparation au CAPES (L3)**, « Épreuves écrites histoire contemporaine : problématiques et plans » (70 sujets XIXe-XXe).",
+  "**Notes de cours de M’hammed**, « Épreuves écrites histoire contemporaine : problématiques et plans » (70 sujets XIXe-XXe).",
   "Les citations de sources (Grévy, Tocqueville, Hugo, Thiers) sont reprises telles que les cite le cours."
 ];
 
