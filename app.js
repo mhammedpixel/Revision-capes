@@ -146,7 +146,6 @@ function overview(t, c) {
       <a class="step ${p.quiz != null ? "done" : ""}" href="#${t.id}-quiz"><span class="n">2</span><b>Quiz</b><small>${(c.quiz || []).length} questions${p.quiz != null ? ` · meilleur score ${p.quiz}/${(c.quiz || []).length}` : ""}</small></a>
       <a class="step ${p.exos && p.exos.length ? "done" : ""}" href="#${t.id}-exos"><span class="n">3</span><b>Exercices</b><small>${(p.exos || []).length}/${nEx} faits</small></a>
     </div>
-    ${c.refs ? `<h2>Références des leçons</h2><ol class="refs">${Object.values(c.refs).map(r => `<li>${fmt(r)}</li>`).join("")}</ol>` : ""}
     ${c.sources ? `<h2>Sources du thème</h2><ul>${c.sources.map(s => `<li>${fmt(s)}</li>`).join("")}</ul>` : ""}`;
 }
 
