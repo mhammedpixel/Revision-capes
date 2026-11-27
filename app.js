@@ -56,11 +56,17 @@ function gate(mode) {
   if (!C || !C.actif) mode = "code";
   mode = mode || "connexion";
   const titre = { connexion: "Se connecter", inscription: "Créer ton compte", code: "Entrer sans compte" }[mode];
-  const champsCompte = `
-    <label for="mail" class="note">Adresse e-mail</label>
-    <input id="mail" type="email" autocomplete="username" inputmode="email" class="champ" ${mode !== "code" ? "autofocus" : ""}>
+  const champsCompte = mode === "connexion" ? `
+    <label for="mail" class="note">Adresse e-mail ou pseudo</label>
+    <input id="mail" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" class="champ" autofocus>
     <label for="mdp" class="note">Mot de passe</label>
-    <input id="mdp" type="password" autocomplete="${mode === "inscription" ? "new-password" : "current-password"}" class="champ">`;
+    <input id="mdp" type="password" autocomplete="current-password" class="champ">` : `
+    <label for="mail" class="note">Adresse e-mail</label>
+    <input id="mail" type="email" autocomplete="email" inputmode="email" class="champ" ${mode !== "code" ? "autofocus" : ""}>
+    <label for="pseudo" class="note">Pseudo (3 à 20 caractères : lettres, chiffres, point, tiret)</label>
+    <input id="pseudo" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20" class="champ">
+    <label for="mdp" class="note">Mot de passe</label>
+    <input id="mdp" type="password" autocomplete="new-password" class="champ">`;
   const champCode = `
     <label for="code" class="note">Code d'accès</label>
     <input id="code" type="password" autocomplete="off" inputmode="text" ${mode === "code" ? "autofocus" : ""}>`;
@@ -69,7 +75,7 @@ function gate(mode) {
     : `<p class="note"><a href="#" data-m="connexion">J'ai déjà un compte : me connecter</a></p>`;
   app.innerHTML = `<form class="gate" id="gf">
     <h1>Espace de révision</h1>
-    <p class="lead">${mode === "connexion" ? "Connecte-toi pour retrouver ta progression sur tous tes appareils." : mode === "inscription" ? "Choisis ton adresse et un mot de passe (6 caractères minimum). Le code d'accès du site est demandé une seule fois." : "Entre ton code d'accès pour ouvrir tes fiches."}</p>
+    <p class="lead">${mode === "connexion" ? "Connecte-toi pour retrouver ta progression sur tous tes appareils." : mode === "inscription" ? "Choisis ton adresse, un pseudo et un mot de passe (6 caractères minimum). Tu pourras ensuite te connecter avec l’adresse ou le pseudo. Le code d'accès du site est demandé une seule fois." : "Entre ton code d'accès pour ouvrir tes fiches."}</p>
     ${mode !== "code" ? champsCompte : ""}${mode !== "connexion" ? champCode : ""}
     <p class="err" id="err"></p>
     <button class="btn" type="submit" id="go">${titre}</button>
@@ -85,9 +91,28 @@ function gate(mode) {
     go.disabled = true; err.textContent = ""; go.textContent = "Un instant…";
     try {
       if (mode === "connexion") await C.connexion(val("mail").trim(), val("mdp"));
-      else await C.inscription(val("mail").trim(), val("mdp"));
+      else await C.inscription(val("mail").trim(), val("mdp"), val("pseudo"));
       ouvrir();
     } catch (x) { err.textContent = x.message || "Connexion impossible. Vérifie ta connexion internet."; go.disabled = false; go.textContent = titre; }
+  });
+}
+function pagePseudo() {
+  const C = window.Compte;
+  app.innerHTML = `<form class="gate" id="pf">
+    <h1>Choisir un pseudo</h1>
+    <p class="lead">Tu pourras te connecter avec ce pseudo ou avec ton adresse e-mail.</p>
+    <label for="pseudo" class="note">Pseudo (3 à 20 caractères : lettres, chiffres, point, tiret)</label>
+    <input id="pseudo" type="text" autocomplete="username" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20" class="champ" autofocus>
+    <p class="err" id="err"></p>
+    <button class="btn" type="submit" id="go">Enregistrer</button>
+    <p class="note"><a href="#" id="ann">Annuler</a></p></form>`;
+  document.getElementById("ann").onclick = e => { e.preventDefault(); route(); };
+  document.getElementById("pf").addEventListener("submit", async e => {
+    e.preventDefault();
+    const err = document.getElementById("err"), go = document.getElementById("go");
+    go.disabled = true; err.textContent = "";
+    try { await C.choisirPseudo(document.getElementById("pseudo").value); route(); }
+    catch (x) { err.textContent = x.message || "Enregistrement impossible."; go.disabled = false; }
   });
 }
 function who() {
@@ -96,8 +121,10 @@ function who() {
   const C = window.Compte;
   if (!unlocked() || !C || !C.actif) { el.innerHTML = ""; return; }
   el.innerHTML = C.connecte()
-    ? `<span>${esc(C.email())}</span> · <a href="#" id="out">Se déconnecter</a>`
+    ? `<span>${esc(C.pseudo() || C.email())}</span> · ${C.pseudo() ? "" : `<a href="#" id="pz">Choisir un pseudo</a> · `}<a href="#" id="out">Se déconnecter</a>`
     : `<span>Sans compte</span> · <a href="#" id="out">Se connecter</a>`;
+  const pz = document.getElementById("pz");
+  if (pz) pz.onclick = e => { e.preventDefault(); pagePseudo(); };
   document.getElementById("out").onclick = async e => { e.preventDefault(); if (C.connecte()) await C.envoyerMaintenant(); C.deconnexion(); try { sessionStorage.removeItem("capes:ok"); } catch (x) {} route(); };
 }
 // Le code est retenu pour la session seulement (onglet ouvert) ; la progression reste dans localStorage.

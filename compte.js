@@ -34,11 +34,43 @@
     return t;
   }
 
+  async function rpc(nom, args) {
+    const r = await fetch(URL_ + "/rest/v1/rpc/" + nom, { method: "POST", headers: { apikey: KEY, "Content-Type": "application/json" }, body: JSON.stringify(args) });
+    if (r.status === 404) throw new Error("La connexion par pseudo n'est pas encore activée sur le serveur. Utilise ton adresse e-mail.");
+    if (!r.ok) throw new Error("Vérification du pseudo impossible (" + r.status + ").");
+    return r.json();
+  }
+  const PSEUDO_OK = /^[a-z0-9._-]{3,20}$/;
+  const normPseudo = p => String(p || "").trim().toLowerCase();
+  function verifPseudo(p) {
+    if (!PSEUDO_OK.test(p)) throw new Error("Pseudo invalide : 3 à 20 caractères, lettres sans accent, chiffres, point, tiret ou tiret bas.");
+  }
+
+  async function lirePseudo(s) {
+    try {
+      const r = await fetch(URL_ + "/rest/v1/pseudos?select=pseudo&user_id=eq." + encodeURIComponent(s.id), { headers: { apikey: KEY, Authorization: "Bearer " + s.access } });
+      if (!r.ok) return "";
+      const j = await r.json();
+      return (j[0] && j[0].pseudo) || "";
+    } catch (e) { return ""; }
+  }
+  async function ecrirePseudo(s, p) {
+    const r = await fetch(URL_ + "/rest/v1/pseudos", {
+      method: "POST",
+      headers: { apikey: KEY, Authorization: "Bearer " + s.access, "Content-Type": "application/json", Prefer: "resolution=merge-duplicates,return=minimal" },
+      body: JSON.stringify({ user_id: s.id, pseudo: p })
+    });
+    if (r.status === 409) throw new Error("Ce pseudo est déjà pris. Choisis-en un autre.");
+    if (r.status === 404) throw new Error("Les pseudos ne sont pas encore activés sur le serveur.");
+    if (!r.ok) throw new Error("Enregistrement du pseudo impossible (" + r.status + ").");
+    const m = Object.assign(lireSess() || {}, { pseudo: p }); ecrireSess(m);
+  }
+
   async function jeton() {
     let s = lireSess();
     if (!s) return null;
     if (Date.now() > s.exp - 60000) {
-      try { s = garder(Object.assign({ user: { id: s.id, email: s.email } }, await auth("token?grant_type=refresh_token", { refresh_token: s.refresh }))); }
+      try { const p = s.pseudo; s = garder(Object.assign({ user: { id: s.id, email: s.email } }, await auth("token?grant_type=refresh_token", { refresh_token: s.refresh }))); if (p) { s.pseudo = p; ecrireSess(s); } }
       catch (e) { ecrireSess(null); return null; }
     }
     return s;
@@ -124,17 +156,43 @@
     actif,
     connecte: () => !!lireSess(),
     email: () => (lireSess() || {}).email || "",
-    async connexion(email, mdp) {
-      const s = garder(await auth("token?grant_type=password", { email, password: mdp }));
+    pseudo: () => (lireSess() || {}).pseudo || "",
+    // identifiant : adresse e-mail ou pseudo
+    async connexion(identifiant, mdp) {
+      let email = String(identifiant || "").trim();
+      if (!email.includes("@")) {
+        const p = normPseudo(email);
+        if (!p) throw new Error("Entre ton adresse e-mail ou ton pseudo.");
+        email = await rpc("email_du_pseudo", { p });
+        if (!email) throw new Error("Pseudo ou mot de passe incorrect.");
+      }
+      let s;
+      try { s = garder(await auth("token?grant_type=password", { email, password: mdp })); }
+      catch (e) { if (!String(identifiant).includes("@") && /incorrect/.test(e.message)) throw new Error("Pseudo ou mot de passe incorrect."); throw e; }
+      s.pseudo = await lirePseudo(s); ecrireSess(s);
       await apresConnexion(s);
       return s;
     },
-    async inscription(email, mdp) {
-      const r = await auth("signup", { email, password: mdp });
+    async inscription(email, mdp, pseudo) {
+      const p = normPseudo(pseudo);
+      verifPseudo(p);
+      if (!(await rpc("pseudo_libre", { p }))) throw new Error("Ce pseudo est déjà pris. Choisis-en un autre.");
+      const r = await auth("signup", { email, password: mdp, data: { pseudo: p } });
       if (!r.access_token) throw new Error("Compte créé, mais la confirmation par e-mail est activée : ouvre le mail reçu, puis connecte-toi.");
       const s = garder(r);
+      await ecrirePseudo(s, p);
       await apresConnexion(s);
       return s;
+    },
+    // pour un compte créé avant les pseudos
+    async choisirPseudo(pseudo) {
+      const p = normPseudo(pseudo);
+      verifPseudo(p);
+      const s = await jeton();
+      if (!s) throw new Error("Reconnecte-toi d'abord.");
+      if (p !== (s.pseudo || "") && !(await rpc("pseudo_libre", { p }))) throw new Error("Ce pseudo est déjà pris. Choisis-en un autre.");
+      await ecrirePseudo(s, p);
+      return p;
     },
     deconnexion() { ecrireSess(null); try { sessionStorage.removeItem("capes:ok"); sessionStorage.removeItem(LU); } catch (e) {} },
     // appelé à chaque modification de la progression
