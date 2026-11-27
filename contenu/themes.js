@@ -7,7 +7,7 @@ window.THEMES = [
   { id: "h2", disc: "histoire", titre: "Rome : République et Empire", fichier: "" },
   { id: "h3", disc: "histoire", titre: "Contacts et conflits en Méditerranée, VIe-XIIIe siècles", fichier: "" },
   { id: "h4", disc: "histoire", titre: "Société, Église et pouvoir politique dans l'Occident médiéval, XIe-XVe siècles", fichier: "" },
-  { id: "h5", disc: "histoire", titre: "Première mondialisation, Renaissance, humanisme et réformes, XVe-XVIIe siècles", fichier: "" },
+  { id: "h5", disc: "histoire", titre: "Première mondialisation, Renaissance, humanisme et réformes, XVe-XVIIe siècles", fichier: "h5-renaissance.js" },
   { id: "h6", disc: "histoire", titre: "L'Europe du XVIIIe siècle, Révolution française et Empire", fichier: "h6-revolution.js" },
   { id: "h7", disc: "histoire", titre: "Le XIXe siècle français : économie, société et politique, métropole et colonies (1815-1914)", fichier: "h7-xixe.js" },
   { id: "h8", disc: "histoire", titre: "Le XXe siècle : guerres mondiales, totalitarismes, génocides, guerre froide, construction européenne, décolonisation", fichier: "h8-xxe.js" },
