@@ -657,24 +657,7 @@ const X = [
       exemples: "Târiq ; Roncevaux (778) ; Barcelone (801) ; Simancas (939) ; Alphonse VI ; Lisbonne (1147)."
     }
   },
-  {
-    type: "document",
-    document: {
-      titre: "Lettre d’un marchand amalfitain installé à Constantinople (texte d’entraînement)",
-      texte: [
-        "« Nous avons obtenu de l’empereur un quartier près du port, avec nos entrepôts et notre église, où l’office se dit selon notre rite. Les droits que nous payons sont moindres que ceux des autres marchands, et ce privilège a été confirmé par un acte scellé d’or. »",
-        "« Les Grecs nous regardent cependant comme des barbares, et nous les appelons « Grecs » avec mépris. On dit ici que le pape et le patriarche se sont excommuniés l’un l’autre ; les affaires n’en souffrent guère, et nos navires partent comme avant vers l’Égypte, d’où nous rapportons les épices. »"
-      ],
-      source: "Texte d’entraînement rédigé pour ce site d’après le cours, pas une source authentique."
-    },
-    questions: [
-      { q: "De quel type d’acte parle le marchand quand il évoque un « acte scellé d’or » ?", r: "D’un **chrysobulle**, acte impérial byzantin scellé d’une bulle d’or, qui accorde des privilèges commerciaux comme ceux des Amalfitains ou des Vénitiens (1082)." },
-      { q: "Quelle période le texte évoque-t-il, et à quel événement fait-il allusion ?", r: "Le milieu du XIe siècle : la **double excommunication de 1054** entre le légat du pape et le patriarche. Le texte montre qu’elle passe presque inaperçue sur le moment." },
-      { q: "Qu’apprend-on sur les relations entre Grecs et Latins ?", r: "Elles mêlent **intégration** (quartier, église, privilèges) et **stéréotypes** réciproques (« barbares » d’un côté, « Grecs » péjoratif de l’autre)." },
-      { q: "Que montre la dernière phrase sur la Méditerranée ?", r: "Les échanges continuent avec le monde islamique (l’Égypte) malgré les conflits : la Méditerranée n’est pas « brisée », ce qui nuance la **thèse de Pirenne**." }
-    ]
-  },
-  {
+    {
     type: "chrono",
     titre: "De Justinien à l’an mil",
     items: [
@@ -729,7 +712,6 @@ const MZ = "Florian Mazel (dir.), *Nouvelle histoire du Moyen Âge*, Seuil, coll
 const S = [
   "**Florian Mazel** (dir.), *Nouvelle histoire du Moyen Âge*, Seuil, coll. « L’Univers historique », 2021 : première partie, chapitres 9, 10, 18 et 19 ; deuxième partie, chapitres 4 et 5.",
   "Auteurs des chapitres utilisés : Annick Peters-Custot (première partie, 9 et 18), Emmanuelle Tixier du Mesnil (première partie, 10 et 19), Emmanuelle Tixier du Mesnil et Dominique Valérian (deuxième partie, 4), Raúl Estangüi Gómez (deuxième partie, 5).",
-  "Le document de l’étude « lettre d’un marchand amalfitain » est un texte d’entraînement rédigé pour ce site, pas une source authentique."
 ];
 const R = {
   mz: MZ + ".",

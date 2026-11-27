@@ -848,25 +848,7 @@ const X = [
       exemples: "Consulats de Marius (104-100) ; 88 ; dictature de Sylla (81-80) ; Pompée Magnus ; Rubicon ; ides de mars 44 ; divi filius ; serment de l’Italie (32)."
     }
   },
-  {
-    type: "document",
-    document: {
-      titre: "Discours d’un partisan d’Octavien en 32 av. J.-C. (texte d’entraînement)",
-      texte: [
-        "« Citoyens, Antoine n’est plus un Romain. Son testament, déposé chez les Vestales, le prouve : il veut être enseveli à Alexandrie, il reconnaît le fils que la reine a eu de César et il distribue nos provinces aux enfants d’une étrangère. »",
-        "« Le jeune César, lui, tient Rome et l’Italie. Les cités ont juré de le suivre. C’est à l’Égyptienne que nous faisons la guerre, non à des citoyens : la cité retrouvera ainsi l’ordre et la paix. »"
-      ],
-      source: "Texte d’entraînement rédigé pour ce site à partir du chapitre 9 de J.-M. David. Ce n’est pas une source authentique."
-    },
-    questions: [
-      { q: "Présente le contexte du document.", r: "En 32, le triumvirat a expiré ; les consuls antoniens et 300 sénateurs ont rejoint Antoine en Orient. Octavien prépare la guerre qui mène à Actium (31)." },
-      { q: "Quels arguments sont utilisés contre Antoine ?", r: "Le testament divulgué : tombe à Alexandrie, reconnaissance de Césarion, donations aux enfants de Cléopâtre. Antoine est présenté comme un prince oriental, étranger à Rome." },
-      { q: "Pourquoi la guerre est-elle déclarée à Cléopâtre ?", r: "Pour présenter la guerre civile comme une guerre contre l’étranger, juste et légitime, et non comme un conflit entre citoyens." },
-      { q: "Qu’est-ce que le serment des cités d’Italie ?", r: "Un serment d’allégeance à la personne d’Octavien, qui fait de lui le protecteur de tous les citoyens et compense l’incertitude juridique née de la fin du triumvirat." },
-      { q: "Quelle image Octavien donne-t-il de lui-même ?", r: "Celle du sauveur de Rome qui restaure la cité ancienne et apporte la paix : c’est la base de la légitimité du futur Auguste." }
-    ]
-  },
-  {
+    {
     type: "redaction",
     titre: "Rédiger une introduction",
     sujet: "Les Gracques, réformateurs ou fossoyeurs de la République ?",
@@ -908,7 +890,6 @@ const JD = "Jean-Michel David, *La République romaine de la deuxième guerre pu
 const S = [
   "**Jean-Michel David**, *La République romaine de la deuxième guerre punique à la bataille d’Actium (218-31)*, Seuil, coll. « Points Histoire », Nouvelle histoire de l’Antiquité, 2000 (rééd. 2014) : introduction, chapitres 1 à 9, conclusion et chronologie.",
   "La partie consacrée à l’Empire romain sera ajoutée quand les sources seront disponibles.",
-  "Le document de l’étude « discours d’un partisan d’Octavien » est un texte d’entraînement rédigé pour ce site, pas une source authentique."
 ];
 const R = {
   d0: JD + ", introduction.",

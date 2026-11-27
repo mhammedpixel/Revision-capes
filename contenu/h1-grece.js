@@ -1670,24 +1670,7 @@ const X = [
       exemples: "Clisthène (508-507) ; Éphialte (462-461) ; loi de 451-450 ; salaire des juges porté à 3 oboles (425) ; dernier ostracisme (416) ; Trente (404) ; amnistie (403)."
     }
   },
-  {
-    type: "document",
-    document: {
-      titre: "Discours d’un Athénien après la restauration de 403 (texte d’entraînement)",
-      texte: [
-        "« Citoyens, nous avons chassé les Trente qui avaient fait périr tant des nôtres et réservé la cité à trois mille hommes. Mais nous ne répondrons pas au crime par le crime : nous avons juré de ne pas rappeler les fautes passées. »",
-        "« Que ceux de la Ville et ceux du Pirée vivent ensemble dans la concorde. Les lois seront revues, et chacun retrouvera sa place à l’assemblée. »"
-      ],
-      source: "Texte d’entraînement rédigé pour ce site à partir du chapitre 6 (E. Lévy). Ce n’est pas une source authentique."
-    },
-    questions: [
-      { q: "Présente le contexte du document.", r: "Après la défaite de 404, les Trente imposent une oligarchie violente. Les démocrates, partis de Phylè, l’emportent à Mounichie ; la médiation de Pausanias permet la réconciliation et la restauration de 403." },
-      { q: "Quel serment est évoqué ?", r: "L’amnistie, qui interdit, sous peine de mort, de rappeler les fautes passées." },
-      { q: "Quels mots d’ordre résument la restauration ?", r: "La concorde (*homonoia*) et la modération (*sophrosunè*)." },
-      { q: "Quelles mesures montrent la modération des démocrates ?", r: "Archinos limite le départ vers Éleusis ; le décret de Thrasybule et la proposition de Phormisios sont écartés ; la cité rembourse les dettes des Trente envers Sparte ; Éleusis est réintégrée en 401." }
-    ]
-  },
-  {
+    {
     type: "redaction",
     titre: "Rédiger une introduction",
     sujet: "Périclès et Athènes (462-429).",
@@ -1836,7 +1819,6 @@ const PC = "Pierre Carlier, *Le IVe siècle grec*, Seuil, coll. « Points Histoi
 const S = [
   "**Edmond Lévy**, *La Grèce au Ve siècle. De Clisthène à Socrate*, Seuil, coll. « Points Histoire », Nouvelle histoire de l’Antiquité, 1995 : introduction, chapitres 1 à 6, conclusion et chronologie.",
   "**Pierre Carlier**, *Le IVe siècle grec*, Seuil, coll. « Points Histoire », Nouvelle histoire de l’Antiquité, 1995 : avant-propos et chapitres 1 à 9.",
-  "Le document de l’étude « discours d’un Athénien après la restauration de 403 » est un texte d’entraînement rédigé pour ce site, pas une source authentique."
 ];
 const R = {
   l0: EL + ", introduction.",

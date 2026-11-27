@@ -1173,26 +1173,7 @@ const X = [
       exemples: ["Fondi, 1378", "Haec sancta, 1415", "Bûcher de Jan Hus, 1415", "Pragmatique Sanction de Bourges, 1438"]
     }
   },
-  {
-    type: "document",
-    titre: "Étude de document : un statut communal",
-    consigne: "Lis le texte puis réponds aux questions.",
-    document: {
-      titre: "Statut de la commune (texte d’entraînement)",
-      texte: [
-        "« Parce que ce qui touche tous doit être discuté et approuvé par tous, nous, consuls de la ville, avec le conseil réuni au son de la cloche, établissons ce statut pour l’utilité commune de tous les habitants.",
-        "Nul ne pourra bâtir sur les murs, les places ni les chemins de la ville, qui sont le commun de la ville. Les consuls feront garder dans le coffre de la commune les privilèges, les statuts et le sceau. Chaque année, à la fin de leur charge, ils rendront compte de leur gestion devant le conseil. »"
-      ],
-      source: "Document d’entraînement rédigé pour ce site à partir des idées du chapitre de Pierre Chastang (statut de Montpellier de 1244, communs, archives) : ce n’est pas un texte authentique."
-    },
-    questions: [
-      {q: "Quel principe justifie la décision des consuls ?", r: "Le principe Quod omnes tangit : ce qui touche tous doit être discuté et approuvé par tous. Un statut de Montpellier de 1244 l’invoque. Le gouvernant agit au nom de l’utilité commune."},
-      {q: "Que désigne « le commun de la ville » ?", r: "Les biens qui appartiennent à toute la communauté : murs, places, chemins. Dès les années 1140, le Codi de Géraud oppose le comun de la vila au pouvoir seigneurial."},
-      {q: "Pourquoi garder privilèges, statuts et sceau dans un coffre ?", r: "Ce sont les preuves des droits de la ville : la commune est un laboratoire de l’écrit, avec ses archives (arca), ses inventaires et ses livres de droits."},
-      {q: "Que montre l’obligation de rendre compte ?", r: "Le gouvernant détient un pouvoir temporaire qui vient de la communauté ; le contrôle des magistrats en fin de charge se développe dans les communes."}
-    ]
-  },
-  {
+    {
     type: "chrono",
     titre: "Remettre dans l’ordre : Église et pouvoirs (XIe-XIIIe siècle)",
     consigne: "Classe ces événements du plus ancien au plus récent.",
@@ -1243,7 +1224,6 @@ const MZ = "Florian Mazel (dir.), *Nouvelle histoire du Moyen Âge*, Seuil, coll
 const S = [
   "**Florian Mazel** (dir.), *Nouvelle histoire du Moyen Âge*, Seuil, coll. « L’Univers historique », 2021, deuxième partie « Le second Moyen Âge. L’avènement d’un nouveau monde » : chapitres 1, 2, 3, 6, 9, 11, 12, 13, 18, 20, 21 et 22.",
   "Auteurs des chapitres utilisés : Florian Mazel (1, 2, 6), Michel Lauwers et Florian Mazel (3), Valérie Theis (9, 11), François Foronda et Frédérique Lachaud (12), Pierre Chastang (13), Vincent Corriol (18), Émilie Rosenblieh (20), Pierre Monnet (21), François Foronda (22).",
-  "Le document de l’étude « statut de la commune » est un texte d’entraînement rédigé pour ce site, pas une source authentique."
 ];
 const R = {
   mz: MZ + ".",

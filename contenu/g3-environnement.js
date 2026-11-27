@@ -1319,43 +1319,7 @@ CONTENU.g3 = {
     ]
    }
   },
-  {
-   "type": "document",
-   "titre": "Analyse de document : la mer d'Aral",
-   "consigne": "Réponds par écrit en suivant les étapes de l'analyse critique, puis compare avec la correction.",
-   "document": {
-    "titre": "La mer d'Aral, une catastrophe environnementale liée à l'irrigation massive",
-    "texte": [
-     "L'Asie centrale forme un système endoréique : ses cours d'eau se jettent dans le bassin d'Aral sans rejoindre l'océan. Jusqu'en 1960, la mer d'Aral (67 500 km²) restait en équilibre grâce à l'Amou-Daria (78 km³/an) et au Syr-Daria (37 km³/an).",
-     "Le modèle agricole soviétique a mobilisé plus de 300 000 km de canaux pour irriguer le coton et le riz. Entre 1960 et 2011, la mer a perdu 85 % de sa surface et 92 % de son volume. Le désert de l'Aral Koum l'a remplacée ; ses poussières chargées de sels et de pesticides sont déplacées par le vent sur plus de 500 km. 600 000 personnes ont fui.",
-     "En 2005, le Kazakhstan construit avec la Banque mondiale la digue de Kokaral (13 km). La Petite Aral se reforme, la salinité diminue, des espèces d'eau douce sont réintroduites et la pêche reprend localement."
-    ],
-    "source": "Résumé rédigé par Claude à partir de l'encadré et de la figure 3.4 de ton manuel (p. 188-190). Ce n'est pas une source primaire."
-   },
-   "questions": [
     {
-     "q": "Présente le document : nature, source, espace, période.",
-     "r": "Encadré de manuel universitaire (source de seconde main) sur la mer d'Aral, en Asie centrale, entre Kazakhstan et Ouzbékistan, de 1960 à aujourd'hui."
-    },
-    {
-     "q": "Contextualise : quel modèle explique la catastrophe ?",
-     "r": "Le modèle agricole productiviste soviétique, fondé sur l'irrigation massive de cultures de rente (coton, riz), dans un système endoréique au bilan hydrique fragile."
-    },
-    {
-     "q": "Analyse : montre que l'eau est ici une ressource socialement construite.",
-     "r": "L'eau des fleuves devient ressource pour l'irrigation par un choix politique et des techniques (canaux, réservoirs). C'est la définition de Mérenne-Schoumaker, et une illustration de la géographie critique des ressources : la ressource sert un projet de pouvoir."
-    },
-    {
-     "q": "Analyse : quelles conséquences, à quelles échelles ?",
-     "r": "Locale : désertification, poussières polluées, crise sanitaire. Régionale : bilan hydrique du bassin, départ de 600 000 personnes. Internationale : intervention de la Banque mondiale, frontière qui empêche une gestion intégrée du bassin."
-    },
-    {
-     "q": "Critique : quelles sont les limites du document ?",
-     "r": "Source de seconde main, sans parole des habitants ni des États. Elle valorise la restauration de la Petite Aral, mais la grande Aral au sud reste sacrifiée. Il faudrait la confronter à la carte (figure 3.4), à des séries de données et à un point de vue ouzbek."
-    }
-   ]
-  },
-  {
    "type": "document",
    "titre": "Analyse de document : les grandes COP",
    "consigne": "Étudie ce tableau comme un document de corpus.",
