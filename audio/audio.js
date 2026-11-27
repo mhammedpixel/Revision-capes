@@ -37,6 +37,58 @@ window.AUDIO = {
    "fichier": "g3-06.mp3"
   }
  ],
+ "h2": [
+  {
+   "titre": "Introduction. La fin de la République romaine, un succès et une tragédie",
+   "duree": "2 min",
+   "fichier": "h2-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. La cité de Rome à la fin du troisième siècle",
+   "duree": "4 min",
+   "fichier": "h2-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. La puissance de Rome à l'issue de la deuxième guerre punique",
+   "duree": "4 min",
+   "fichier": "h2-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. Les enjeux de la conquête",
+   "duree": "4 min",
+   "fichier": "h2-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. Les nouveaux équilibres économiques et sociaux",
+   "duree": "4 min",
+   "fichier": "h2-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. Réformes et pratiques politiques nouvelles : les Gracques",
+   "duree": "4 min",
+   "fichier": "h2-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. Les premiers grands imperatores : Marius et Sylla",
+   "duree": "4 min",
+   "fichier": "h2-06.mp3"
+  },
+  {
+   "titre": "Chapitre 7. Pompée ou le faux équilibre",
+   "duree": "4 min",
+   "fichier": "h2-07.mp3"
+  },
+  {
+   "titre": "Chapitre 8. César ou la naissance de la monarchie",
+   "duree": "4 min",
+   "fichier": "h2-08.mp3"
+  },
+  {
+   "titre": "Chapitre 9. Les dernières guerres civiles, de 44 à 31",
+   "duree": "4 min",
+   "fichier": "h2-09.mp3"
+  }
+ ],
  "h3": [
   {
    "titre": "Introduction. La Méditerranée, espace de contacts et de conflits",
