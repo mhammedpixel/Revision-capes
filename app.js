@@ -54,11 +54,13 @@ function gate() {
     const err = document.getElementById("err");
     if (!window.crypto || !crypto.subtle) { err.textContent = "Ce navigateur ne peut pas vérifier le code ici. Ouvre le site en https."; return; }
     const h = await sha256(document.getElementById("code").value.trim());
-    if (h === window.CODE_ACCES_SHA256) { st.set("ok", h); route(); }
+    if (h === window.CODE_ACCES_SHA256) { try { sessionStorage.setItem("capes:ok", h); } catch (e) {} route(); }
     else err.textContent = "Code incorrect, réessaie.";
   });
 }
-const unlocked = () => st.get("ok", "") === window.CODE_ACCES_SHA256;
+// Le code est retenu pour la session seulement (onglet ouvert) ; la progression reste dans localStorage.
+try { localStorage.removeItem("capes:ok"); } catch (e) {}
+const unlocked = () => { try { return sessionStorage.getItem("capes:ok") === window.CODE_ACCES_SHA256; } catch (e) { return false; } };
 
 // ---------- accueil ----------
 function home() {
