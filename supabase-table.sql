@@ -15,3 +15,7 @@ create policy "créer sa progression" on public.progression
   for insert to authenticated with check (auth.uid() = user_id);
 create policy "modifier sa progression" on public.progression
   for update to authenticated using (auth.uid() = user_id) with check (auth.uid() = user_id);
+
+-- Droits d'accès de l'API (nécessaires sur les projets récents, sinon erreur 403).
+grant usage on schema public to authenticated;
+grant select, insert, update on public.progression to authenticated;

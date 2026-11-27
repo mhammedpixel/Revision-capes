@@ -84,7 +84,11 @@
   }
 
   let envoi = null, enCours = false, encore = false;
+  // On n'envoie rien tant que la progression en ligne n'a pas été lue et fusionnée (pour ne jamais l'écraser).
+  const LU = "capes:lu";
+  const lu = () => { try { return sessionStorage.getItem(LU) === "1"; } catch (e) { return false; } };
   async function pousser() {
+    if (!lu()) { const s = await jeton(); if (s) await apresConnexion(s); return; }
     if (enCours) { encore = true; return; }
     enCours = true;
     try {
@@ -106,7 +110,11 @@
   }
 
   async function apresConnexion(s) {
-    const distant = await lireDistant(s);
+    let distant;
+    try { distant = await lireDistant(s); }
+    catch (e) { console.warn(e); setTimeout(() => etat("err"), 300); return; } // connecté quand même ; la sauvegarde réessaiera
+
+    try { sessionStorage.setItem(LU, "1"); } catch (e) {}
     const m = fusion(local(), distant);
     for (const [k, v] of Object.entries(m)) { try { localStorage.setItem(k, v); } catch (e) {} }
     await pousser();
@@ -128,7 +136,7 @@
       await apresConnexion(s);
       return s;
     },
-    deconnexion() { ecrireSess(null); try { sessionStorage.removeItem("capes:ok"); } catch (e) {} },
+    deconnexion() { ecrireSess(null); try { sessionStorage.removeItem("capes:ok"); sessionStorage.removeItem(LU); } catch (e) {} },
     // appelé à chaque modification de la progression
     modifie() { if (!actif || !lireSess()) return; clearTimeout(envoi); envoi = setTimeout(pousser, 1500); },
     envoyerMaintenant: pousser
