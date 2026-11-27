@@ -5,7 +5,7 @@ window.CODE_ACCES_SHA256 = "9304fbfd729e2ec250945911c0c44522d73786311a1deffc6cd6
 window.THEMES = [
   { id: "h1", disc: "histoire", titre: "La Grèce classique", fichier: "" },
   { id: "h2", disc: "histoire", titre: "Rome : République et Empire", fichier: "" },
-  { id: "h3", disc: "histoire", titre: "Contacts et conflits en Méditerranée, VIe-XIIIe siècles", fichier: "" },
+  { id: "h3", disc: "histoire", titre: "Contacts et conflits en Méditerranée, VIe-XIIIe siècles", fichier: "h3-mediterranee.js" },
   { id: "h4", disc: "histoire", titre: "Société, Église et pouvoir politique dans l'Occident médiéval, XIe-XVe siècles", fichier: "h4-moyen-age.js" },
   { id: "h5", disc: "histoire", titre: "Première mondialisation, Renaissance, humanisme et réformes, XVe-XVIIe siècles", fichier: "h5-renaissance.js" },
   { id: "h6", disc: "histoire", titre: "L'Europe du XVIIIe siècle, Révolution française et Empire", fichier: "h6-revolution.js" },
