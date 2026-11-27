@@ -99,3 +99,9 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .toc ol{margin:0;padding-left:1.3em}.toc li{margin:6px 0}.toc a{color:var(--ink)}
 .lesson h3{color:var(--c)}
 .retenir{border-left:4px solid var(--acc)}
+.gate .champ{letter-spacing:0;font-size:18px}
+.gate a{color:var(--geo)}
+.gate .note{line-height:2}
+.who{margin:6px 0 0}
+.who a{color:var(--geo)}
+.who[data-etat="err"]::after{content:" · sauvegarde en attente";color:var(--ko)}

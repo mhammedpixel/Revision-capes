@@ -5,7 +5,7 @@ window.CONTENU = window.CONTENU || {};
 // ---------- outils ----------
 const st = {
   get(k, d) { try { const v = localStorage.getItem("capes:" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
-  set(k, v) { try { localStorage.setItem("capes:" + k, JSON.stringify(v)); } catch (e) {} }
+  set(k, v) { try { localStorage.setItem("capes:" + k, JSON.stringify(v)); } catch (e) {} if (window.Compte) Compte.modifie(); }
 };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // texte simple : **gras** et *italique* autorisés
@@ -40,23 +40,58 @@ function progress(id) {
 }
 function saveProg(id, patch) { st.set("prog:" + id, Object.assign(st.get("prog:" + id, {}), patch)); }
 
-// ---------- code d'accès ----------
-function gate() {
+// ---------- code d'accès et compte ----------
+const ouvrir = async () => { try { sessionStorage.setItem("capes:ok", window.CODE_ACCES_SHA256); } catch (e) {} route(); };
+const codeOk = async v => window.crypto && crypto.subtle && (await sha256(v.trim())) === window.CODE_ACCES_SHA256;
+
+function gate(mode) {
+  const C = window.Compte;
+  if (!C || !C.actif) mode = "code";
+  mode = mode || "connexion";
+  const titre = { connexion: "Se connecter", inscription: "Créer ton compte", code: "Entrer sans compte" }[mode];
+  const champsCompte = `
+    <label for="mail" class="note">Adresse e-mail</label>
+    <input id="mail" type="email" autocomplete="username" inputmode="email" class="champ" ${mode !== "code" ? "autofocus" : ""}>
+    <label for="mdp" class="note">Mot de passe</label>
+    <input id="mdp" type="password" autocomplete="${mode === "inscription" ? "new-password" : "current-password"}" class="champ">`;
+  const champCode = `
+    <label for="code" class="note">Code d'accès</label>
+    <input id="code" type="password" autocomplete="off" inputmode="text" ${mode === "code" ? "autofocus" : ""}>`;
+  const liens = !C || !C.actif ? "" : mode === "connexion"
+    ? `<p class="note"><a href="#" data-m="inscription">Première fois ? Crée ton compte</a><br><a href="#" data-m="code">Continuer sans compte (progression sur cet appareil seulement)</a></p>`
+    : `<p class="note"><a href="#" data-m="connexion">J'ai déjà un compte : me connecter</a></p>`;
   app.innerHTML = `<form class="gate" id="gf">
     <h1>Espace de révision</h1>
-    <p class="lead">Entre ton code d'accès pour ouvrir tes fiches.</p>
-    <label for="code" class="note">Code d'accès</label>
-    <input id="code" type="password" autocomplete="current-password" inputmode="text" autofocus>
+    <p class="lead">${mode === "connexion" ? "Connecte-toi pour retrouver ta progression sur tous tes appareils." : mode === "inscription" ? "Choisis ton adresse et un mot de passe (6 caractères minimum). Le code d'accès du site est demandé une seule fois." : "Entre ton code d'accès pour ouvrir tes fiches."}</p>
+    ${mode !== "code" ? champsCompte : ""}${mode !== "connexion" ? champCode : ""}
     <p class="err" id="err"></p>
-    <button class="btn" type="submit">Entrer</button></form>`;
+    <button class="btn" type="submit" id="go">${titre}</button>
+    ${liens}</form>`;
+  app.querySelectorAll("[data-m]").forEach(a => a.onclick = e => { e.preventDefault(); gate(a.dataset.m); });
   document.getElementById("gf").addEventListener("submit", async e => {
     e.preventDefault();
-    const err = document.getElementById("err");
+    const err = document.getElementById("err"), go = document.getElementById("go");
     if (!window.crypto || !crypto.subtle) { err.textContent = "Ce navigateur ne peut pas vérifier le code ici. Ouvre le site en https."; return; }
-    const h = await sha256(document.getElementById("code").value.trim());
-    if (h === window.CODE_ACCES_SHA256) { try { sessionStorage.setItem("capes:ok", h); } catch (e) {} route(); }
-    else err.textContent = "Code incorrect, réessaie.";
+    const val = id => (document.getElementById(id) || {}).value || "";
+    if (mode !== "connexion" && !(await codeOk(val("code")))) { err.textContent = "Code d'accès incorrect, réessaie."; return; }
+    if (mode === "code") return ouvrir();
+    go.disabled = true; err.textContent = ""; go.textContent = "Un instant…";
+    try {
+      if (mode === "connexion") await C.connexion(val("mail").trim(), val("mdp"));
+      else await C.inscription(val("mail").trim(), val("mdp"));
+      ouvrir();
+    } catch (x) { err.textContent = x.message || "Connexion impossible. Vérifie ta connexion internet."; go.disabled = false; go.textContent = titre; }
   });
+}
+function who() {
+  const el = document.getElementById("who");
+  if (!el) return;
+  const C = window.Compte;
+  if (!unlocked() || !C || !C.actif) { el.innerHTML = ""; return; }
+  el.innerHTML = C.connecte()
+    ? `<span>${esc(C.email())}</span> · <a href="#" id="out">Se déconnecter</a>`
+    : `<span>Sans compte</span> · <a href="#" id="out">Se connecter</a>`;
+  document.getElementById("out").onclick = async e => { e.preventDefault(); if (C.connecte()) await C.envoyerMaintenant(); C.deconnexion(); try { sessionStorage.removeItem("capes:ok"); } catch (x) {} route(); };
 }
 // Le code est retenu pour la session seulement (onglet ouvert) ; la progression reste dans localStorage.
 try { localStorage.removeItem("capes:ok"); } catch (e) {}
@@ -265,6 +300,7 @@ function exDoc(el, e, done, key) {
 
 // ---------- navigation ----------
 async function route() {
+  who();
   if (!unlocked()) return gate();
   const h = location.hash.replace("#", "");
   const [id, part] = h.split("-");
