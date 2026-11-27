@@ -30,7 +30,7 @@ Site statique (HTML, CSS, JavaScript, sans build) publié sur GitHub Pages. Tout
 
 - Ne rédiger qu'à partir des sources fournies par M'hammed (cours, photos de livres) et de celles qu'il autorise. Citer la source dans `sources`.
 - Paraphraser, ne pas recopier de longs passages des manuels.
-- Signaler clairement un document d'entraînement qui n'est pas une source authentique (champ `source`).
+- Ne jamais inventer de document historique, même pour s'entraîner : un exercice `document` utilise uniquement un extrait authentique tiré des sources fournies, avec sa référence dans `source`.
 - Ne pas inventer de contenu pour les thèmes vides.
 
 ## Code d'accès
