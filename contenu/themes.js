@@ -1,6 +1,6 @@
 // Liste des 16 thèmes du programme 2027.
 // "fichier" : nom du fichier de contenu dans ce dossier. Laisser "" tant que le thème n'est pas rédigé.
-window.CODE_ACCES_SHA256 = "071fbc912c609ced708d3161dc7eb6593c56a15311f939f8ec8fc1936c8fb76c"; // empreinte du code d'accès
+window.CODE_ACCES_SHA256 = "9304fbfd729e2ec250945911c0c44522d73786311a1deffc6cd6827a9614e2fd"; // empreinte du code d'accès
 
 window.THEMES = [
   { id: "h1", disc: "histoire", titre: "La Grèce classique", fichier: "" },
