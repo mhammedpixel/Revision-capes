@@ -347,9 +347,9 @@ function audioPage(t, c) {
   const A = (window.AUDIO && AUDIO[t.id]) || [];
   const k = "audio:" + t.id, pos = st.get(k, {});
   app.innerHTML = head(t) + tabs(t, "audio") + `
-    <p class="lead">Résumés audio du thème, un épisode par chapitre. Voix de synthèse ; ta position d'écoute est retenue.</p>
+    <p class="lead">Résumés audio du thème, un épisode par chapitre, rédigés à partir des leçons. Voix de synthèse ; ta position d’écoute est retenue.</p>
     <ol class="episodes">${A.map((e, i) => `<li><h3>${esc(e.titre)}</h3><small class="note">${esc(e.duree || "")}</small>
-      <audio controls preload="none" data-i="${i}" src="audio/${esc(e.fichier)}?v=${window.VERSION || ""}"></audio></li>`).join("")}</ol>`;
+      <audio controls preload="none" data-i="${i}" src="audio/${esc(e.fichier)}"></audio></li>`).join("")}</ol>`;
   app.querySelectorAll("audio").forEach(a => {
     const i = a.dataset.i;
     a.addEventListener("loadedmetadata", () => { if (pos[i] && pos[i] < a.duration - 5) a.currentTime = pos[i]; });

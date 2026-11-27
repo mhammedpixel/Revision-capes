@@ -44,3 +44,8 @@ Demander l'accord de M'hammed avant toute création de dépôt ou publication.
 ## Cache des navigateurs
 
 À chaque publication, changer le numéro `window.VERSION` et les `?v=` dans `index.html` (même valeur partout), pour que les téléphones chargent les nouveaux fichiers au lieu de la copie en cache.
+
+## Audio
+
+- `audio/<id>-NN.mp3` : résumés oraux (un par chapitre), voix de synthèse Kokoro `ff_siwis`, rédigés uniquement à partir des leçons. Les textes sources sont dans les fichiers du projet (`audio/scripts/`).
+- `audio/audio.js` : `window.AUDIO = { <id>: [{titre, duree, fichier}] }`. L'onglet « Écouter » n'apparaît que si le thème y figure.

@@ -1,0 +1,174 @@
+// Résumés audio (voix de synthèse), générés à partir des leçons.
+window.AUDIO = {
+ "g3": [
+  {
+   "titre": "Introduction : penser l'environnement en géographe",
+   "duree": "3 min",
+   "fichier": "g3-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. Comprendre la variabilité des milieux : la machine climatique",
+   "duree": "5 min",
+   "fichier": "g3-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. Eaux, reliefs et monde vivant",
+   "duree": "5 min",
+   "fichier": "g3-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. L'Anthropocène : un environnement intégralement anthropisé ?",
+   "duree": "5 min",
+   "fichier": "g3-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. Des ressources entre répartition inégale, renouvellement incertain et convoitises",
+   "duree": "6 min",
+   "fichier": "g3-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. Des risques exacerbés à l'heure de l'Anthropocène",
+   "duree": "6 min",
+   "fichier": "g3-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. Gérer l'environnement face aux mutations de l'Anthropocène",
+   "duree": "7 min",
+   "fichier": "g3-06.mp3"
+  }
+ ],
+ "h7": [
+  {
+   "titre": "Introduction : penser le siècle, de 1815 à 1914",
+   "duree": "4 min",
+   "fichier": "h7-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. La Restauration, de 1814 à 1830 : un compromis postrévolutionnaire progressivement défait",
+   "duree": "5 min",
+   "fichier": "h7-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. La monarchie de Juillet, de 1830 à 1848 : la France des notables, de la résistance à l'épuisement",
+   "duree": "6 min",
+   "fichier": "h7-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. La Deuxième République, de 1848 à 1851 : l'apprentissage de la démocratie de masse et sa fracture",
+   "duree": "6 min",
+   "fichier": "h7-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. Le Second Empire, de 1852 à 1870 : autorité, modernisation, libéralisation",
+   "duree": "6 min",
+   "fichier": "h7-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. La Troisième République, de 1870 à 1914 : installer et défendre la démocratie libérale",
+   "duree": "6 min",
+   "fichier": "h7-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. Un destin démographique atypique : mortalité, natalité, mobilités, immigration",
+   "duree": "6 min",
+   "fichier": "h7-06.mp3"
+  },
+  {
+   "titre": "Chapitre 7. Le territoire aménagé : réseaux, paysages et villes transformées",
+   "duree": "5 min",
+   "fichier": "h7-07.mp3"
+  },
+  {
+   "titre": "Chapitre 8. Les mutations de l'économie : une voie française d'industrialisation",
+   "duree": "6 min",
+   "fichier": "h7-08.mp3"
+  },
+  {
+   "titre": "Chapitre 9. Société bloquée, société mobile ? Notables, question sociale et classes moyennes",
+   "duree": "6 min",
+   "fichier": "h7-09.mp3"
+  },
+  {
+   "titre": "Chapitre 10. Religion, école et culture : sécularisation, question scolaire et naissance de la culture de masse",
+   "duree": "6 min",
+   "fichier": "h7-10.mp3"
+  },
+  {
+   "titre": "Chapitre 11. L'État, les libertés et la politisation des Français",
+   "duree": "6 min",
+   "fichier": "h7-11.mp3"
+  },
+  {
+   "titre": "Chapitre 12. Métropole et colonies : le siècle de la colonisation en débat",
+   "duree": "6 min",
+   "fichier": "h7-12.mp3"
+  }
+ ],
+ "h8": [
+  {
+   "titre": "Introduction : penser l'âge des extrêmes",
+   "duree": "5 min",
+   "fichier": "h8-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. La Première Guerre mondiale et les bouleversements de l'Europe, de 1914 à 1922",
+   "duree": "5 min",
+   "fichier": "h8-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. Le totalitarisme : un concept, des débats",
+   "duree": "5 min",
+   "fichier": "h8-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. La Russie bolchevique et l'URSS stalinienne, de 1917 à 1953",
+   "duree": "5 min",
+   "fichier": "h8-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. Le fascisme italien, de la victoire mutilée à l'État totalitaire, de 1919 à 1945",
+   "duree": "5 min",
+   "fichier": "h8-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. De Weimar au troisième Reich, le nazisme au pouvoir, de 1919 à 1939",
+   "duree": "6 min",
+   "fichier": "h8-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. Régimes autoritaires et démocraties dans l'Europe de l'entre-deux-guerres",
+   "duree": "6 min",
+   "fichier": "h8-06.mp3"
+  },
+  {
+   "titre": "Chapitre 7. La Seconde Guerre mondiale, une guerre d'anéantissement, de 1937 à 1945",
+   "duree": "6 min",
+   "fichier": "h8-07.mp3"
+  },
+  {
+   "titre": "Chapitre 8. Le siècle des génocides : Arméniens, Juifs et Tsiganes d'Europe. Juger et se souvenir",
+   "duree": "6 min",
+   "fichier": "h8-08.mp3"
+  },
+  {
+   "titre": "Chapitre 9. La guerre froide, de 1947 à 1991 : paix impossible, guerre improbable",
+   "duree": "7 min",
+   "fichier": "h8-09.mp3"
+  },
+  {
+   "titre": "Chapitre 10. Les décolonisations et le tiers-monde, de 1945 à 1990",
+   "duree": "7 min",
+   "fichier": "h8-10.mp3"
+  },
+  {
+   "titre": "Chapitre 11. La fin des Trente Glorieuses, la crise et la mondialisation néolibérale, de 1971 à 1990",
+   "duree": "7 min",
+   "fichier": "h8-11.mp3"
+  },
+  {
+   "titre": "Chapitre 12. La construction européenne, de la déclaration Schuman à Maastricht, de 1945 à 1992",
+   "duree": "7 min",
+   "fichier": "h8-12.mp3"
+  }
+ ]
+};
