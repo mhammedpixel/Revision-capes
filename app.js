@@ -98,7 +98,7 @@ function overview(t, c) {
   app.innerHTML = head(t) + tabs(t, "") + `
     ${c.intro ? `<p class="lead">${fmt(c.intro)}</p>` : ""}
     <div class="steps">
-      <a class="step ${p.lecons ? "done" : ""}" href="#${t.id}-lecons"><span class="n">1</span><b>Leçons</b><small>${(c.lecons || []).length} parties à lire</small></a>
+      <a class="step ${p.lecons ? "done" : ""}" href="#${t.id}-lecons"><span class="n">1</span><b>Leçons</b><small>${(c.lecons || []).length} chapitres à lire</small></a>
       <a class="step ${p.quiz != null ? "done" : ""}" href="#${t.id}-quiz"><span class="n">2</span><b>Quiz</b><small>${(c.quiz || []).length} questions${p.quiz != null ? ` · meilleur score ${p.quiz}/${(c.quiz || []).length}` : ""}</small></a>
       <a class="step ${p.exos && p.exos.length ? "done" : ""}" href="#${t.id}-exos"><span class="n">3</span><b>Exercices</b><small>${(p.exos || []).length}/${nEx} faits</small></a>
     </div>
@@ -107,17 +107,26 @@ function overview(t, c) {
 
 function lessons(t, c) {
   const L = c.lecons || [];
-  app.innerHTML = head(t) + tabs(t, "lecons") + L.map((l, i) => `
+  const box = (titre, html) => `<div class="box"><h4>${esc(titre)}</h4>${html}</div>`;
+  const encs = l => [].concat(l.encadre || [], l.encadres || []);
+  const block = b => `
+      ${(b.texte || []).map(x => `<p>${fmt(x)}</p>`).join("")}
+      ${b.points ? `<ul>${b.points.map(x => `<li>${fmt(x)}</li>`).join("")}</ul>` : ""}`;
+  app.innerHTML = head(t) + tabs(t, "lecons") +
+    `<nav class="box toc" aria-label="Sommaire"><h4>Sommaire de la leçon</h4><ol>${L.map((l, i) => `<li><a href="#${t.id}-lecons" data-go="l${i}">${esc(l.titre)}</a></li>`).join("")}</ol></nav>` +
+    L.map((l, i) => `
     <section class="lesson" id="l${i}">
       <h2>${esc(l.titre)}</h2>
-      ${(l.texte || []).map(x => `<p>${fmt(x)}</p>`).join("")}
-      ${l.points ? `<ul>${l.points.map(x => `<li>${fmt(x)}</li>`).join("")}</ul>` : ""}
-      ${l.notions ? `<div class="box"><h4>Notions clés</h4><dl class="notions">${l.notions.map(n => `<dt>${esc(n.mot)}</dt><dd>${fmt(n.def)}</dd>`).join("")}</dl></div>` : ""}
-      ${l.chrono ? `<div class="box"><h4>Repères</h4><ol class="chrono">${l.chrono.map(d => `<li><b>${esc(d.date)}</b><span>${fmt(d.evt)}</span></li>`).join("")}</ol></div>` : ""}
-      ${l.auteurs ? `<div class="box"><h4>Auteurs à citer</h4><ul>${l.auteurs.map(a => `<li>${fmt(a)}</li>`).join("")}</ul></div>` : ""}
-      ${l.encadre ? `<div class="box"><h4>${esc(l.encadre.titre)}</h4><p>${fmt(l.encadre.texte)}</p></div>` : ""}
+      ${block(l)}
+      ${(l.parties || []).map(pt => `<h3>${esc(pt.titre)}</h3>${block(pt)}`).join("")}
+      ${l.retenir ? `<div class="box retenir"><h4>À retenir</h4><ul>${l.retenir.map(x => `<li>${fmt(x)}</li>`).join("")}</ul></div>` : ""}
+      ${l.notions ? box("Notions clés", `<dl class="notions">${l.notions.map(n => `<dt>${esc(n.mot)}</dt><dd>${fmt(n.def)}</dd>`).join("")}</dl>`) : ""}
+      ${l.chrono ? box("Repères", `<ol class="chrono">${l.chrono.map(d => `<li><b>${esc(d.date)}</b><span>${fmt(d.evt)}</span></li>`).join("")}</ol>`) : ""}
+      ${encs(l).map(e => box(e.titre, (Array.isArray(e.texte) ? e.texte : [e.texte]).map(x => `<p>${fmt(x)}</p>`).join(""))).join("")}
+      ${l.auteurs ? box("Auteurs à citer", `<ul>${l.auteurs.map(a => `<li>${fmt(a)}</li>`).join("")}</ul>`) : ""}
     </section>`).join("") + `
     <div class="row"><button class="btn" id="fin">J'ai fini les leçons, passer au quiz</button></div>`;
+  app.querySelectorAll("[data-go]").forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.dataset.go).scrollIntoView({ behavior: "smooth" }); });
   document.getElementById("fin").onclick = () => { saveProg(t.id, { lecons: true }); location.hash = t.id + "-quiz"; };
 }
 
@@ -162,11 +171,11 @@ function markExo(t, n) {
 
 function exercises(t, c) {
   const E = c.exercices || [];
-  const labels = { chrono: "Chronologie", cartes: "Cartes mémoire", dissertation: "Dissertation · épreuve 1", document: "Analyse de document · épreuve 2" };
+  const labels = { redaction: "Méthode · rédaction", chrono: "Chronologie", cartes: "Cartes mémoire", dissertation: "Dissertation · épreuve 1", document: "Analyse de document · épreuve 2" };
   app.innerHTML = head(t) + tabs(t, "exos") + E.map((e, n) => `<section class="exo" id="ex${n}"><span class="tag">${labels[e.type] || "Exercice"}</span><h3>${esc(e.titre)}</h3>${e.consigne ? `<p>${fmt(e.consigne)}</p>` : ""}<div class="body"></div></section>`).join("");
   E.forEach((e, n) => {
     const el = document.querySelector(`#ex${n} .body`);
-    ({ chrono: exChrono, cartes: exCartes, dissertation: exDiss, document: exDoc }[e.type] || (() => {}))(el, e, () => markExo(t, n), t.id + ":" + n);
+    ({ redaction: exRedac, chrono: exChrono, cartes: exCartes, dissertation: exDiss, document: exDoc }[e.type] || (() => {}))(el, e, () => markExo(t, n), t.id + ":" + n);
   });
 }
 
@@ -214,6 +223,23 @@ function exDiss(el, e, done, key) {
       ${c.problematique ? `<p><strong>Problématique :</strong> ${fmt(c.problematique)}</p>` : ""}
       <ol class="plan">${(c.plan || []).map(pt => `<li><strong>${fmt(pt.titre)}</strong><ul>${(pt.sous || []).map(s => `<li>${fmt(s)}</li>`).join("")}</ul></li>`).join("")}</ol>
       ${c.exemples ? `<p><strong>Exemples à mobiliser :</strong> ${fmt(c.exemples)}</p>` : ""}
+    </details>`;
+  const ta = el.querySelector("textarea");
+  ta.value = st.get(k, "");
+  ta.oninput = () => st.set(k, ta.value);
+  el.querySelector(".corr").addEventListener("toggle", ev => { if (ev.target.open) done(); });
+}
+
+function exRedac(el, e, done, key) {
+  const k = "brouillon:" + key;
+  const c = e.corrige || {};
+  el.innerHTML = `${e.sujet ? `<div class="doc"><strong>Sujet :</strong> ${fmt(e.sujet)}</div>` : ""}
+    ${e.conseils ? `<details><summary>Rappel de méthode</summary><ul>${e.conseils.map(x => `<li>${fmt(x)}</li>`).join("")}</ul></details>` : ""}
+    <p><label for="ta-${esc(key)}">Ta réponse (enregistrée automatiquement sur cet appareil) :</label></p>
+    <textarea id="ta-${esc(key)}"></textarea>
+    <details class="corr"><summary>Voir le corrigé</summary>
+      ${(c.texte || []).map(x => `<p>${fmt(x)}</p>`).join("")}
+      ${c.points ? `<ul>${c.points.map(x => `<li>${fmt(x)}</li>`).join("")}</ul>` : ""}
     </details>`;
   const ta = el.querySelector("textarea");
   ta.value = st.get(k, "");

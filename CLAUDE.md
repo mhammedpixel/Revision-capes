@@ -15,13 +15,14 @@ Site statique (HTML, CSS, JavaScript, sans build) publié sur GitHub Pages. Tout
 
 ### Format
 
-- `lecons` : liste de `{ titre, texte: [paragraphes], points?: [..], notions?: [{mot, def}], chrono?: [{date, evt}], auteurs?: [..], encadre?: {titre, texte} }`.
+- `lecons` : liste de chapitres `{ titre, texte: [paragraphes], points?: [..], parties?: [{titre, texte, points?}], retenir?: [..], notions?: [{mot, def}], chrono?: [{date, evt}], auteurs?: [..], encadre?: {titre, texte}, encadres?: [{titre, texte}] }`. Un sommaire est généré automatiquement.
 - `quiz` : liste de `{ q, choix: [..], bonne: index (à partir de 0), expl }`. Vrai ou faux : `choix: ["Vrai", "Faux"]`.
 - `exercices` : liste d'objets avec un `type` :
   - `chrono` : `items: [{date, evt}]` **dans l'ordre correct** (le site les mélange).
   - `cartes` : `cartes: [{recto, verso}]`.
   - `dissertation` : `sujet`, `conseils?`, `corrige: { definitions?, problematique?, plan: [{titre, sous: [..]}], exemples? }`.
   - `document` : `document: {titre, texte: [..], source}`, `questions: [{q, r}]`.
+  - `redaction` (exercice de méthode : « Fais une intro pour ce sujet ») : `titre`, `sujet`, `consigne?`, `conseils?: [..]`, `corrige: { texte: [..], points?: [..] }`. La réponse tapée est gardée sur l'appareil.
 - Dans les textes : `**gras**` et `*italique*` seulement. Pas de HTML.
 
 ## Règles de contenu

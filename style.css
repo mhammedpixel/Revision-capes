@@ -96,3 +96,6 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .plan li{margin:6px 0}
 .note{font-size:14px;color:var(--soft)}
 .empty{padding:28px;border-radius:16px;background:var(--paper);text-align:center}
+.toc ol{margin:0;padding-left:1.3em}.toc li{margin:6px 0}.toc a{color:var(--ink)}
+.lesson h3{color:var(--c)}
+.retenir{border-left:4px solid var(--acc)}
