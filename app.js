@@ -128,7 +128,9 @@ function home() {
 
 // ---------- page d'un thème ----------
 function tabs(t, cur) {
-  const L = [["", "Vue d'ensemble"], ["lecons", "1. Leçons"], ["quiz", "2. Quiz"], ["exos", "3. Exercices"]];
+  const L = [["", "Vue d'ensemble"], ["lecons", "1. Leçons"], ["quiz", "2. Quiz"], ["exos", "3. Exercices"]]
+    .concat(t.disc === "histoire" ? [["chrono", "Chronologie"]] : [["defs", "Définitions"]])
+    .concat(window.AUDIO && AUDIO[t.id] ? [["audio", "Écouter"]] : []);
   return `<nav class="tabs" aria-label="Étapes">${L.map(([k, l]) => `<a href="#${t.id}${k ? "-" + k : ""}" class="${k === cur ? "on" : ""}">${l}</a>`).join("")}</nav>`;
 }
 function head(t) {
@@ -305,6 +307,58 @@ function exDoc(el, e, done, key) {
   el.querySelectorAll("details").forEach(x => x.addEventListener("toggle", ev => { if (ev.target.open) done(); }));
 }
 
+
+// ---------- chronologie (histoire) ----------
+const year = d => { const m = String(d).match(/\d{3,4}/); return m ? +m[0] : 9999; };
+function chronoPage(t, c) {
+  const seen = new Set(), items = [];
+  (c.lecons || []).forEach((l, i) => (l.chrono || []).forEach(d => {
+    const k = d.date + "|" + d.evt;
+    if (!seen.has(k)) { seen.add(k); items.push({ date: d.date, evt: d.evt, y: year(d.date), ch: i, n: items.length }); }
+  }));
+  items.sort((a, b) => a.y - b.y || a.n - b.n);
+  const L = c.lecons || [];
+  app.innerHTML = head(t) + tabs(t, "chrono") + `
+    <p class="lead">Toutes les dates des leçons, de la plus ancienne à la plus récente (${items.length} repères). Tape un mot pour filtrer.</p>
+    <input class="filtre" id="flt" type="search" placeholder="Filtrer : Weimar, 1848, Algérie…" aria-label="Filtrer la chronologie">
+    <ol class="chrono frise" id="lst">${items.map(d => `<li data-q="${esc((d.date + " " + d.evt).toLowerCase())}"><b>${esc(d.date)}</b><span>${fmt(d.evt)}<small class="note"> · ${esc((L[d.ch] || {}).titre || "")}</small></span></li>`).join("")}</ol>`;
+  filtre();
+}
+// ---------- définitions (géographie) ----------
+function defsPage(t, c) {
+  const seen = new Set(), items = [];
+  (c.lecons || []).forEach(l => (l.notions || []).forEach(n => {
+    const k = n.mot.toLowerCase();
+    if (!seen.has(k)) { seen.add(k); items.push(n); }
+  }));
+  items.sort((a, b) => a.mot.localeCompare(b.mot, "fr", { sensitivity: "base" }));
+  app.innerHTML = head(t) + tabs(t, "defs") + `
+    <p class="lead">Toutes les notions des leçons, par ordre alphabétique (${items.length} définitions). Tape un mot pour filtrer.</p>
+    <input class="filtre" id="flt" type="search" placeholder="Filtrer : aléa, ressource, résilience…" aria-label="Filtrer les définitions">
+    <dl class="notions defs" id="lst">${items.map(n => `<div data-q="${esc((n.mot + " " + n.def).toLowerCase())}"><dt>${esc(n.mot)}</dt><dd>${fmt(n.def)}</dd></div>`).join("")}</dl>`;
+  filtre();
+}
+function filtre() {
+  const f = document.getElementById("flt"), kids = [...document.getElementById("lst").children];
+  f.oninput = () => { const q = f.value.trim().toLowerCase(); kids.forEach(k => { k.hidden = q && !k.dataset.q.includes(q); }); };
+}
+// ---------- écouter (résumés audio) ----------
+function audioPage(t, c) {
+  const A = (window.AUDIO && AUDIO[t.id]) || [];
+  const k = "audio:" + t.id, pos = st.get(k, {});
+  app.innerHTML = head(t) + tabs(t, "audio") + `
+    <p class="lead">Résumés audio du thème, un épisode par chapitre. Voix de synthèse ; ta position d'écoute est retenue.</p>
+    <ol class="episodes">${A.map((e, i) => `<li><h3>${esc(e.titre)}</h3><small class="note">${esc(e.duree || "")}</small>
+      <audio controls preload="none" data-i="${i}" src="audio/${esc(e.fichier)}?v=${window.VERSION || ""}"></audio></li>`).join("")}</ol>`;
+  app.querySelectorAll("audio").forEach(a => {
+    const i = a.dataset.i;
+    a.addEventListener("loadedmetadata", () => { if (pos[i] && pos[i] < a.duration - 5) a.currentTime = pos[i]; });
+    a.addEventListener("timeupdate", () => { if (Math.abs((pos[i] || 0) - a.currentTime) > 5) { pos[i] = Math.floor(a.currentTime); st.set(k, pos); } });
+    a.addEventListener("play", () => app.querySelectorAll("audio").forEach(b => { if (b !== a) b.pause(); }));
+    a.addEventListener("ended", () => { pos[i] = 0; st.set(k, pos); const nx = app.querySelector(`audio[data-i="${+i + 1}"]`); if (nx) nx.play(); });
+  });
+}
+
 // ---------- bulle des sources ----------
 const pop = document.createElement("div");
 pop.className = "refpop"; pop.setAttribute("role", "tooltip"); pop.hidden = true;
@@ -343,7 +397,7 @@ async function route() {
   const c = await loadTheme(t);
   REFS = (c && c.refs) || {};
   if (!c) { app.innerHTML = head(t) + `<div class="empty"><h2>Ce thème arrive bientôt</h2><p>Envoie ta matière (cours, photos de livres) pour qu'il soit rempli.</p></div>`; return; }
-  ({ lecons: lessons, quiz, exos: exercises }[part] || overview)(t, c);
+  ({ lecons: lessons, quiz, exos: exercises, chrono: chronoPage, defs: defsPage, audio: audioPage }[part] || overview)(t, c);
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", route);

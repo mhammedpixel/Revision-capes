@@ -109,3 +109,13 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .ref:hover,.ref:focus-visible{background:var(--c);color:#fff}
 .refpop{position:fixed;z-index:50;padding:12px 14px;border-radius:12px;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 8px 28px rgba(0,0,0,.18);font-size:15px;line-height:1.45}
 .refs li{margin:4px 0}
+.filtre{width:100%;font-size:17px;padding:12px 14px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);margin:6px 0 16px}
+.frise li small{display:block;margin-top:2px}
+.defs>div{padding:10px 0;border-bottom:1px solid var(--line)}
+.defs dt{font-weight:600}
+.episodes{list-style:none;padding:0}
+.episodes li{padding:14px 0;border-bottom:1px solid var(--line)}
+.episodes h3{margin:0 0 4px;font-size:17px}
+.episodes audio{width:100%;margin-top:8px}
+[hidden]{display:none!important}
+.frise b{white-space:normal}
