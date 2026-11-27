@@ -24,6 +24,7 @@ Site statique (HTML, CSS, JavaScript, sans build) publié sur GitHub Pages. Tout
   - `document` : `document: {titre, texte: [..], source}`, `questions: [{q, r}]`.
   - `redaction` (exercice de méthode : « Fais une intro pour ce sujet ») : `titre`, `sujet`, `consigne?`, `conseils?: [..]`, `corrige: { texte: [..], points?: [..] }`. La réponse tapée est gardée sur l'appareil.
 - Dans les textes : `**gras**` et `*italique*` seulement. Pas de HTML.
+- Renvois aux sources (comme sur HAL) : `refs: { r1: "Auteur, *Titre*, éditeur, chap. …, § …", r2: "Notes de cours de M’hammed." }` dans `CONTENU.<id>`, et `[^r1]` à la fin d'un paragraphe ou d'un point. Le site affiche un petit chiffre (rang de la clé dans `refs`) ; un appui ouvre une bulle avec la référence. Un `src: "r1"` (ou `["r1","r2"]`) sur une leçon, une partie ou un encadré ajoute le renvoi à tous ses paragraphes qui n'en ont pas.
 
 ## Règles de contenu
 

@@ -9,7 +9,14 @@ const st = {
 };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 // texte simple : **gras** et *italique* autorisés
-const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+// renvois aux sources : [^clé] → petit chiffre cliquable (numéro = rang de la clé dans CONTENU.<id>.refs)
+let REFS = {};
+const refNum = k => Object.keys(REFS).indexOf(k) + 1;
+const refMark = k => { const n = refNum(k); return n ? `<button type="button" class="ref" data-ref="${esc(k)}" aria-label="Source ${n}">${n}</button>` : ""; };
+const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>")
+  .replace(/\s*\[\^([\w.-]+)\]/g, (m, k) => refMark(k));
+// ajoute les renvois d'un bloc (src) à la fin d'un texte qui n'en a pas déjà
+const withSrc = (x, src) => (!src || /\[\^/.test(x)) ? x : x + [].concat(src).map(k => `[^${k}]`).join("");
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const themeOf = id => (window.THEMES || []).find(t => t.id === id);
 const color = t => t && t.disc === "histoire" ? "var(--his)" : "var(--geo)";
@@ -139,6 +146,7 @@ function overview(t, c) {
       <a class="step ${p.quiz != null ? "done" : ""}" href="#${t.id}-quiz"><span class="n">2</span><b>Quiz</b><small>${(c.quiz || []).length} questions${p.quiz != null ? ` · meilleur score ${p.quiz}/${(c.quiz || []).length}` : ""}</small></a>
       <a class="step ${p.exos && p.exos.length ? "done" : ""}" href="#${t.id}-exos"><span class="n">3</span><b>Exercices</b><small>${(p.exos || []).length}/${nEx} faits</small></a>
     </div>
+    ${c.refs ? `<h2>Références des leçons</h2><ol class="refs">${Object.values(c.refs).map(r => `<li>${fmt(r)}</li>`).join("")}</ol>` : ""}
     ${c.sources ? `<h2>Sources du thème</h2><ul>${c.sources.map(s => `<li>${fmt(s)}</li>`).join("")}</ul>` : ""}`;
 }
 
@@ -146,20 +154,20 @@ function lessons(t, c) {
   const L = c.lecons || [];
   const box = (titre, html) => `<div class="box"><h4>${esc(titre)}</h4>${html}</div>`;
   const encs = l => [].concat(l.encadre || [], l.encadres || []);
-  const block = b => `
-      ${(b.texte || []).map(x => `<p>${fmt(x)}</p>`).join("")}
-      ${b.points ? `<ul>${b.points.map(x => `<li>${fmt(x)}</li>`).join("")}</ul>` : ""}`;
+  const block = (b, src) => `
+      ${(b.texte || []).map(x => `<p>${fmt(withSrc(x, src))}</p>`).join("")}
+      ${b.points ? `<ul>${b.points.map(x => `<li>${fmt(withSrc(x, src))}</li>`).join("")}</ul>` : ""}`;
   app.innerHTML = head(t) + tabs(t, "lecons") +
     `<nav class="box toc" aria-label="Sommaire"><h4>Sommaire de la leçon</h4><ol>${L.map((l, i) => `<li><a href="#${t.id}-lecons" data-go="l${i}">${esc(l.titre)}</a></li>`).join("")}</ol></nav>` +
     L.map((l, i) => `
     <section class="lesson" id="l${i}">
       <h2>${esc(l.titre)}</h2>
-      ${block(l)}
-      ${(l.parties || []).map(pt => `<h3>${esc(pt.titre)}</h3>${block(pt)}`).join("")}
+      ${block(l, l.src)}
+      ${(l.parties || []).map(pt => `<h3>${esc(pt.titre)}</h3>${block(pt, pt.src || l.src)}`).join("")}
       ${l.retenir ? `<div class="box retenir"><h4>À retenir</h4><ul>${l.retenir.map(x => `<li>${fmt(x)}</li>`).join("")}</ul></div>` : ""}
       ${l.notions ? box("Notions clés", `<dl class="notions">${l.notions.map(n => `<dt>${esc(n.mot)}</dt><dd>${fmt(n.def)}</dd>`).join("")}</dl>`) : ""}
       ${l.chrono ? box("Repères", `<ol class="chrono">${l.chrono.map(d => `<li><b>${esc(d.date)}</b><span>${fmt(d.evt)}</span></li>`).join("")}</ol>`) : ""}
-      ${encs(l).map(e => box(e.titre, (Array.isArray(e.texte) ? e.texte : [e.texte]).map(x => `<p>${fmt(x)}</p>`).join(""))).join("")}
+      ${encs(l).map(e => box(e.titre, (Array.isArray(e.texte) ? e.texte : [e.texte]).map(x => `<p>${fmt(withSrc(x, e.src))}</p>`).join(""))).join("")}
       ${l.auteurs ? box("Auteurs à citer", `<ul>${l.auteurs.map(a => `<li>${fmt(a)}</li>`).join("")}</ul>`) : ""}
     </section>`).join("") + `
     <div class="row"><button class="btn" id="fin">J'ai fini les leçons, passer au quiz</button></div>`;
@@ -298,8 +306,33 @@ function exDoc(el, e, done, key) {
   el.querySelectorAll("details").forEach(x => x.addEventListener("toggle", ev => { if (ev.target.open) done(); }));
 }
 
+// ---------- bulle des sources ----------
+const pop = document.createElement("div");
+pop.className = "refpop"; pop.setAttribute("role", "tooltip"); pop.hidden = true;
+document.body.appendChild(pop);
+const hidePop = () => { pop.hidden = true; };
+document.addEventListener("click", e => {
+  const b = e.target.closest && e.target.closest(".ref");
+  if (!b) { if (!pop.contains(e.target)) hidePop(); return; }
+  e.preventDefault();
+  const k = b.dataset.ref;
+  if (!pop.hidden && pop.dataset.k === k && pop.dataset.at === String(b.getBoundingClientRect().top)) return hidePop();
+  pop.innerHTML = `<b>${refNum(k)}.</b> ${fmt(REFS[k] || "")}`;
+  pop.dataset.k = k;
+  pop.hidden = false;
+  const r = b.getBoundingClientRect(), w = Math.min(320, window.innerWidth - 24);
+  pop.style.width = w + "px";
+  pop.style.left = Math.max(12, Math.min(window.innerWidth - w - 12, r.left + r.width / 2 - w / 2)) + "px";
+  const below = r.bottom + 8, h = pop.offsetHeight;
+  pop.style.top = (below + h < window.innerHeight - 8 ? below : Math.max(8, r.top - h - 8)) + "px";
+  pop.dataset.at = String(r.top);
+});
+window.addEventListener("scroll", hidePop, { passive: true });
+document.addEventListener("keydown", e => { if (e.key === "Escape") hidePop(); });
+
 // ---------- navigation ----------
 async function route() {
+  hidePop();
   who();
   if (!unlocked()) return gate();
   const h = location.hash.replace("#", "");
@@ -309,6 +342,7 @@ async function route() {
   document.documentElement.style.setProperty("--c", color(t));
   app.innerHTML = `<p class="note">Chargement…</p>`;
   const c = await loadTheme(t);
+  REFS = (c && c.refs) || {};
   if (!c) { app.innerHTML = head(t) + `<div class="empty"><h2>Ce thème arrive bientôt</h2><p>Envoie ta matière (cours, photos de livres) pour qu'il soit rempli.</p></div>`; return; }
   ({ lecons: lessons, quiz, exos: exercises }[part] || overview)(t, c);
   window.scrollTo(0, 0);

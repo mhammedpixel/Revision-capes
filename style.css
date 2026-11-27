@@ -105,3 +105,7 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .who{margin:6px 0 0}
 .who a{color:var(--geo)}
 .who[data-etat="err"]::after{content:" · sauvegarde en attente";color:var(--ko)}
+.ref{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:20px;margin-left:2px;padding:0 4px;vertical-align:super;font:600 12px Inter,sans-serif;line-height:1;color:var(--c);background:transparent;border:1px solid var(--c);border-radius:8px;cursor:pointer}
+.ref:hover,.ref:focus-visible{background:var(--c);color:#fff}
+.refpop{position:fixed;z-index:50;padding:12px 14px;border-radius:12px;background:var(--paper);color:var(--ink);border:1px solid var(--line);box-shadow:0 8px 28px rgba(0,0,0,.18);font-size:15px;line-height:1.45}
+.refs li{margin:4px 0}
