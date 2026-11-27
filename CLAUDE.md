@@ -39,3 +39,7 @@ Le code n'est pas stocké en clair : `CODE_ACCES_SHA256` contient son empreinte.
 ## Publication
 
 Demander l'accord de M'hammed avant toute création de dépôt ou publication.
+
+## Cache des navigateurs
+
+À chaque publication, changer le numéro `window.VERSION` et les `?v=` dans `index.html` (même valeur partout), pour que les téléphones chargent les nouveaux fichiers au lieu de la copie en cache.

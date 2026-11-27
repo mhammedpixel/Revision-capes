@@ -25,7 +25,7 @@ function loadTheme(t) {
   if (!t.fichier) return Promise.resolve(null);
   if (!loading[t.id]) loading[t.id] = new Promise(res => {
     const s = document.createElement("script");
-    s.src = "contenu/" + t.fichier;
+    s.src = "contenu/" + t.fichier + "?v=" + (window.VERSION || "");
     s.onload = () => res(CONTENU[t.id] || null);
     s.onerror = () => res(null);
     document.body.appendChild(s);
