@@ -119,3 +119,11 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .episodes audio{width:100%;margin-top:8px}
 [hidden]{display:none!important}
 .frise b{white-space:normal}
+
+/* chronologie générale */
+.frise2{list-style:none;padding:0;margin:8px 0 0;border-left:3px solid var(--c);margin-left:6px}
+.frise2 li{position:relative;padding:14px 0 16px 20px;border-bottom:1px solid var(--line)}
+.frise2 li::before{content:"";position:absolute;left:-9px;top:21px;width:13px;height:13px;border-radius:50%;background:var(--c);border:2px solid var(--bg)}
+.frise2 .fd{font-size:26px;font-weight:800;line-height:1.1;color:var(--c);font-variant-numeric:tabular-nums}
+.frise2 .ft{font-size:18px;font-weight:600;line-height:1.3;margin-top:4px;color:var(--ink)}
+.frise2 .fr{font-size:14px;line-height:1.45;color:var(--soft);margin:6px 0 0}

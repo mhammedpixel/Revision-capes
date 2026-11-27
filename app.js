@@ -337,18 +337,43 @@ function exDoc(el, e, done, key) {
 
 // ---------- chronologie (histoire) ----------
 const year = d => { const m = String(d).match(/\d{3,4}/); return m ? +m[0] : 9999; };
+// résumé d'un repère : phrase de la leçon qui contient la même année et le plus de mots de l'événement
+const plain = s => String(s).replace(/\[\^[^\]]+\]/g, "").replace(/\*\*/g, "").trim();
+const lessonText = l => {
+  const out = [], add = a => (a || []).forEach(x => out.push(typeof x === "string" ? x : (x && (x.texte || x.def || x.evt)) || ""));
+  add(l.texte); add(l.points); add(l.retenir);
+  (l.parties || []).forEach(p => { add([].concat(p.texte || [])); add(p.points); });
+  [].concat(l.encadre || [], l.encadres || []).forEach(e => add([].concat(e.texte || [])));
+  return out.join(" ");
+};
+const motsDe = s => plain(s).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").split(/[^a-z0-9]+/).filter(w => w.length > 3);
+function resumeDe(d, L) {
+  if (d.resume) return d.resume;
+  const ys = String(d.date).match(/\d{3,4}/g) || [];
+  if (!ys.length) return "";
+  const evt = new Set(motsDe(d.evt)), best = { s: "", sc: 0 };
+  const scan = l => plain(lessonText(l)).split(/(?<=[.!?»])\s+(?=[A-ZÀ-ÖØ-Þ«0-9])/).forEach(s => {
+    if (s.length < 30 || !ys.some(y => new RegExp("(^|[^0-9])" + y + "([^0-9]|$)").test(s))) return;
+    const nb = (s.match(/\d{3,4}/g) || []).length, sc = motsDe(s).filter(w => evt.has(w)).length + 0.5 - 0.4 * Math.max(0, nb - 2);
+    if (sc > best.sc || (sc === best.sc && s.length < best.s.length)) { best.s = s; best.sc = sc; }
+  });
+  if (L[d.ch]) scan(L[d.ch]);
+  if (!best.s) L.forEach(scan);
+  if (!best.s || plain(best.s).toLowerCase() === plain(d.evt).toLowerCase()) return "";
+  return best.s.length > 260 ? best.s.slice(0, best.s.lastIndexOf(" ", 250)) + "…" : best.s;
+}
 function chronoPage(t, c) {
   const seen = new Set(), items = [];
   (c.lecons || []).forEach((l, i) => (l.chrono || []).forEach(d => {
     const k = d.date + "|" + d.evt;
-    if (!seen.has(k)) { seen.add(k); items.push({ date: d.date, evt: d.evt, y: year(d.date), ch: i, n: items.length }); }
+    if (!seen.has(k)) { seen.add(k); items.push({ date: d.date, evt: d.evt, resume: d.resume, y: year(d.date), ch: i, n: items.length }); }
   }));
   items.sort((a, b) => a.y - b.y || a.n - b.n);
   const L = c.lecons || [];
   app.innerHTML = head(t) + tabs(t, "chrono") + `
     <p class="lead">Toutes les dates des leçons, de la plus ancienne à la plus récente (${items.length} repères). Tape un mot pour filtrer.</p>
     <input class="filtre" id="flt" type="search" placeholder="Filtrer : Weimar, 1848, Algérie…" aria-label="Filtrer la chronologie">
-    <ol class="chrono frise" id="lst">${items.map(d => `<li data-q="${esc((d.date + " " + d.evt).toLowerCase())}"><b>${esc(d.date)}</b><span>${fmt(d.evt)}<small class="note"> · ${esc((L[d.ch] || {}).titre || "")}</small></span></li>`).join("")}</ol>`;
+    <ol class="frise2" id="lst">${items.map(d => { const r = resumeDe(d, L); return `<li data-q="${esc((d.date + " " + d.evt + " " + r).toLowerCase())}"><div class="fd">${esc(d.date)}</div><div class="ft">${fmt(d.evt)}</div>${r ? `<p class="fr">${fmt(r)}</p>` : ""}</li>`; }).join("")}</ol>`;
   filtre();
 }
 // ---------- définitions (géographie) ----------
