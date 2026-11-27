@@ -9,7 +9,7 @@ window.THEMES = [
   { id: "h4", disc: "histoire", titre: "Société, Église et pouvoir politique dans l'Occident médiéval, XIe-XVe siècles", fichier: "" },
   { id: "h5", disc: "histoire", titre: "Première mondialisation, Renaissance, humanisme et réformes, XVe-XVIIe siècles", fichier: "" },
   { id: "h6", disc: "histoire", titre: "L'Europe du XVIIIe siècle, Révolution française et Empire", fichier: "" },
-  { id: "h7", disc: "histoire", titre: "Le XIXe siècle français : économie, société et politique, métropole et colonies (1815-1914)", fichier: "" },
+  { id: "h7", disc: "histoire", titre: "Le XIXe siècle français : économie, société et politique, métropole et colonies (1815-1914)", fichier: "h7-xixe.js" },
   { id: "h8", disc: "histoire", titre: "Le XXe siècle : guerres mondiales, totalitarismes, génocides, guerre froide, construction européenne, décolonisation", fichier: "" },
   { id: "g1", disc: "geographie", titre: "Géographie de la population : démographie, distribution spatiale", fichier: "" },
   { id: "g2", disc: "geographie", titre: "Géographie de la mondialisation : acteurs, territoires, maritimisation, flux", fichier: "" },
