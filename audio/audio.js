@@ -37,6 +37,43 @@ window.AUDIO = {
    "fichier": "g3-06.mp3"
   }
  ],
+ "h3": [
+  {
+   "titre": "Introduction. La Méditerranée, espace de contacts et de conflits",
+   "duree": "2 min",
+   "fichier": "h3-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. L'horizon byzantin, du septième au neuvième siècle",
+   "duree": "7 min",
+   "fichier": "h3-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. L'irruption de l'Islam, du septième au dixième siècle",
+   "duree": "6 min",
+   "fichier": "h3-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. Byzance et les Latins : imitation, compétition, éloignement, du dixième au milieu du onzième siècle",
+   "duree": "6 min",
+   "fichier": "h3-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. L'Islam à l'horizon, dixième et onzième siècles",
+   "duree": "6 min",
+   "fichier": "h3-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. L'assaut contre l'Islam, du onzième au treizième siècle",
+   "duree": "7 min",
+   "fichier": "h3-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. La progressive et difficile intégration de Byzance au monde latin, du onzième au treizième siècle",
+   "duree": "6 min",
+   "fichier": "h3-06.mp3"
+  }
+ ],
  "h4": [
   {
    "titre": "Introduction. Le second Moyen Âge, un nouveau monde",
