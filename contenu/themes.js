@@ -3,7 +3,7 @@
 window.CODE_ACCES_SHA256 = "9304fbfd729e2ec250945911c0c44522d73786311a1deffc6cd6827a9614e2fd"; // empreinte du code d'accès
 
 window.THEMES = [
-  { id: "h1", disc: "histoire", titre: "La Grèce classique", fichier: "" },
+  { id: "h1", disc: "histoire", titre: "La Grèce classique", fichier: "h1-grece.js" },
   { id: "h2", disc: "histoire", titre: "Rome : République et Empire", fichier: "h2-republique.js" },
   { id: "h3", disc: "histoire", titre: "Contacts et conflits en Méditerranée, VIe-XIIIe siècles", fichier: "h3-mediterranee.js" },
   { id: "h4", disc: "histoire", titre: "Société, Église et pouvoir politique dans l'Occident médiéval, XIe-XVe siècles", fichier: "h4-moyen-age.js" },
