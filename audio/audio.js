@@ -37,6 +37,73 @@ window.AUDIO = {
    "fichier": "g3-06.mp3"
   }
  ],
+ "h4": [
+  {
+   "titre": "Introduction. Le second Moyen Âge, un nouveau monde",
+   "duree": "2 min",
+   "fichier": "h4-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. La réforme grégorienne, un tournant fondateur",
+   "duree": "3 min",
+   "fichier": "h4-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. La réforme grégorienne, un nouvel ordre social et seigneurial",
+   "duree": "3 min",
+   "fichier": "h4-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. Le dominium universel de l'Église",
+   "duree": "3 min",
+   "fichier": "h4-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. La seigneurie territoriale",
+   "duree": "3 min",
+   "fichier": "h4-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. Mobilité et stratification sociales",
+   "duree": "3 min",
+   "fichier": "h4-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. Théocratie pontificale et renouvellements impériaux",
+   "duree": "3 min",
+   "fichier": "h4-06.mp3"
+  },
+  {
+   "titre": "Chapitre 7. Les monarchies d'Occident, nouveaux modèles",
+   "duree": "4 min",
+   "fichier": "h4-07.mp3"
+  },
+  {
+   "titre": "Chapitre 8. Le laboratoire communal",
+   "duree": "3 min",
+   "fichier": "h4-08.mp3"
+  },
+  {
+   "titre": "Chapitre 9. Sociétés en crise, quatorzième et quinzième siècles",
+   "duree": "4 min",
+   "fichier": "h4-09.mp3"
+  },
+  {
+   "titre": "Chapitre 10. Division de la papauté et dynamiques politiques de la chrétienté latine",
+   "duree": "4 min",
+   "fichier": "h4-10.mp3"
+  },
+  {
+   "titre": "Chapitre 11. Un temps de révoltes et de séditions ?",
+   "duree": "4 min",
+   "fichier": "h4-11.mp3"
+  },
+  {
+   "titre": "Chapitre 12. Les mutations d'État",
+   "duree": "3 min",
+   "fichier": "h4-12.mp3"
+  }
+ ],
  "h5": [
   {
    "titre": "Introduction. Penser la Renaissance, de 1453 à 1559",
