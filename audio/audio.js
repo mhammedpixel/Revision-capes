@@ -37,6 +37,53 @@ window.AUDIO = {
    "fichier": "g3-06.mp3"
   }
  ],
+ "h1": [
+  {
+   "titre": "Introduction. La Grèce classique",
+   "duree": "2 min",
+   "fichier": "h1-00.mp3"
+  },
+  {
+   "titre": "Chapitre 1. Grecs et Perses",
+   "duree": "4 min",
+   "fichier": "h1-01.mp3"
+  },
+  {
+   "titre": "Chapitre 2. La pentékontaétie, ou Athènes entre deux guerres",
+   "duree": "4 min",
+   "fichier": "h1-02.mp3"
+  },
+  {
+   "titre": "Chapitre 3. La guerre du Péloponnèse",
+   "duree": "4 min",
+   "fichier": "h1-03.mp3"
+  },
+  {
+   "titre": "Chapitre 4. Citoyens et non-citoyens à Athènes",
+   "duree": "4 min",
+   "fichier": "h1-04.mp3"
+  },
+  {
+   "titre": "Chapitre 5. Citoyens et non-citoyens à Sparte, en Crète, en Béotie et en Thessalie",
+   "duree": "4 min",
+   "fichier": "h1-05.mp3"
+  },
+  {
+   "titre": "Chapitre 6. L'évolution démocratique à Athènes",
+   "duree": "4 min",
+   "fichier": "h1-06.mp3"
+  },
+  {
+   "titre": "Chapitre 7. L'évolution culturelle au cinquième siècle",
+   "duree": "4 min",
+   "fichier": "h1-07.mp3"
+  },
+  {
+   "titre": "Chapitre 8. Bilan du cinquième siècle",
+   "duree": "2 min",
+   "fichier": "h1-08.mp3"
+  }
+ ],
  "h2": [
   {
    "titre": "Introduction. La fin de la République romaine, un succès et une tragédie",
