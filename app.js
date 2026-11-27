@@ -1,0 +1,254 @@
+{
+const app = document.getElementById("app");
+window.CONTENU = window.CONTENU || {};
+
+// ---------- outils ----------
+const st = {
+  get(k, d) { try { const v = localStorage.getItem("capes:" + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem("capes:" + k, JSON.stringify(v)); } catch (e) {} }
+};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// texte simple : **gras** et *italique* autorisés
+const fmt = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const themeOf = id => (window.THEMES || []).find(t => t.id === id);
+const color = t => t && t.disc === "histoire" ? "var(--his)" : "var(--geo)";
+
+async function sha256(txt) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(txt));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+const loading = {};
+function loadTheme(t) {
+  if (CONTENU[t.id]) return Promise.resolve(CONTENU[t.id]);
+  if (!t.fichier) return Promise.resolve(null);
+  if (!loading[t.id]) loading[t.id] = new Promise(res => {
+    const s = document.createElement("script");
+    s.src = "contenu/" + t.fichier;
+    s.onload = () => res(CONTENU[t.id] || null);
+    s.onerror = () => res(null);
+    document.body.appendChild(s);
+  });
+  return loading[t.id];
+}
+
+function progress(id) {
+  const p = st.get("prog:" + id, {});
+  const n = (p.lecons ? 1 : 0) + (p.quiz != null ? 1 : 0) + (p.exos && p.exos.length ? 1 : 0);
+  return { p, pct: Math.round(n / 3 * 100) };
+}
+function saveProg(id, patch) { st.set("prog:" + id, Object.assign(st.get("prog:" + id, {}), patch)); }
+
+// ---------- code d'accès ----------
+function gate() {
+  app.innerHTML = `<form class="gate" id="gf">
+    <h1>Espace de révision</h1>
+    <p class="lead">Entre ton code d'accès pour ouvrir tes fiches.</p>
+    <label for="code" class="note">Code d'accès</label>
+    <input id="code" type="password" autocomplete="current-password" inputmode="text" autofocus>
+    <p class="err" id="err"></p>
+    <button class="btn" type="submit">Entrer</button></form>`;
+  document.getElementById("gf").addEventListener("submit", async e => {
+    e.preventDefault();
+    const err = document.getElementById("err");
+    if (!window.crypto || !crypto.subtle) { err.textContent = "Ce navigateur ne peut pas vérifier le code ici. Ouvre le site en https."; return; }
+    const h = await sha256(document.getElementById("code").value.trim());
+    if (h === window.CODE_ACCES_SHA256) { st.set("ok", h); route(); }
+    else err.textContent = "Code incorrect, réessaie.";
+  });
+}
+const unlocked = () => st.get("ok", "") === window.CODE_ACCES_SHA256;
+
+// ---------- accueil ----------
+function home() {
+  document.documentElement.style.removeProperty("--c");
+  const col = (disc, label) => {
+    const items = THEMES.filter(t => t.disc === disc).map(t => {
+      const { pct } = progress(t.id);
+      const c = color(t);
+      if (!t.fichier) return `<li><div class="tile off" style="--c:${c}"><span class="code">${esc(t.id.toUpperCase())}</span><span><b>${esc(t.titre)}</b><small>Bientôt : envoie ta matière</small></span></div></li>`;
+      return `<li><a class="tile" style="--c:${c}" href="#${esc(t.id)}"><span class="code">${esc(t.id.toUpperCase())}</span><span><b>${esc(t.titre)}</b><small>${pct} % du parcours</small><span class="bar"><i style="width:${pct}%"></i></span></span></a></li>`;
+    }).join("");
+    return `<section class="col" style="--c:${disc === "histoire" ? "var(--his)" : "var(--geo)"}"><h2>${label}</h2><ul class="tlist">${items}</ul></section>`;
+  };
+  const ready = THEMES.filter(t => t.fichier).map(t => {
+    const { pct } = progress(t.id);
+    return `<li><a class="tile" style="--c:${color(t)}" href="#${esc(t.id)}"><span class="code">${esc(t.id.toUpperCase())}</span><span><b>${esc(t.titre)}</b><small>${pct} % du parcours</small><span class="bar"><i style="width:${pct}%"></i></span></span></a></li>`;
+  }).join("");
+  app.innerHTML = `<h1>Tes 16 thèmes</h1>
+    <p class="lead">Pour chaque thème : d'abord les leçons, puis le quiz, puis les exercices (dissertation, analyse de documents).</p>
+    ${ready ? `<section class="col" style="margin-bottom:28px"><h2 style="color:var(--ink)">Prêts à réviser</h2><ul class="tlist">${ready}</ul></section>` : ""}
+    <div class="cols">${col("histoire", "Histoire")}${col("geographie", "Géographie")}</div>`;
+}
+
+// ---------- page d'un thème ----------
+function tabs(t, cur) {
+  const L = [["", "Vue d'ensemble"], ["lecons", "1. Leçons"], ["quiz", "2. Quiz"], ["exos", "3. Exercices"]];
+  return `<nav class="tabs" aria-label="Étapes">${L.map(([k, l]) => `<a href="#${t.id}${k ? "-" + k : ""}" class="${k === cur ? "on" : ""}">${l}</a>`).join("")}</nav>`;
+}
+function head(t) {
+  return `<a class="crumb" href="#accueil">← Tous les thèmes</a>
+    <div class="hero"><h1>${esc(t.titre)}</h1><p>${t.disc === "histoire" ? "Histoire" : "Géographie"} · ${esc(t.id.toUpperCase())}</p></div>`;
+}
+
+function overview(t, c) {
+  const { p } = progress(t.id);
+  const nEx = (c.exercices || []).length;
+  app.innerHTML = head(t) + tabs(t, "") + `
+    ${c.intro ? `<p class="lead">${fmt(c.intro)}</p>` : ""}
+    <div class="steps">
+      <a class="step ${p.lecons ? "done" : ""}" href="#${t.id}-lecons"><span class="n">1</span><b>Leçons</b><small>${(c.lecons || []).length} parties à lire</small></a>
+      <a class="step ${p.quiz != null ? "done" : ""}" href="#${t.id}-quiz"><span class="n">2</span><b>Quiz</b><small>${(c.quiz || []).length} questions${p.quiz != null ? ` · meilleur score ${p.quiz}/${(c.quiz || []).length}` : ""}</small></a>
+      <a class="step ${p.exos && p.exos.length ? "done" : ""}" href="#${t.id}-exos"><span class="n">3</span><b>Exercices</b><small>${(p.exos || []).length}/${nEx} faits</small></a>
+    </div>
+    ${c.sources ? `<h2>Sources du thème</h2><ul>${c.sources.map(s => `<li>${fmt(s)}</li>`).join("")}</ul>` : ""}`;
+}
+
+function lessons(t, c) {
+  const L = c.lecons || [];
+  app.innerHTML = head(t) + tabs(t, "lecons") + L.map((l, i) => `
+    <section class="lesson" id="l${i}">
+      <h2>${esc(l.titre)}</h2>
+      ${(l.texte || []).map(x => `<p>${fmt(x)}</p>`).join("")}
+      ${l.points ? `<ul>${l.points.map(x => `<li>${fmt(x)}</li>`).join("")}</ul>` : ""}
+      ${l.notions ? `<div class="box"><h4>Notions clés</h4><dl class="notions">${l.notions.map(n => `<dt>${esc(n.mot)}</dt><dd>${fmt(n.def)}</dd>`).join("")}</dl></div>` : ""}
+      ${l.chrono ? `<div class="box"><h4>Repères</h4><ol class="chrono">${l.chrono.map(d => `<li><b>${esc(d.date)}</b><span>${fmt(d.evt)}</span></li>`).join("")}</ol></div>` : ""}
+      ${l.auteurs ? `<div class="box"><h4>Auteurs à citer</h4><ul>${l.auteurs.map(a => `<li>${fmt(a)}</li>`).join("")}</ul></div>` : ""}
+      ${l.encadre ? `<div class="box"><h4>${esc(l.encadre.titre)}</h4><p>${fmt(l.encadre.texte)}</p></div>` : ""}
+    </section>`).join("") + `
+    <div class="row"><button class="btn" id="fin">J'ai fini les leçons, passer au quiz</button></div>`;
+  document.getElementById("fin").onclick = () => { saveProg(t.id, { lecons: true }); location.hash = t.id + "-quiz"; };
+}
+
+function quiz(t, c) {
+  const Q = shuffle(c.quiz || []);
+  let i = 0, score = 0;
+  const box = () => document.getElementById("qz");
+  app.innerHTML = head(t) + tabs(t, "quiz") + `<div id="qz"></div>`;
+  function show() {
+    if (i >= Q.length) {
+      const best = Math.max(score, st.get("prog:" + t.id, {}).quiz ?? 0);
+      saveProg(t.id, { quiz: best });
+      box().innerHTML = `<h2>Résultat</h2><div class="score">${score}/${Q.length}</div>
+        <p>${score / Q.length >= .8 ? "Très bien, tu peux passer aux exercices." : "Relis les leçons sur les points ratés, puis refais le quiz."}</p>
+        <div class="row"><button class="btn ghost" id="again">Refaire le quiz</button><a class="btn" href="#${t.id}-exos">Passer aux exercices</a></div>`;
+      document.getElementById("again").onclick = () => quiz(t, c);
+      return;
+    }
+    const q = Q[i];
+    box().innerHTML = `<p class="meter">Question ${i + 1} sur ${Q.length} · score ${score}</p>
+      <p class="q">${fmt(q.q)}</p>
+      <div class="opts">${q.choix.map((o, k) => `<button class="opt" data-k="${k}">${fmt(o)}</button>`).join("")}</div>
+      <div id="after"></div>`;
+    box().querySelectorAll(".opt").forEach(b => b.onclick = () => {
+      const k = +b.dataset.k;
+      box().querySelectorAll(".opt").forEach(x => { x.disabled = true; if (+x.dataset.k === q.bonne) x.classList.add("good"); });
+      if (k === q.bonne) score++; else b.classList.add("bad");
+      document.getElementById("after").innerHTML = `<div class="expl">${k === q.bonne ? "<strong>Bonne réponse.</strong> " : "<strong>Pas tout à fait.</strong> "}${fmt(q.expl || "")}</div>
+        <div class="row"><button class="btn" id="nx">${i + 1 < Q.length ? "Question suivante" : "Voir mon score"}</button></div>`;
+      document.getElementById("nx").onclick = () => { i++; show(); };
+      document.getElementById("nx").focus();
+    });
+  }
+  show();
+}
+
+function markExo(t, n) {
+  const p = st.get("prog:" + t.id, {});
+  const ex = new Set(p.exos || []); ex.add(n);
+  saveProg(t.id, { exos: [...ex] });
+}
+
+function exercises(t, c) {
+  const E = c.exercices || [];
+  const labels = { chrono: "Chronologie", cartes: "Cartes mémoire", dissertation: "Dissertation · épreuve 1", document: "Analyse de document · épreuve 2" };
+  app.innerHTML = head(t) + tabs(t, "exos") + E.map((e, n) => `<section class="exo" id="ex${n}"><span class="tag">${labels[e.type] || "Exercice"}</span><h3>${esc(e.titre)}</h3>${e.consigne ? `<p>${fmt(e.consigne)}</p>` : ""}<div class="body"></div></section>`).join("");
+  E.forEach((e, n) => {
+    const el = document.querySelector(`#ex${n} .body`);
+    ({ chrono: exChrono, cartes: exCartes, dissertation: exDiss, document: exDoc }[e.type] || (() => {}))(el, e, () => markExo(t, n), t.id + ":" + n);
+  });
+}
+
+function exChrono(el, e, done) {
+  let items = shuffle(e.items.map((x, k) => ({ ...x, k })));
+  const sorted = e.items.map((x, k) => k); // l'ordre du fichier est l'ordre correct
+  function draw(checked) {
+    el.innerHTML = `<ol class="order">${items.map((x, i) => `<li class="${checked ? (x.k === sorted[i] ? "good" : "bad") : ""}"><span>${fmt(x.evt)}${checked ? ` <b>(${esc(x.date)})</b>` : ""}</span>
+      <button class="mini" data-u="${i}" aria-label="Monter">↑</button><button class="mini" data-d="${i}" aria-label="Descendre">↓</button></li>`).join("")}</ol>
+      <div class="row"><button class="btn" data-check>Vérifier</button><button class="btn ghost" data-mix>Mélanger</button></div>
+      ${checked ? `<p>${items.every((x, i) => x.k === sorted[i]) ? "<strong>Parfait, tout est dans l'ordre.</strong>" : "Les lignes en rouge ne sont pas à leur place. Corrige et vérifie à nouveau."}</p>` : ""}`;
+    el.querySelectorAll("[data-u]").forEach(b => b.onclick = () => { const i = +b.dataset.u; if (i > 0) [items[i - 1], items[i]] = [items[i], items[i - 1]]; draw(false); });
+    el.querySelectorAll("[data-d]").forEach(b => b.onclick = () => { const i = +b.dataset.d; if (i < items.length - 1) [items[i + 1], items[i]] = [items[i], items[i + 1]]; draw(false); });
+    el.querySelector("[data-check]").onclick = () => { done(); draw(true); };
+    el.querySelector("[data-mix]").onclick = () => { items = shuffle(items); draw(false); };
+  }
+  draw(false);
+}
+
+function exCartes(el, e, done) {
+  const C = shuffle(e.cartes);
+  let i = 0;
+  function draw() {
+    const c = C[i];
+    el.innerHTML = `<p class="meter">Carte ${i + 1} sur ${C.length} · touche la carte pour la retourner</p>
+      <div class="flip"><button class="card" aria-label="Retourner la carte"><span class="in"><span class="f">${fmt(c.recto)}</span><span class="b">${fmt(c.verso)}</span></span></button></div>
+      <div class="row"><button class="btn ghost" data-p ${i === 0 ? "disabled" : ""}>Précédente</button><button class="btn" data-n>${i + 1 < C.length ? "Suivante" : "Recommencer"}</button></div>`;
+    const card = el.querySelector(".card");
+    card.onclick = () => card.classList.toggle("on");
+    el.querySelector("[data-p]").onclick = () => { i--; draw(); };
+    el.querySelector("[data-n]").onclick = () => { if (i + 1 >= C.length) { done(); i = 0; } else i++; draw(); };
+  }
+  draw();
+}
+
+function exDiss(el, e, done, key) {
+  const k = "brouillon:" + key;
+  const c = e.corrige || {};
+  el.innerHTML = `<div class="doc"><strong>Sujet :</strong> ${fmt(e.sujet)}</div>
+    ${e.conseils ? `<details><summary>Coups de pouce</summary><ul>${e.conseils.map(x => `<li>${fmt(x)}</li>`).join("")}</ul></details>` : ""}
+    <p><label for="ta-${esc(key)}">Écris ta problématique et ton plan (enregistré automatiquement sur cet appareil) :</label></p>
+    <textarea id="ta-${esc(key)}" placeholder="Problématique :&#10;I. …&#10;II. …&#10;III. …"></textarea>
+    <details class="corr"><summary>Voir le corrigé</summary>
+      ${c.definitions ? `<p><strong>Analyse des termes :</strong> ${fmt(c.definitions)}</p>` : ""}
+      ${c.problematique ? `<p><strong>Problématique :</strong> ${fmt(c.problematique)}</p>` : ""}
+      <ol class="plan">${(c.plan || []).map(pt => `<li><strong>${fmt(pt.titre)}</strong><ul>${(pt.sous || []).map(s => `<li>${fmt(s)}</li>`).join("")}</ul></li>`).join("")}</ol>
+      ${c.exemples ? `<p><strong>Exemples à mobiliser :</strong> ${fmt(c.exemples)}</p>` : ""}
+    </details>`;
+  const ta = el.querySelector("textarea");
+  ta.value = st.get(k, "");
+  ta.oninput = () => st.set(k, ta.value);
+  el.querySelector(".corr").addEventListener("toggle", ev => { if (ev.target.open) done(); });
+}
+
+function exDoc(el, e, done, key) {
+  const d = e.document || {};
+  el.innerHTML = `<div class="doc"><strong>${esc(d.titre)}</strong>${(d.texte || []).map(x => `<p>${fmt(x)}</p>`).join("")}<p class="src">${fmt(d.source)}</p></div>
+    ${(e.questions || []).map((q, i) => `<h4>${i + 1}. ${fmt(q.q)}</h4>
+      <textarea style="min-height:90px" data-i="${i}" aria-label="Ta réponse à la question ${i + 1}"></textarea>
+      <details><summary>Voir la correction</summary><p>${fmt(q.r)}</p></details>`).join("")}`;
+  el.querySelectorAll("textarea").forEach(ta => {
+    const k = "brouillon:" + key + ":" + ta.dataset.i;
+    ta.value = st.get(k, "");
+    ta.oninput = () => st.set(k, ta.value);
+  });
+  el.querySelectorAll("details").forEach(x => x.addEventListener("toggle", ev => { if (ev.target.open) done(); }));
+}
+
+// ---------- navigation ----------
+async function route() {
+  if (!unlocked()) return gate();
+  const h = location.hash.replace("#", "");
+  const [id, part] = h.split("-");
+  const t = themeOf(id);
+  if (!t) return home();
+  document.documentElement.style.setProperty("--c", color(t));
+  app.innerHTML = `<p class="note">Chargement…</p>`;
+  const c = await loadTheme(t);
+  if (!c) { app.innerHTML = head(t) + `<div class="empty"><h2>Ce thème arrive bientôt</h2><p>Envoie ta matière (cours, photos de livres) pour qu'il soit rempli.</p></div>`; return; }
+  ({ lecons: lessons, quiz, exos: exercises }[part] || overview)(t, c);
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+route();
+}

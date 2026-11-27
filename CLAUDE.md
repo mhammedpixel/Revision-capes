@@ -1,0 +1,40 @@
+# Site de révision CAPES histoire-géographie 2027
+
+Site statique (HTML, CSS, JavaScript, sans build) publié sur GitHub Pages. Tout est en français, pensé d'abord pour le téléphone.
+
+## Fichiers
+
+- `index.html`, `style.css`, `app.js` : le moteur du site. On n'y touche pas pour ajouter du contenu.
+- `contenu/themes.js` : la liste des 16 thèmes et l'empreinte SHA-256 du code d'accès.
+- `contenu/<id>-<nom>.js` : un fichier par thème rédigé (ex. `g3-environnement.js`).
+
+## Ajouter ou compléter un thème
+
+1. Créer `contenu/<id>-<nom>.js` sur le modèle de `g3-environnement.js` : `CONTENU.<id> = { intro, lecons, quiz, exercices, sources }`.
+2. Dans `contenu/themes.js`, remplir le champ `fichier` du thème. Tant qu'il est vide, l'accueil affiche « Bientôt ».
+
+### Format
+
+- `lecons` : liste de `{ titre, texte: [paragraphes], points?: [..], notions?: [{mot, def}], chrono?: [{date, evt}], auteurs?: [..], encadre?: {titre, texte} }`.
+- `quiz` : liste de `{ q, choix: [..], bonne: index (à partir de 0), expl }`. Vrai ou faux : `choix: ["Vrai", "Faux"]`.
+- `exercices` : liste d'objets avec un `type` :
+  - `chrono` : `items: [{date, evt}]` **dans l'ordre correct** (le site les mélange).
+  - `cartes` : `cartes: [{recto, verso}]`.
+  - `dissertation` : `sujet`, `conseils?`, `corrige: { definitions?, problematique?, plan: [{titre, sous: [..]}], exemples? }`.
+  - `document` : `document: {titre, texte: [..], source}`, `questions: [{q, r}]`.
+- Dans les textes : `**gras**` et `*italique*` seulement. Pas de HTML.
+
+## Règles de contenu
+
+- Ne rédiger qu'à partir des sources fournies par M'hammed (cours, photos de livres) et de celles qu'il autorise. Citer la source dans `sources`.
+- Paraphraser, ne pas recopier de longs passages des manuels.
+- Signaler clairement un document d'entraînement qui n'est pas une source authentique (champ `source`).
+- Ne pas inventer de contenu pour les thèmes vides.
+
+## Code d'accès
+
+Le code n'est pas stocké en clair : `CODE_ACCES_SHA256` contient son empreinte. Pour le changer : `echo -n "nouveaucode" | sha256sum`, puis coller le résultat. Cette protection décourage les curieux mais ne chiffre pas le contenu : les fichiers restent lisibles par quelqu'un qui connaît leur adresse.
+
+## Publication
+
+Demander l'accord de M'hammed avant toute création de dépôt ou publication.

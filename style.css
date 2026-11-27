@@ -1,0 +1,98 @@
+/*
+VOICE: calme, studieux, un cahier de révision soigné.
+IDEA: un atlas scolaire — chaque thème a sa couleur, comme les onglets d'un classeur.
+PICTURE: la carte du thème en tête, avec les 3 étapes du parcours en grand.
+COLOUR and TYPE: blanc, encre bleu-nuit, histoire = brique, géographie = bleu-vert, accent ocre. Literata + Inter.
+LAYOUT: une colonne lisible sur téléphone, grille de thèmes au-dessus de 700px.
+*/
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0f1a1e);--paper:light-dark(#f3f6f6,#172429);--ink:light-dark(#13262c,#e6eef0);--soft:light-dark(#536a70,#9fb3b8);
+--line:light-dark(#d5dfe1,#2a3b40);--geo:light-dark(#0f6e74,#4fb6bb);--his:light-dark(#a4472b,#e48a6c);--acc:light-dark(#c98a00,#f0bf4a);
+--ok:light-dark(#1d7a3e,#5fd18a);--ko:light-dark(#b3261e,#ff8a80);--c:var(--geo)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;line-height:1.1;text-wrap:balance;margin:0 0 .5em}
+h1{font-size:clamp(30px,6vw,46px)}h2{font-size:26px;margin-top:1.4em}h3{font-size:20px;margin-top:1.2em}
+a{color:var(--c)}
+.top{padding:14px max(5vw,16px);border-bottom:1px solid var(--line)}
+.brand{font:700 18px Literata,serif;color:var(--ink);text-decoration:none}
+.brand span{font:400 14px Inter,sans-serif;color:var(--soft);display:block}
+main{max-width:860px;margin:0 auto;padding:24px max(4vw,16px) 80px}
+.lead{color:var(--soft);max-width:62ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:12px;border:2px solid var(--c);background:var(--c);color:#fff;font:600 16px Inter,sans-serif;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--c)}
+.btn:focus-visible,.opt:focus-visible,.card:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+/* gate */
+.gate{max-width:420px;margin:8vh auto;text-align:center}
+.gate input{width:100%;font-size:20px;padding:14px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);text-align:center;letter-spacing:.1em;margin:12px 0}
+.err{color:var(--ko);min-height:1.5em}
+/* accueil */
+.cols{display:grid;gap:28px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:720px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.col h2{margin-top:0;color:var(--c)}
+.tlist{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tile{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center;padding:12px;border-radius:14px;background:var(--paper);color:var(--ink);text-decoration:none;border:2px solid transparent}
+a.tile:hover{border-color:var(--c)}
+.tile .code{width:52px;height:52px;border-radius:12px;background:var(--c);color:#fff;display:grid;place-items:center;font:700 18px Literata,serif}
+.tile.off{opacity:.55}.tile.off .code{background:var(--soft)}
+.tile b{display:block;font-weight:600;line-height:1.3}
+.tile small{color:var(--soft);font-size:14px}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--c)}
+/* thème */
+.crumb{font-size:15px;margin-bottom:12px;display:inline-block}
+.hero{background:var(--c);color:#fff;border-radius:20px;padding:24px;margin-bottom:24px}
+.hero h1{color:#fff}.hero p{margin:0;opacity:.9}
+.steps{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:620px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.step{display:block;padding:18px;border-radius:16px;border:2px solid var(--line);color:var(--ink);text-decoration:none;background:var(--bg)}
+.step:hover{border-color:var(--c)}
+.step .n{font:700 30px Literata,serif;color:var(--c)}
+.step b{display:block;font-size:19px}.step small{color:var(--soft)}
+.step.done{border-color:var(--ok)}.step.done .n::after{content:" ✓";color:var(--ok);font-size:22px}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 20px;padding-bottom:4px}
+.tabs a{flex:none;padding:10px 16px;border-radius:999px;background:var(--paper);color:var(--ink);text-decoration:none;font-weight:500;font-size:15px}
+.tabs a.on{background:var(--c);color:#fff}
+/* leçons */
+.lesson{border-top:1px solid var(--line);padding-top:8px}
+.lesson p,.lesson li{max-width:68ch}
+.box{background:var(--paper);border-radius:14px;padding:14px 18px;margin:14px 0}
+.box h4{margin:0 0 6px;font-size:15px;color:var(--c)}
+dl.notions dt{font-weight:600;margin-top:10px}dl.notions dd{margin:2px 0 0;color:var(--soft)}
+.chrono{list-style:none;padding:0;margin:0}
+.chrono li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.chrono b{color:var(--c);white-space:nowrap;font-variant-numeric:tabular-nums}
+/* quiz */
+.q{font-size:19px;font-weight:600;margin:8px 0 14px}
+.opts{display:grid;gap:10px}
+.opt{text-align:left;min-height:52px;padding:12px 16px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font:500 16px Inter,sans-serif;cursor:pointer}
+.opt.good{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--bg))}
+.opt.bad{border-color:var(--ko);background:color-mix(in srgb,var(--ko) 12%,var(--bg))}
+.expl{margin-top:14px;padding:12px 16px;border-left:4px solid var(--acc);background:var(--paper);border-radius:0 12px 12px 0}
+.meter{color:var(--soft);font-size:15px}
+.score{font:700 clamp(48px,12vw,80px) Literata,serif;color:var(--c);margin:10px 0}
+/* exos */
+.exo{border:2px solid var(--line);border-radius:16px;padding:18px;margin:18px 0}
+.exo h3{margin-top:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--c);background:var(--paper);padding:3px 10px;border-radius:999px;margin-bottom:8px}
+.order{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}
+.order li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:6px;align-items:center;padding:8px 10px;border-radius:12px;background:var(--paper)}
+.order li.good{outline:2px solid var(--ok)}.order li.bad{outline:2px solid var(--ko)}
+.mini{min-width:44px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:18px;cursor:pointer}
+.flip{perspective:900px;margin:12px 0}
+.card{width:100%;min-height:170px;border:0;padding:0;background:none;cursor:pointer;color:var(--ink);font:inherit}
+.card .in{position:relative;display:block;min-height:170px;transition:transform .45s;transform-style:preserve-3d}
+.card.on .in{transform:rotateY(180deg)}
+.card .f,.card .b{position:absolute;inset:0;display:grid;place-items:center;padding:18px;border-radius:16px;backface-visibility:hidden;text-align:center}
+.card .f{background:var(--c);color:#fff;font:700 22px Literata,serif}
+.card .b{background:var(--paper);transform:rotateY(180deg);font-size:16px}
+@media(prefers-reduced-motion:reduce){.card .in{transition:none}}
+textarea{width:100%;min-height:180px;font:16px/1.5 Inter,sans-serif;padding:12px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink)}
+.doc{background:var(--paper);border-radius:12px;padding:14px 18px;font-family:Literata,Georgia,serif;font-size:16px}
+.doc .src{font:13px Inter,sans-serif;color:var(--soft);margin-top:8px}
+details{margin:10px 0;border-radius:12px;background:var(--paper);padding:10px 16px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+.plan li{margin:6px 0}
+.note{font-size:14px;color:var(--soft)}
+.empty{padding:28px;border-radius:16px;background:var(--paper);text-align:center}
