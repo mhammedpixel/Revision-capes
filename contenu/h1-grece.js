@@ -4,7 +4,7 @@ L.push({
  "titre": "Introduction. La Grèce classique, de Clisthène à la mort d’Alexandre (508-323)",
  "src": ["l0", "c0"],
  "texte": [
-  "Ce thème suit deux livres de la même collection : **Edmond Lévy**, *La Grèce au Ve siècle. De Clisthène à Socrate*, et **Pierre Carlier**, *Le IVe siècle grec*. Les chapitres 1 à 8 portent sur le Ve siècle ; les chapitres sur le IVe siècle (Carlier) seront ajoutés prochainement.",
+  "Ce thème suit deux livres de la même collection : **Edmond Lévy**, *La Grèce au Ve siècle. De Clisthène à Socrate*, et **Pierre Carlier**, *Le IVe siècle grec*. Les chapitres 1 à 8 portent sur le Ve siècle (Lévy), les chapitres 9 à 19 sur le IVe siècle (Carlier).",
   "Les deux auteurs refusent les coupures trop simples. Pour Lévy, l’année 500 ne marque rien : l’histoire politique d’Athènes va de la chute de la tyrannie (510) et des réformes de Clisthène au rétablissement de la démocratie (403), suivi en 399 de la mort de Socrate. Pour la Grèce, la vraie coupure est 404, quand l’hégémonie passe d’Athènes à Sparte. Carlier commence donc en 405 (en 413 pour la Sicile) et va jusqu’à la mort d’Alexandre en juin 323."
  ],
  "parties": [
@@ -671,6 +671,826 @@ L.push({
   "Le Ve siècle reste surtout le grand siècle de l’art et de la littérature."
  ]
 });
+L.push({
+ "titre": "Chapitre 9. L’hégémonie de Sparte, de la victoire à la paix d’Antalcidas (405-386)",
+ "src": "c1",
+ "texte": [
+  "Après Aigos-potamoi (405), il n’y a plus qu’une seule grande puissance en Grèce, qui domine sur terre et sur mer : Sparte. Mais en moins de vingt ans, son impérialisme brutal, ses tensions sociales et le jeu de l’or perse la forcent à accepter une paix dictée par le Roi."
+ ],
+ "parties": [
+  {
+   "titre": "1. La victoire de Sparte et l’impérialisme de Lysandre",
+   "texte": [
+    "La guerre dure encore huit ans après la Sicile, faute d’expérience navale des Péloponnésiens. La différence se fait avec l’argent de **Cyrus le Jeune**, installé à Sardes en 407, qui finance son ami **Lysandre**. Après Aigos-potamoi, Athènes, affamée, doit détruire les Longs Murs et les murs du Pirée et « avoir mêmes amis et ennemis que les Lacédémoniens ».",
+    "Le slogan de la « liberté des Grecs » est vite oublié. Sparte confie à Lysandre une triple mission : installer des gouverneurs lacédémoniens, les **harmostes** ; remplacer les démocraties par des oligarchies ; lever un tribut annuel de **mille talents**. Lysandre installe des **décarchies** (conseils de dix) formées de ses amis, dont les crimes deviennent célèbres : Isocrate dira qu’elles ont tué plus de gens en trois mois qu’Athènes n’en a jugé pendant toute sa domination.",
+    "Lysandre reçoit des honneurs inouïs : il est le premier Grec à qui des cités dressent des autels comme à un dieu. En 404, il impose les **Trente** à Athènes. Mais son réseau personnel inquiète : dès 403, le roi **Pausanias** obtient des éphores de régler l’affaire athénienne, ce qui permet la restauration démocratique. Sparte abandonne les décarchies ; Lysandre, écarté, reste un facteur de tension."
+   ]
+  },
+  {
+   "titre": "2. Les affaires d’Asie et les Dix-Mille (403-397)",
+   "texte": [
+    "Sparte soumet d’abord les Éléens (400-399) au nom de l’« autonomie » de leurs cités périèques, prétexte souvent repris jusqu’en 371. Par les traités de 412, elle avait reconnu la suzeraineté du Roi sur les Grecs d’Asie.",
+    "Cyrus, rival de son frère **Artaxerxès II**, recrute des mercenaires grecs, avec l’appui officiel de Sparte : c’est l’expédition des **Dix-Mille**, racontée par Xénophon dans l’*Anabase*. À **Counaxa**, près de Babylone (401), les Grecs l’emportent mais Cyrus est tué. Leurs chefs assassinés, ils remontent par les montagnes jusqu’à la mer Noire (« *Thalatta ! Thalatta !* »). On y a vu la preuve de la faiblesse perse et de la supériorité des hoplites, mais la marche fut pénible et meurtrière.",
+    "Quand Tissapherne veut soumettre les Ioniens, Sparte envoie **Thibron** (400), puis l’habile **Dercylidas** : c’est la guerre avec le Roi. Pharnabaze pousse alors le Roi à une contre-offensive navale confiée à l’Athénien **Conon**."
+   ]
+  },
+  {
+   "titre": "3. Agésilas et la conspiration de Cinadon",
+   "texte": [
+    "À la mort d’Agis II (vers 398), **Agésilas**, son frère, boiteux, l’emporte sur Léotychidas, soupçonné d’être le fils d’Alcibiade, grâce à Lysandre.",
+    "En 397, la **conspiration de Cinadon**, jeune homme qui n’est pas un Égal, révèle la peur des Spartiates : il comptait sur la haine des hilotes, des néodamodes, des inférieurs et des périèques contre la petite minorité des Homoioi. Les éphores l’arrêtent.",
+    "Entre les Spartiates et les hilotes se sont développées des **catégories intermédiaires** : les **hypomeiones** (Spartiates déchus, incapables de payer leur écot aux syssities), les **néodamodes** (hilotes affranchis enrôlés comme hoplites depuis 424), les *nothoi* et les *mothakes*. Ils sont soldats, sans terre ni droits : une classe dangereuse. La loi attribuée à l’éphore **Épitadeus** permet de donner ou léguer le klèros, ce qui favorise la concentration des terres. Pour Carlier, ces inférieurs sont une clé de l’**impérialisme spartiate** : seule la guerre lointaine peut les occuper et les nourrir."
+   ]
+  },
+  {
+   "titre": "4. L’expédition d’Agésilas en Asie (396-394)",
+   "texte": [
+    "En 396, Agésilas part en Asie avec 2 000 néodamodes et 6 000 alliés, en se présentant comme un nouvel Agamemnon ; les béotarques l’empêchent de sacrifier à Aulis. Il écarte Lysandre, bat Tissapherne près de Sardes (le Roi fait exécuter le satrape) et pille l’Anatolie.",
+    "Mais le Roi a d’autres armes : la flotte de Conon et Pharnabaze, et surtout l’**or perse**, distribué en Grèce par le Rhodien Timocratès pour financer une guerre contre Sparte."
+   ]
+  },
+  {
+   "titre": "5. La guerre de Corinthe (395-386)",
+   "texte": [
+    "L’hostilité à Sparte existait avant l’or perse : à Thèbes, la faction d’**Isménias** ; à Corinthe, les démocrates ; à Athènes, le peuple nostalgique de l’Empire, alors que les propriétaires préfèrent la paix et que **Thrasybule** conseille d’abord la prudence.",
+    "En 395, une querelle entre Locriens et Phocidiens met aux prises Thèbes et Sparte ; Athènes s’allie à Thèbes. **Lysandre** est tué à **Haliarte** ; Pausanias, arrivé trop tard, est condamné. Athéniens, Thébains, Corinthiens et Argiens forment un conseil commun à Corinthe. Agésilas est rappelé d’Asie (394).",
+    "En 394, Sparte gagne à **Némée** et Agésilas à **Coronée**, mais la flotte spartiate est écrasée à **Cnide** par Conon et Pharnabaze. Conon reprend Cythère et, avec l’argent perse, fait reconstruire les **Longs Murs** d’Athènes. Corinthe et Argos forment une seule cité (*sympoliteia*). En 390, **Iphicrate** et ses **peltastes** (fantassins légers) tuent 270 Lacédémoniens près de Léchaion. Thrasybule tente de refaire l’Empire dans le nord de l’Égée et les Détroits (taxe de 5 % au Bosphore), mais il est tué à Aspendos (sans doute en 389)."
+   ]
+  },
+  {
+   "titre": "6. La paix d’Antalcidas ou paix du Roi (386)",
+   "texte": [
+    "Le Spartiate **Antalcidas** convainc les Perses que Conon reconstruit l’empire athénien avec leur argent. Un premier projet (392) échoue, notamment parce qu’Athènes refuse d’abandonner les Ioniens. Plus tard, avec 80 navires, Antalcidas menace le ravitaillement d’Athènes dans les Détroits, qui doit céder.",
+    "Le **rescrit royal** lu à Sardes n’est pas un traité entre égaux mais un **ordre assorti d’un ultimatum** : les cités d’Asie, Clazomènes et Chypre appartiennent au Roi ; les autres cités grecques sont **autonomes**, sauf Lemnos, Imbros et Scyros, laissées à Athènes. Le Roi obtient ce qu’on lui contestait depuis 479.",
+    "L’**autonomie** est un beau slogan aux interprétations variées. Jusqu’en 371, Sparte, garante (*prostatès*) de la paix du Roi, l’interprète à son profit pour briser les regroupements qui la gênent."
+   ]
+  }
+ ],
+ "retenir": [
+  "Après 405, Sparte est la seule grande puissance : harmostes, décarchies, tribut de mille talents.",
+  "Lysandre, honoré comme un dieu, est écarté par les rois et les éphores ; Sparte laisse restaurer la démocratie à Athènes (403).",
+  "Les Dix-Mille (Counaxa, 401) ; guerre de Sparte contre le Roi en Asie (400-394).",
+  "Conspiration de Cinadon (397) : les inférieurs, clé de l’impérialisme spartiate.",
+  "Guerre de Corinthe (395-386) : Haliarte, Némée, Coronée, Cnide (394) ; reconstruction des Longs Murs.",
+  "Paix du Roi (386) : les Grecs d’Asie au Roi, autonomie des autres cités, Sparte garante."
+ ],
+ "notions": [
+  {"mot": "Harmoste", "def": "Gouverneur lacédémonien installé dans une cité soumise à Sparte."},
+  {"mot": "Décarchie", "def": "Conseil oligarchique de dix hommes installé par Lysandre dans les cités."},
+  {"mot": "Néodamodes", "def": "« Nouveaux citoyens » : hilotes affranchis enrôlés comme hoplites, sans terre ni droits politiques."},
+  {"mot": "Hypomeiones", "def": "« Inférieurs » : Spartiates déchus, souvent faute de pouvoir payer leur écot aux syssities."},
+  {"mot": "Peltastes", "def": "Fantassins armés légèrement, utilisés avec succès par Iphicrate (390)."},
+  {"mot": "Sympoliteia", "def": "Union de deux cités en une seule, comme Corinthe et Argos pendant la guerre de Corinthe."},
+  {"mot": "Autonomie", "def": "Droit d’une cité à vivre selon ses lois : pas de garnison, pas de tribut, libre choix du régime ; slogan de la paix du Roi."}
+ ],
+ "chrono": [
+  {"date": "405", "evt": "Aigos-potamoi"},
+  {"date": "404", "evt": "Capitulation d’Athènes ; les Trente"},
+  {"date": "403", "evt": "Pausanias à Athènes ; restauration démocratique"},
+  {"date": "401", "evt": "Bataille de Counaxa ; retraite des Dix-Mille"},
+  {"date": "400", "evt": "Thibron en Asie : guerre avec le Roi"},
+  {"date": "397", "evt": "Conspiration de Cinadon"},
+  {"date": "396", "evt": "Agésilas part en Asie"},
+  {"date": "395", "evt": "Début de la guerre de Corinthe ; mort de Lysandre à Haliarte"},
+  {"date": "394", "evt": "Némée, Coronée, Cnide"},
+  {"date": "390", "evt": "Iphicrate près de Léchaion"},
+  {"date": "386", "evt": "Paix d’Antalcidas (paix du Roi)"}
+ ]
+});
+L.push({
+ "titre": "Chapitre 10. La fin de l’hégémonie spartiate, de la paix d’Antalcidas à Leuctres (386-371)",
+ "src": "c2",
+ "texte": [
+  "Après 386, Sparte, garante de la paix du Roi, impose son ordre à la Grèce d’Europe au nom de l’« autonomie ». Ses coups de force provoquent la libération de Thèbes (379) et la fondation d’une seconde Confédération athénienne (377). La compétition à trois s’achève par la défaite spartiate de Leuctres (371)."
+ ],
+ "parties": [
+  {
+   "titre": "1. L’ordre spartiate (386-379)",
+   "texte": [
+    "Au nom de l’autonomie, Agésilas oblige Thèbes à dissoudre la **Confédération béotienne** et Argos à se séparer de Corinthe, où rentrent les oligarques. Mais l’autonomie ne vaut pas pour les petits alliés : en 385, **Mantinée** est rasée et dispersée en quatre bourgades (le *diœcisme*) ; Phlionte doit accueillir ses exilés oligarques.",
+    "La démobilisation pose le problème des inférieurs : Sparte multiplie les expéditions lointaines. En 382, à l’appel d’Acanthe et d’Apollonie, elle attaque **Olynthe**, qui domine la Confédération chalcidienne. Les alliés peuvent désormais fournir de l’argent au lieu d’hommes, ce qui permet de payer des mercenaires. Olynthe capitule en 379.",
+    "En 382, **Phoibidas** s’empare par surprise de la **Cadmée**, citadelle de Thèbes, avec l’aide de **Léontiadès** : une oligarchie étroite prend le pouvoir, Isménias est exécuté pour « médisme ». Agésilas couvre Phoibidas. Pour Xénophon comme pour Plutarque, cette violation des serments est l’*hubris* qui attirera sur Sparte la vengeance divine. En 379, la domination (*archè*) de Sparte semble complète."
+   ]
+  },
+  {
+   "titre": "2. La libération de Thèbes (379)",
+   "texte": [
+    "Sept exilés rentrent secrètement d’Athènes ; déguisés en femmes lors d’un banquet, ils tuent les polémarques puis Léontiadès. L’harmoste spartiate renonce à défendre la Cadmée ; il sera condamné à mort à Sparte.",
+    "Thèbes adopte des institutions démocratiques proches de celles d’Athènes ; ses stratèges prennent le nom de **béotarques**, signe qu’elle veut à nouveau représenter toute la Béotie. Sous **Épaminondas** et **Pélopidas**, l’armée s’aguerrit ; à sa tête, le **bataillon sacré** de trois cents soldats d’élite permanents.",
+    "Au même moment, Isocrate publie le *Panégyrique* (380) : il appelle à l’union des Grecs contre le Barbare et soutient qu’Athènes mérite mieux l’hégémonie que Sparte."
+   ]
+  },
+  {
+   "titre": "3. Sphodrias et la seconde Confédération athénienne (378-377)",
+   "texte": [
+    "Au printemps 378, l’harmoste **Sphodrias** tente un raid nocturne sur le Pirée et échoue ; il est acquitté à Sparte. L’assemblée athénienne constate que la paix est rompue. Carlier se demande si les rois ne voulaient pas pousser Athènes à la guerre avant qu’elle ne se renforce.",
+    "Athènes se redresse vite : **Timothée** (fils de Conon), **Chabrias** et l’orateur **Callistratos** dirigent la guerre. Callistratos réorganise l’**eisphora** : les riches sont répartis en 100 **symmories**, et les plus riches de chacune doivent avancer l’impôt (*proeisphora*).",
+    "Le **décret d’Aristotélès** (février-mars 377), retrouvé sur l’Agora, fonde la **seconde Confédération athénienne**. Son but : obliger Sparte à respecter la paix du Roi. Elle est ouverte à tous, sauf aux sujets du Roi. Les alliés seront libres et autonomes : ni garnison, ni gouverneur, ni tribut. Athènes promet de ne plus acquérir aucune terre chez eux, donc plus de **clérouquies**. Un conseil commun, le **synédrion**, où chaque cité a une voix, vote avant l’assemblée athénienne. Au lieu du *phoros*, les alliés versent des **contributions** (*syntaxeis*)."
+   ]
+  },
+  {
+   "titre": "4. Trois grandes cités en compétition (377-371)",
+   "texte": [
+    "Les Thébains évitent la bataille rangée, ferment le Cithéron (376) et battent deux bataillons lacédémoniens à **Tégyres** (375). Sparte tente d’affamer Athènes, mais **Chabrias** gagne à **Naxos** (376) et les Cyclades rejoignent la Confédération ; **Timothée** l’emporte à **Alyzeia** (375). Une paix commune est renouvelée en 375-374, à la demande du Roi.",
+    "La guerre reprend à Corcyre, où la flotte athénienne finit par l’emporter (Iphicrate). Mais Thèbes, en soumettant brutalement la Béotie (remparts de Thespies abattus, **Platées rasée**), inquiète Athènes ; Isocrate écrit le *Plataïque* (372).",
+    "Au **congrès de Sparte** (juin 371), Athènes reconnaît l’hégémonie de Sparte sur terre et Sparte celle d’Athènes sur mer : la paix du Roi a deux « patrons ». Les Thébains demandent à jurer au nom de tous les Béotiens ; Agésilas refuse, Épaminondas lui demande en retour l’autonomie de la Laconie. Thèbes est exclue de la paix."
+   ]
+  },
+  {
+   "titre": "5. Leuctres (371)",
+   "texte": [
+    "Le roi **Cléombrote** envahit aussitôt la Béotie. Épaminondas convainc les autres béotarques de combattre dans la plaine de **Leuctres**. Après un combat de cavalerie qui masque son dispositif, il place ses meilleures troupes à l’**aile gauche**, sur une très grande profondeur, alors que les Lacédémoniens sont sur douze rangs : cette masse enfonce l’aile droite ennemie, là où se trouvent Cléombrote et les Spartiates.",
+    "Près de 1 000 Lacédémoniens sont tués ; sur les **700 Spartiates** présents, **400** meurent, avec le roi. Vingt jours après le congrès de Sparte, la cité exclue de la paix triomphe."
+   ]
+  }
+ ],
+ "retenir": [
+  "Sparte interprète l’« autonomie » à son profit : dissolution de la Confédération béotienne, diœcisme de Mantinée (385).",
+  "Prise de la Cadmée (382) puis libération de Thèbes (379) : Épaminondas, Pélopidas, bataillon sacré.",
+  "Raid de Sphodrias (378) ; seconde Confédération athénienne (377) : ni tribut ni clérouquies, synédrion, syntaxeis.",
+  "Congrès de Sparte (juin 371) : partage de l’hégémonie entre Sparte et Athènes, Thèbes exclue.",
+  "Leuctres (371) : le dispositif nouveau d’Épaminondas brise la phalange spartiate ; 400 Spartiates sur 700 tués."
+ ],
+ "notions": [
+  {"mot": "Diœcisme", "def": "Dispersion d’une cité en villages, imposée par Sparte à Mantinée en 385 (contraire du synœcisme)."},
+  {"mot": "Cadmée", "def": "Citadelle de Thèbes, occupée par les Spartiates de 382 à 379."},
+  {"mot": "Bataillon sacré", "def": "Troupe d’élite thébaine de trois cents soldats permanents."},
+  {"mot": "Synédrion", "def": "Conseil des alliés de la seconde Confédération athénienne, une voix par cité."},
+  {"mot": "Syntaxeis", "def": "« Contributions » des alliés de la seconde Confédération, mot choisi pour éviter celui de phoros."},
+  {"mot": "Symmories", "def": "Groupes de contribuables riches créés à Athènes en 378 pour lever l’eisphora."}
+ ],
+ "chrono": [
+  {"date": "386", "evt": "Paix du Roi ; dissolution de la Confédération béotienne"},
+  {"date": "385", "evt": "Diœcisme de Mantinée"},
+  {"date": "382", "evt": "Guerre contre Olynthe ; prise de la Cadmée"},
+  {"date": "380", "evt": "*Panégyrique* d’Isocrate"},
+  {"date": "379", "evt": "Libération de Thèbes ; capitulation d’Olynthe"},
+  {"date": "378", "evt": "Raid de Sphodrias"},
+  {"date": "377", "evt": "Décret d’Aristotélès : seconde Confédération athénienne"},
+  {"date": "376", "evt": "Victoire de Chabrias à Naxos"},
+  {"date": "375", "evt": "Tégyres ; Alyzeia ; paix commune"},
+  {"date": "371", "evt": "Congrès de Sparte ; bataille de Leuctres"}
+ ]
+});
+L.push({
+ "titre": "Chapitre 11. L’hégémonie de Thèbes (371-357)",
+ "src": "c3",
+ "texte": [
+  "Après Leuctres, Thèbes, sous l’impulsion d’Épaminondas et de Pélopidas, abat la puissance de Sparte et vise l’hégémonie sur toute la Grèce, sur terre et même sur mer. Mais ses moyens sont limités, et la bataille de Mantinée (362) laisse la Grèce dans « l’incertitude et la confusion » (Xénophon)."
+ ],
+ "parties": [
+  {
+   "titre": "1. Après Leuctres : Athènes et Jason de Phères",
+   "texte": [
+    "Athènes accueille froidement la nouvelle de Leuctres, mais en profite pour devenir la garante de la paix du Roi : à l’automne 371, les cités jurent à Athènes de respecter le traité du Roi et les votes d’Athènes et de ses alliés, et l’aide aux victimes d’une agression devient obligatoire.",
+    "L’« allié » de Thèbes, **Jason**, tyran de Phères et **tagos** de toute la Thessalie (10 000 hoplites, 8 000 cavaliers), impose un arbitrage qui laisse partir les survivants spartiates. On lui prête l’ambition de dominer la Grèce puis d’attaquer le Roi. Il est assassiné en 370, et ses meurtriers sont fêtés dans les cités.",
+    "Thèbes achève alors de reconstituer la Confédération béotienne (Orchomène reçoit d’abord la citoyenneté fédérale, avant d’être rasée quelques années plus tard) et soumet à son influence la Grèce centrale."
+   ]
+  },
+  {
+   "titre": "2. L’invasion de la Laconie et la fondation de Messène (370-369)",
+   "texte": [
+    "Leuctres renforce les démocrates dans le Péloponnèse. À Argos, après un complot oligarchique déjoué, plus de 1 200 riches sont exécutés à coups de bâton (le **scytalisme**). Mantinée se reconstruit ; les Arcadiens se fédèrent sous **Lycomédès** de Mantinée.",
+    "Appelés par les Arcadiens, Épaminondas et Pélopidas envahissent la **Laconie** à la fin de 370 : pour la première fois, les Spartiates voient l’ennemi sur leur sol. Agésilas défend la ville non fortifiée sans livrer bataille ; on promet la liberté aux hilotes qui combattent, et beaucoup de hilotes de Laconie restent fidèles.",
+    "Le pire est en **Messénie** : Épaminondas libère les hilotes messéniens et fonde sur l’Ithome la cité fortifiée de **Messène**. Sparte perd définitivement plus de la moitié de son territoire et les meilleures terres des Égaux. Elle est entourée d’ennemis : Messéniens, Arcadiens (qui fondent **Mégalopolis**), Argiens. Athènes, inquiète de la puissance thébaine, se porte alors au secours de Sparte sur le conseil de Callistratos."
+   ]
+  },
+  {
+   "titre": "3. La politique très active d’Épaminondas",
+   "texte": [
+    "Jugés pour avoir prolongé leur commandement, Épaminondas et Pélopidas transforment leur procès en triomphe. Thèbes proclame, comme les autres avant elle, qu’elle veut « libérer » les Grecs. Faute de sources thébaines, sa politique paraît confuse.",
+    "En Thessalie, Thèbes combat les tyrans de Phères : Pélopidas est capturé en 368 par Alexandre de Phères, puis meurt en 364 à **Cynoscéphales** en remportant la victoire. En 369, il obtient de Macédoine 50 otages, dont le jeune **Philippe**, qui apprend à Thèbes la politique grecque.",
+    "Dans le Péloponnèse, Épaminondas échoue devant Corinthe et en Achaïe, et les Arcadiens supportent de moins en moins la tutelle thébaine."
+   ]
+  },
+  {
+   "titre": "4. L’échec de la paix de 367 et la rivalité navale",
+   "texte": [
+    "En 367, au congrès de **Suse**, Pélopidas obtient du Roi une paix favorable à Thèbes : Messène autonome, flotte athénienne désarmée. Mais les Grecs refusent même de la jurer : le Roi ne fait plus peur, Thèbes non plus.",
+    "Athènes, avec **Timothée**, prend Samos (où elle installe une clérouquie) et domine l’Égée. Avec l’argent du Roi, Thèbes vote la construction de **cent trières** ; en 364, Épaminondas prend la mer et pousse **Byzance** à quitter la Confédération athénienne. Les révoltes de Naxos et de Céos montrent l’impopularité croissante de cette Confédération, dont les syntaxeis financent des guerres utiles surtout à Athènes. Mais la politique navale thébaine est un échec, abandonné après 363."
+   ]
+  },
+  {
+   "titre": "5. Mantinée (362) et ses suites",
+   "texte": [
+    "En 364, les Arcadiens prennent Olympie et utilisent les trésors sacrés pour payer leurs soldats d’élite, les *eparitoi* ; les Mantinéens s’y opposent, et l’Arcadie se divise. Épaminondas intervient pour rétablir l’autorité thébaine ; Mantinéens, Éléens, Achéens, Athéniens et Spartiates s’unissent contre lui.",
+    "À **Mantinée**, Épaminondas enfonce de nouveau les lignes ennemies avec son aile gauche massée, mais il est tué : la victoire ne sert à rien. Selon Xénophon, chacun dresse un trophée et « l’incertitude et la confusion furent plus grandes après qu’avant dans toute la Grèce ».",
+    "La **paix commune de 362-361** est la première qui ne soit pas une paix du Roi, affaibli par la révolte des satrapes. Messène y est admise ; Sparte refuse, et se retrouve isolée : le vieil Agésilas part se battre comme chef de mercenaires en Égypte.",
+    "Pour Carlier, Épaminondas a voulu dominer la Grèce avec des moyens très réduits, en maintenant des équilibres instables où Thèbes pouvait arbitrer : une politique semblable à son « ordre oblique », intervention ponctuelle et foudroyante au point décisif. De 361 à 357, Thèbes s’efface ; Alexandre de Phères pille même le Pirée, et Callistratos est condamné à mort par contumace."
+   ]
+  }
+ ],
+ "retenir": [
+  "Jason de Phères, tagos de Thessalie, menace un temps la Grèce ; il est assassiné en 370.",
+  "Hiver 370-369 : invasion de la Laconie et fondation de Messène ; Sparte perd la moitié de son territoire.",
+  "Athènes se porte au secours de Sparte contre Thèbes (370-369).",
+  "Paix de Suse (367) jamais jurée ; échec de la flotte thébaine (364-363).",
+  "Mantinée (362) : mort d’Épaminondas ; paix commune de 362-361, la première sans le Roi ; Sparte isolée."
+ ],
+ "notions": [
+  {"mot": "Tagos", "def": "Chef fédéral élu de la Thessalie ; Jason de Phères le devient avant 371."},
+  {"mot": "Scytalisme", "def": "Massacre à coups de bâton de plus de 1 200 riches par le peuple d’Argos, vers 370."},
+  {"mot": "Messène", "def": "Cité fondée par Épaminondas sur l’Ithome avec les hilotes messéniens libérés (370-369)."},
+  {"mot": "Mégalopolis", "def": "Nouvelle cité arcadienne fondée près de la frontière laconienne, par synœcisme de bourgades."},
+  {"mot": "Eparitoi", "def": "Troupes d’élite soldées de la Confédération arcadienne."},
+  {"mot": "Paix commune", "def": "Paix jurée par l’ensemble des cités grecques, garantissant l’autonomie de chacune."}
+ ],
+ "chrono": [
+  {"date": "371", "evt": "Paix jurée à Athènes après Leuctres"},
+  {"date": "370", "evt": "Assassinat de Jason de Phères"},
+  {"date": "370-369", "evt": "Invasion de la Laconie ; fondation de Messène"},
+  {"date": "369", "evt": "Philippe otage à Thèbes"},
+  {"date": "367", "evt": "Congrès de Suse"},
+  {"date": "364", "evt": "Cynoscéphales : mort de Pélopidas ; flotte d’Épaminondas"},
+  {"date": "362", "evt": "Bataille de Mantinée ; mort d’Épaminondas"},
+  {"date": "362-361", "evt": "Paix commune sans le Roi"}
+ ]
+});
+L.push({
+ "titre": "Chapitre 12. L’ascension de Philippe de Macédoine (360-346)",
+ "src": "c4",
+ "texte": [
+  "En 360, la Macédoine est au bord de l’effondrement. En quatorze ans, Philippe II en fait la plus grande puissance militaire du monde égéen et, par la paix de Philocrate et la fin de la troisième guerre sacrée (346), l’arbitre des affaires grecques."
+ ],
+ "parties": [
+  {
+   "titre": "1. La Macédoine avant Philippe",
+   "texte": [
+    "Selon Hérodote, la dynastie des **Argéades** (ou Téménides) vient d’Argos et descend d’Héraclès. Thucydide distingue trois Macédoines : la basse Macédoine, cœur du royaume ; les terres conquises entre l’Axios et le Strymon ; la **haute Macédoine**, faite de peuples aux royautés propres.",
+    "Grecs ou barbares ? L’opposition tient moins à la langue qu’à la culture (*paideia*) : les cités jugent les coutumes macédoniennes trop différentes. Mais la cour d’Archélaos apprécie Euripide, et le grec est la langue de commandement de l’armée d’Alexandre : ou le macédonien est un dialecte grec, ou les Macédoniens sont devenus bilingues.",
+    "Le pays est riche (blé, troupeaux, bois, or et argent) et peuplé, mais faible : seule la cavalerie des **Hétairoi** (compagnons) est forte, les princes de haute Macédoine refusent souvent l’autorité royale, et les querelles dynastiques se répètent. De 399 à 360, invasions illyriennes et assassinats se succèdent ; en 360, **Perdiccas III** est tué par l’Illyrien **Bardylis** avec 4 000 soldats."
+   ]
+  },
+  {
+   "titre": "2. Les débuts du règne (360-357)",
+   "texte": [
+    "À vingt-deux ou vingt-trois ans, **Philippe** est acclamé par l’assemblée macédonienne. Il élimine ses rivaux, dont Argaios soutenu par Athènes, achète un répit à Bardylis (il épouse sa fille et lui paie sans doute tribut) et signe en 359 une paix avec Athènes en lui laissant le champ libre à **Amphipolis**.",
+    "En deux ans, il forge la meilleure armée de l’époque : plus de « compagnons à pied » (*pezhetairoi*), un corps d’élite d’**hypaspistes** inspiré du bataillon sacré thébain qu’il a connu comme otage, un équipement plus léger. Puis il prend Amphipolis (357), sans doute en vertu d’un **pacte secret** avec Athènes (Amphipolis contre Pydna), qu’il ne respecte pas : il garde Amphipolis et prend aussi Pydna."
+   ]
+  },
+  {
+   "titre": "3. La guerre des Alliés et la politique d’Eubule (357-355)",
+   "texte": [
+    "En 357, Chios, Rhodes, Cos et Byzance, soutenues par **Mausole**, dynaste de Carie, quittent la seconde Confédération : c’est la **guerre des Alliés**. Chabrias est tué devant Chios ; après la défaite d’Embata, Timothée est exilé. En 355, un ultimatum d’**Artaxerxès III Ochos** oblige Athènes à reconnaître l’indépendance des révoltés. La politique de restauration impériale menée depuis 394 a échoué.",
+    "Les riches, épuisés par l’eisphora et les **triérarchies**, veulent la paix ; Isocrate (*Sur la paix*) et Xénophon (*Revenus*) la défendent. L’orateur **Eubule** fait affecter les excédents du budget au **théôrikon**, la caisse des spectacles, devenue une caisse d’assistance aux pauvres. Il gère très bien les finances (travaux, nouvelles trières) et défend une stratégie défensive. Mais cette loi rend difficile de financer une guerre : proposer d’y toucher expose à une accusation d’illégalité (*graphè paranomôn*).",
+    "Pendant ce temps, Philippe chasse Athènes des côtes macédoniennes : Potidée (356), donnée à Olynthe, puis Méthone (355-354), où il perd un œil."
+   ]
+  },
+  {
+   "titre": "4. La troisième guerre sacrée et l’entrée de Philippe en Grèce (357-352)",
+   "texte": [
+    "Delphes est administrée par le **Conseil amphictionique**, où celui qui contrôle la Thessalie a la majorité. Thèbes, qui la contrôle en 357, fait condamner Spartiates et Phocidiens à d’énormes amendes. Le Phocidien **Philomélos** s’empare de Delphes ; à l’automne 356, l’amphictionie déclare la **guerre sacrée**.",
+    "Philomélos meurt à Néon (355), mais **Onomarchos** utilise les trésors d’Apollon pour payer plus de 20 000 mercenaires et s’allie aux tyrans de Phères. Les Thessaliens appellent **Philippe**, battu deux fois par Onomarchos en 353. Au printemps 352, il remporte la victoire du **Champ de Crocus** (9 000 Phocidiens tués) et domine la Thessalie.",
+    "Il est arrêté aux **Thermopyles** par des contingents athéniens, spartiates et achéens. Pour la première fois depuis les guerres médiques, une armée venue du nord menace la Grèce centrale. Puis il se porte en Thrace et menace les Détroits, vitaux pour le blé d’Athènes : en 351, il domine un arc de plus de mille kilomètres, des Thermopyles à la Propontide."
+   ]
+  },
+  {
+   "titre": "5. Démosthène et la chute d’Olynthe (351-348)",
+   "texte": [
+    "Dans la **Ire Philippique** (sans doute 351), **Démosthène**, trente-trois ans, affirme que la situation dépend de l’énergie des Athéniens et propose une guerre de harcèlement en Macédoine. La majorité reste fidèle à la politique défensive d’Eubule.",
+    "En 349, Philippe attaque **Olynthe**, qui s’est rapprochée d’Athènes. Dans les trois **Olynthiennes**, Démosthène réclame des secours et attaque la loi sur le théôrikon. Mais Athènes est détournée par la révolte de l’**Eubée** (349-348), qu’elle doit laisser indépendante. Les renforts arrivent trop tard : Olynthe tombe en 348, en partie par trahison, et est détruite."
+   ]
+  },
+  {
+   "titre": "6. La paix de Philocrate et la fin de la guerre sacrée (346)",
+   "texte": [
+    "Philippe propose la paix. Athènes tente aussi une alliance panhellénique contre lui (Eschine parle à Mégalopolis), qui échoue. Au début de 346, le tyran phocidien **Phalaicos**, lié à Philippe, ferme les Thermopyles aux Athéniens : Athènes doit traiter vite.",
+    "Dix ambassadeurs, dont **Philocrate**, **Démosthène** et **Eschine**, vont à Pella. Les 18 et 19 élaphèbolion, l’assemblée vote la paix et l’alliance sur la base du **statu quo**, conditions d’Antipater ; les Phocidiens sont exclus de fait, à l’instigation de Philocrate et de Démosthène. La seconde ambassade traîne, et Philippe ne jure qu’à Phères, à trois jours des Thermopyles.",
+    "Eschine promet que Philippe abaissera Thèbes ; Démosthène dissuade Athènes d’envoyer des troupes, qui seraient des « otages ». Phalaicos livre les Thermopyles ; les Phocidiens capitulent. Leur sort est remis à l’amphictionie : confédération dissoute, villes rasées, amende énorme. Philippe reçoit leurs deux sièges amphictioniques et préside en septembre 346 les **jeux Pythiques** : il est devenu l’arbitre de la Grèce."
+   ]
+  }
+ ],
+ "retenir": [
+  "En 360, la Macédoine est menacée de toutes parts ; Philippe la sauve par la diplomatie et une armée nouvelle (pezhetairoi, hypaspistes).",
+  "357 : prise d’Amphipolis ; guerre des Alliés, qui affaiblit la seconde Confédération (fin en 355).",
+  "Eubule : paix, bonne gestion, excédents au théôrikon.",
+  "Troisième guerre sacrée (356-346) : Champ de Crocus (352), Philippe arrêté aux Thermopyles.",
+  "Démosthène : Ire Philippique (351), Olynthiennes ; chute d’Olynthe (348).",
+  "Paix de Philocrate (346) : capitulation des Phocidiens, Philippe membre de l’amphictionie et arbitre de la Grèce."
+ ],
+ "notions": [
+  {"mot": "Argéades", "def": "Dynastie royale de Macédoine, dite originaire d’Argos et issue d’Héraclès."},
+  {"mot": "Hétairoi", "def": "« Compagnons » : cavalerie aristocratique du roi de Macédoine."},
+  {"mot": "Hypaspistes", "def": "Corps professionnel de fantassins d’élite créé par Philippe pour entourer le roi."},
+  {"mot": "Théôrikon", "def": "Caisse des spectacles d’Athènes, qui reçoit les excédents sous Eubule et sert d’aide aux pauvres."},
+  {"mot": "Triérarchie", "def": "Liturgie qui charge un riche d’équiper et de commander une trière pendant un an."},
+  {"mot": "Graphè paranomôn", "def": "Accusation publique contre l’auteur d’un décret contraire aux lois."},
+  {"mot": "Amphictionie", "def": "Association des peuples voisins de Delphes et des Thermopyles, qui administre le sanctuaire d’Apollon."}
+ ],
+ "chrono": [
+  {"date": "360", "evt": "Mort de Perdiccas III ; avènement de Philippe"},
+  {"date": "359", "evt": "Paix entre Philippe et Athènes"},
+  {"date": "357", "evt": "Prise d’Amphipolis ; début de la guerre des Alliés"},
+  {"date": "356", "evt": "Philomélos prend Delphes ; guerre sacrée déclarée"},
+  {"date": "355", "evt": "Fin de la guerre des Alliés ; politique d’Eubule"},
+  {"date": "352", "evt": "Champ de Crocus ; Philippe arrêté aux Thermopyles"},
+  {"date": "351", "evt": "Ire Philippique de Démosthène"},
+  {"date": "349-348", "evt": "Guerre d’Olynthe ; Olynthiennes"},
+  {"date": "348", "evt": "Prise et destruction d’Olynthe"},
+  {"date": "346", "evt": "Paix de Philocrate ; capitulation des Phocidiens"}
+ ]
+});
+L.push({
+ "titre": "Chapitre 13. L’établissement de la domination macédonienne en Grèce (346-334)",
+ "src": "c5",
+ "texte": [
+  "De la paix de Philocrate au départ d’Alexandre pour l’Asie, Philippe puis son fils imposent leur domination aux cités : Chéronée (338), la ligue de Corinthe (338-337), puis la destruction de Thèbes (335)."
+ ],
+ "parties": [
+  {
+   "titre": "1. Les grands axes de la politique de Philippe",
+   "texte": [
+    "Pour Démosthène, toute la politique de Philippe est un complot contre Athènes. Carlier en doute : Philippe est d’abord un **souverain balkanique**. Ses expéditions les plus nombreuses visent les **Illyriens** et les **Thraces** (campagnes de 342 à 339 jusqu’à la mer Noire et au Danube), pour protéger ses frontières et exploiter les mines de Thrace. Il fait de l’**Épire** un protectorat : il épouse Olympias (357) et met sur le trône son beau-frère Alexandre le Molosse (343).",
+    "L’armée, toujours en campagne, est à la fois l’instrument et une cause de l’impérialisme macédonien : la démobiliser ferait des mécontents. L’objectif le plus prometteur est l’**Asie** ; or on ne peut y partir en laissant derrière soi des cités hostiles. Philippe a de nombreux atouts en Grèce (Thessalie, amphictionie, cités du Péloponnèse qui craignent Sparte).",
+    "En 346, **Isocrate**, âgé de quatre-vingt-dix ans, lui demande dans le *Philippe* de réconcilier les Grecs et de les mener contre les Perses, au besoin jusqu’à « anéantir entièrement la royauté perse »."
+   ]
+  },
+  {
+   "titre": "2. Philippe et Athènes (346-340)",
+   "texte": [
+    "La vie politique athénienne se divise entre partisans de l’entente (**Eschine**) et de la fermeté (**Démosthène**, **Hypéride**). Démosthène met en garde les Péloponnésiens (*IIe Philippique*, 344). Philippe multiplie les offres (révision de la paix, Halonnèse, arbitrage), que Démosthène et Hégésippe font rejeter. **Philocrate**, accusé de haute trahison par Hypéride, est condamné à mort par contumace ; Eschine est acquitté de justesse (343).",
+    "Athènes contre Philippe partout : en Acarnanie, en Eubée (confédération eubéenne alliée sans payer de contribution), en Chersonèse. Démosthène prononce la *IIIe Philippique* (341) et s’allie à **Byzance**. En 340, Philippe échoue devant **Périnthe** et **Byzance**, puis capture le convoi de blé athénien de 230 navires : Athènes déclare la guerre."
+   ]
+  },
+  {
+   "titre": "3. L’affaire d’Amphissa et l’alliance d’Athènes et de Thèbes (339)",
+   "texte": [
+    "À l’amphictionie, Eschine répond à une accusation contre Athènes en dénonçant la culture de la terre sacrée par les Locriens d’**Amphissa** : une nouvelle guerre sacrée est votée, et à l’automne les amphictions en confient la direction à Philippe. Démosthène accuse Eschine d’avoir « introduit la guerre en Attique ».",
+    "En novembre 339, Philippe franchit les cols de l’Œta et occupe **Élatée**. Démosthène convainc Athènes d’envoyer ses troupes à la frontière et d’offrir à **Thèbes** une alliance très généreuse : Athènes paie les deux tiers des dépenses, le commandement sur terre revient à Thèbes. Les alliés tiennent l’hiver, mais Philippe tourne leur position par Amphissa, et ils se replient sur Chéronée."
+   ]
+  },
+  {
+   "titre": "4. Chéronée (338) et la paix de Démade",
+   "texte": [
+    "Fin août 338, à **Chéronée**, Philippe feint de reculer devant les Athéniens, et la cavalerie d’**Alexandre**, dix-huit ans, attaque le point faible de la ligne grecque. C’est la victoire macédonienne.",
+    "**Thèbes** est durement traitée : garnison sur la Cadmée, oligarchie de trois cents partisans du roi. À Athènes, un décret d’Hypéride promet la citoyenneté aux métèques et la liberté aux esclaves qui s’enrôlent. Philippe, qui ne veut pas d’un long siège, accorde par l’intermédiaire de **Démade** une paix douce : ni garnison, ni changement de régime, Orôpos rendue à Athènes ; mais la seconde Confédération est dissoute et la Chersonèse abandonnée."
+   ]
+  },
+  {
+   "titre": "5. La ligue de Corinthe (338-337)",
+   "texte": [
+    "Philippe envahit la Laconie, puis réunit les Grecs à **Corinthe** pendant l’hiver 338-337 : tous, sauf Sparte, jurent une **paix commune**. Nouveautés : on s’engage à ne renverser ni la royauté de Philippe ni les constitutions en place, et à ne tolérer ni partage des terres, ni abolition des dettes, ni libération d’esclaves ; un **Conseil** (*synédrion*) et un chef militaire, l’**hègémôn**, garantissent la paix.",
+    "Philippe est élu hègémôn et fait voter la guerre contre le Roi, coupable des sacrilèges de 480. L’Empire perse est en pleine anarchie (assassinat d’Artaxerxès III en 338). Au printemps 336, **Parménion** passe en Asie, accueilli en libérateur par les cités grecques de la côte."
+   ]
+  },
+  {
+   "titre": "6. La mort de Philippe et les débuts d’Alexandre (336-334)",
+   "texte": [
+    "Philippe a fait de la noblesse macédonienne une aristocratie de cour (les pages royaux). Son septième mariage, avec **Cléopâtre**, nièce d’**Attale**, menace la succession d’Alexandre ; Olympias se réfugie en Épire. En juillet 336, au mariage de sa fille avec Alexandre le Molosse, Philippe est **assassiné** par **Pausanias**. Une complicité d’Alexandre ne peut être totalement exclue.",
+    "Alexandre se fait reconnaître par les Thessaliens, l’amphictionie et la ligue de Corinthe, élimine ses rivaux (Attale), fait campagne jusqu’au Danube et en Illyrie (335). **Darius III** finance une révolte en Grèce ; **Thèbes** se soulève. Alexandre la prend et remet son sort au Conseil de la ligue : elle est **entièrement rasée** et ses habitants vendus (335). Athènes, qui doit livrer ses orateurs antimacédoniens, s’en tire grâce à Démade avec le seul exil de Charidème. À l’automne 335, Alexandre se fait confirmer la direction de la guerre contre les Perses."
+   ]
+  }
+ ],
+ "retenir": [
+  "Philippe est d’abord un roi balkanique (Thrace, Illyrie, Épire) ; la Grèce est un préalable à l’Asie.",
+  "Démosthène contre Eschine ; échec de Philippe à Périnthe et Byzance (340) ; guerre déclarée.",
+  "Élatée (339) : Démosthène obtient l’alliance d’Athènes et de Thèbes.",
+  "Chéronée (338) : victoire de Philippe et d’Alexandre ; paix douce pour Athènes, dure pour Thèbes.",
+  "Ligue de Corinthe (338-337) : paix commune, synédrion, hègémôn, maintien de l’ordre social ; guerre contre la Perse.",
+  "336 : assassinat de Philippe ; 335 : Thèbes rasée par Alexandre."
+ ],
+ "notions": [
+  {"mot": "Hègémôn", "def": "Chef militaire de la ligue de Corinthe, élu par le Conseil : Philippe puis Alexandre."},
+  {"mot": "Ligue de Corinthe", "def": "Nom donné par les historiens à la paix commune de 338-337 garantie par un conseil et un hègémôn macédonien."},
+  {"mot": "Philippisants", "def": "Partisans de l’entente avec Philippe dans les cités (Eschine, Philocrate à Athènes)."},
+  {"mot": "Eisangélie", "def": "Accusation de haute trahison à Athènes (contre Philocrate, 343)."},
+  {"mot": "Pages royaux", "def": "Fils de la haute noblesse macédonienne au service du roi, ce qui les attache à sa personne."}
+ ],
+ "chrono": [
+  {"date": "346", "evt": "*Philippe* d’Isocrate"},
+  {"date": "343", "evt": "Philocrate condamné ; Eschine acquitté"},
+  {"date": "342-339", "evt": "Campagnes de Philippe en Thrace"},
+  {"date": "341", "evt": "*IIIe Philippique*"},
+  {"date": "340", "evt": "Sièges de Périnthe et de Byzance ; guerre avec Athènes"},
+  {"date": "339", "evt": "Affaire d’Amphissa ; prise d’Élatée ; alliance Athènes-Thèbes"},
+  {"date": "338", "evt": "Bataille de Chéronée ; paix de Démade"},
+  {"date": "338-337", "evt": "Ligue de Corinthe"},
+  {"date": "336", "evt": "Parménion en Asie ; assassinat de Philippe"},
+  {"date": "335", "evt": "Destruction de Thèbes"}
+ ]
+});
+L.push({
+ "titre": "Chapitre 14. La conquête de l’Orient par Alexandre (334-323)",
+ "src": "c6",
+ "texte": [
+  "En mai 334, Alexandre franchit l’Hellespont. En moins de quatre ans, il inflige trois grandes défaites au Grand Roi ; en moins de dix ans, il conquiert tout l’Empire perse jusqu’à l’Indus. Mais rien n’était joué d’avance, et Alexandre meurt en 323 sans avoir eu le temps d’organiser son empire."
+ ],
+ "parties": [
+  {
+   "titre": "1. L’Empire perse à la veille de la conquête",
+   "texte": [
+    "Selon Polybe, la cause profonde de l’expédition est la conviction de Philippe que les Macédoniens sont supérieurs aux Perses, depuis les Dix-Mille et Agésilas ; le prétexte est la vengeance des guerres médiques. Il faut se garder d’une illusion rétrospective : l’Empire perse n’était pas condamné.",
+    "L’Empire compte vingt **satrapies**, gouvernées par de grands aristocrates qui lèvent le **tribut**, surtout en métaux précieux. Les Perses respectent les organisations, langues et religions locales ; la langue administrative est l’**araméen**. Depuis Xerxès, ils ont renoncé aux conquêtes : l’Empire, pacifique et tolérant, mérite mieux que les jugements sur son « despotisme » et sa « décadence ».",
+    "Mais son armée n’est pas conçue pour une invasion d’une telle ampleur : l’armée permanente se réduit aux **Mille**."
+   ]
+  },
+  {
+   "titre": "2. La conquête de la façade méditerranéenne (334-331)",
+   "texte": [
+    "Alexandre laisse **Antipater** en Europe et part avec un peu plus de 30 000 fantassins et 4 500 cavaliers, trésor presque vide. Les satrapes refusent la terre brûlée proposée par **Memnon de Rhodes** et sont battus au **Granique** (334). Alexandre licencie sa flotte à Milet et décide de **conquérir la mer par la terre**, en prenant les ports. Il tranche le **nœud gordien** à Gordion.",
+    "À **Issos** (novembre 333), il attaque la garde royale ; Darius s’enfuit et laisse sa famille, traitée avec égards. Tyr et Gaza résistent des mois. En **Égypte** (332-331), accueilli en libérateur, il fonde **Alexandrie** et se fait saluer comme « fils » d’Ammon à Siwa.",
+    "En 331, il refuse l’offre de Darius (toutes les terres à l’ouest de l’Euphrate) ; à Parménion qui l’aurait acceptée « s’il était Alexandre », il répond qu’il l’accepterait « s’il était Parménion ». À **Gaugamèles** (331), avec une double phalange, il frappe à nouveau la garde royale ; Darius fuit encore."
+   ]
+  },
+  {
+   "titre": "3. Au cœur de l’Empire (331-330)",
+   "texte": [
+    "Babylone et Suse s’ouvrent ; Alexandre honore les dieux locaux et nomme le Perse **Mazaios** satrape de Babylonie. Il s’empare d’immenses trésors. En Perside, il rencontre une vraie résistance et frappe de terreur. Pendant ce temps, le roi de Sparte **Agis III** se soulève, assiège Mégalopolis, mais est vaincu par Antipater.",
+    "Au printemps 330, Alexandre fait incendier le **palais de Persépolis** : vengeur des Grecs, il montre aussi à l’Asie que la royauté de Darius est anéantie. Puis **Darius** est tué par **Bessos** : Alexandre célèbre ses funérailles et se présente désormais comme son **successeur** et son vengeur."
+   ]
+  },
+  {
+   "titre": "4. La guerre dans les hautes satrapies (330-327)",
+   "texte": [
+    "En Bactriane et en Sogdiane, l’armée est harcelée par une guérilla. Alexandre mène quatre ans de pacification impitoyable, fonde des colonies qui portent son nom et gagne les aristocrates iraniens : en 327, il épouse **Roxane**, fille du seigneur sogdien Oxyartès.",
+    "Les Macédoniens sont las et irrités par les égards envers les Iraniens. Alexandre élimine **Philotas** puis fait tuer **Parménion** (330), tue **Cleitos** dans un banquet, tente d’imposer la **proskynèse** (geste perse de vénération), échoue, et se venge de **Callisthène** après le complot des pages. Il recrute 30 000 jeunes Iraniens entraînés à la macédonienne, les « épigones »."
+   ]
+  },
+  {
+   "titre": "5. L’Inde et le retour (327-324)",
+   "texte": [
+    "En Inde, le roi Taxile s’allie à lui ; Alexandre bat **Pôros** et ses éléphants après avoir franchi l’**Hydaspe**. Sur l’**Hyphase**, ses soldats refusent d’aller plus loin : il s’incline devant de prétendus présages défavorables. La descente de l’Indus est très dure (il est gravement blessé), et la traversée du désert de **Gédrosie** très meurtrière ; l’amiral **Néarque** reconnaît la route maritime vers le golfe Persique.",
+    "À son retour, il punit les satrapes qui ont abusé de son absence ; son trésorier **Harpale** s’enfuit avec 5 000 talents vers Athènes. Le **rescrit de Suse** (324) impose aux cités le retour des bannis, en violation de l’autonomie et des règles de la ligue de Corinthe ; il demande aussi un culte en son honneur."
+   ]
+  },
+  {
+   "titre": "6. La fusion des aristocraties et la mort d’Alexandre (324-323)",
+   "texte": [
+    "À **Suse** (324), Alexandre épouse deux princesses achéménides et fait épouser des Iraniennes à ses compagnons ; les « mariages » de 10 000 soldats sont reconnus. Après la mutinerie des Macédoniens (à Opis selon Arrien), un banquet de réconciliation l’entend prier pour la **concorde** (*homonoia*) entre Macédoniens et Perses dans l’exercice du pouvoir.",
+    "Il charge **Cratère** de ramener les vétérans et de remplacer Antipater, qui reste en Macédoine : une crise couve. Le **13 juin 323**, à Babylone, Alexandre meurt de fièvre à trente-deux ans et huit mois, alors qu’il prépare une expédition en Arabie.",
+    "Plutarque en a fait un philosophe de l’unité du genre humain. Pour Carlier, il a seulement voulu associer deux aristocraties, macédonienne et iranienne, ce qui reste d’une extrême audace. « Homme pressé, Alexandre a eu le temps de conquérir un empire, non d’en façonner l’organisation. »"
+   ]
+  }
+ ],
+ "retenir": [
+  "L’Empire perse du IVe siècle est pacifique et tolérant, mais sans grande armée permanente.",
+  "Granique (334), Issos (333), Gaugamèles (331) : trois victoires sur les Perses.",
+  "Stratégie : conquérir la mer par la terre (Tyr, Gaza, Égypte, Alexandrie).",
+  "330 : incendie de Persépolis, mort de Darius ; Alexandre successeur des Achéménides.",
+  "Hautes satrapies et Inde (330-325) : guérilla, Roxane, Hydaspe, refus de l’Hyphase.",
+  "Noces de Suse (324), rescrit sur les bannis ; mort à Babylone le 13 juin 323."
+ ],
+ "notions": [
+  {"mot": "Satrapie", "def": "Province de l’Empire perse, gouvernée par un satrape chargé surtout de lever le tribut."},
+  {"mot": "Proskynèse", "def": "Geste de vénération dû au roi perse, qu’Alexandre tente en vain d’imposer aux Grecs et aux Macédoniens."},
+  {"mot": "Épigones", "def": "30 000 jeunes Iraniens recrutés et entraînés à la macédonienne par Alexandre."},
+  {"mot": "Rescrit de Suse", "def": "Ordre d’Alexandre (324) obligeant les cités à reprendre leurs bannis."},
+  {"mot": "Homonoia", "def": "Concorde : Alexandre la demande aux dieux entre Macédoniens et Perses (banquet de 324)."}
+ ],
+ "chrono": [
+  {"date": "334", "evt": "Passage de l’Hellespont ; victoire du Granique"},
+  {"date": "333", "evt": "Bataille d’Issos"},
+  {"date": "332", "evt": "Sièges de Tyr et de Gaza ; entrée en Égypte"},
+  {"date": "332-331", "evt": "Fondation d’Alexandrie ; oracle de Siwa"},
+  {"date": "331", "evt": "Bataille de Gaugamèles"},
+  {"date": "330", "evt": "Incendie de Persépolis ; mort de Darius III"},
+  {"date": "327", "evt": "Mariage avec Roxane"},
+  {"date": "324", "evt": "Noces de Suse ; rescrit sur les bannis"},
+  {"date": "323", "evt": "Mort d’Alexandre à Babylone (13 juin)"}
+ ]
+});
+L.push({
+ "titre": "Chapitre 15. La Grèce d’Occident au IVe siècle (413-323)",
+ "src": "c7",
+ "texte": [
+  "Les colonies grecques de Sicile et de Grande-Grèce font pleinement partie du monde grec par la culture et la religion, mais elles forment une zone militaire et politique à part. Au IVe siècle, leur histoire est dominée par la guerre contre Carthage, la tyrannie de Denys de Syracuse, puis l’œuvre de Timoléon."
+ ],
+ "parties": [
+  {
+   "titre": "1. La Sicile après 413 et l’invasion carthaginoise (410-405)",
+   "texte": [
+    "Les cités siciliennes connaissent les mêmes maux qu’au Ve siècle : luttes entre riches et pauvres, tensions entre anciens et nouveaux citoyens, **transferts fréquents de populations** par les tyrans, méfiance envers Syracuse. Syracuse sort victorieuse mais appauvrie de l’expédition athénienne ; les **mercenaires campaniens** apparaissent. Sa démocratie se radicalise (tirage au sort sous Dioclès), et **Hermocrate** est exilé.",
+    "Appelée par **Ségeste**, Carthage, jusque-là satisfaite de sa zone (*epikrateia*) en Sicile occidentale, intervient en 410. En 409, **Hannibal** prend **Sélinonte** en moins de dix jours, puis Himère ; en 406, **Agrigente** est évacuée et pillée ; en 405, Géla et Camarine sont abandonnées."
+   ]
+  },
+  {
+   "titre": "2. Denys l’Ancien prend le pouvoir (406-405)",
+   "texte": [
+    "**Denys**, vingt-cinq ans, ancien proche d’Hermocrate, accuse les stratèges de trahison, se fait élire stratège, puis chef unique de l’armée avec pleins pouvoirs. Par un faux attentat, comme Pisistrate, il obtient une garde de 600 puis plus de 1 000 hommes.",
+    "Fin 405, il signe avec Carthage une paix qui lui laisse la Sicile occidentale et proclame l’« autonomie » des cités de l’Est, mais garantit son pouvoir à Syracuse. Il fortifie **Ortygie**, citadelle réservée à ses gardes et à ses amis, et redistribue les terres confisquées à ses amis, à des mercenaires et à des « nouveaux citoyens » (*neopolitai*).",
+    "Il soumet ensuite l’est de l’île : Catane et Naxos sont rasées, leurs habitants vendus. Il agrandit les remparts de Syracuse et rassemble des artisans : c’est alors qu’aurait été inventée la **catapulte**."
+   ]
+  },
+  {
+   "titre": "3. Les guerres contre Carthage et l’Italie du Sud",
+   "texte": [
+    "En 397, Denys prend et rase **Motyè**, principale base punique. La contre-offensive carthaginoise (396) détruit Messine et assiège Syracuse, qui résiste ; les Carthaginois repartent. La paix de 392 confirme les gains de Denys, qu’un décret athénien appelle « archonte de Sicile ».",
+    "Allié aux Lucaniens « barbares », il bat la **Ligue italiote** sur l’Elléporos (388) et libère les prisonniers sans rançon ; **Rhégion** capitule en 387 après onze mois de siège. Maître du détroit de Messine, il est l’homme le plus puissant d’Europe.",
+    "Il contrôle l’**Adriatique** (colonies à Lissos, Issa, Ancône, Adria), soumet les pirates et pille Pyrgi en Étrurie. Allié de Sparte, il aide Antalcidas à imposer la paix du Roi (387-386)."
+   ]
+  },
+  {
+   "titre": "4. La tyrannie et ses représentations",
+   "texte": [
+    "L’assemblée continue de se réunir, mais pour approuver le tyran ; la vraie force est dans Ortygie et les gardes. Les dépenses sont énormes : Denys multiplie les expédients (parures des femmes confisquées au nom de Déméter, monnaie d’étain à cours forcé).",
+    "Sa figure inspire la réflexion sur la tyrannie : chez **Platon** (*République*, VIII-IX), le démagogue devenu tyran est comme un loup, toujours dans la crainte de ses sujets. Les anecdotes sur la méfiance de Denys doivent beaucoup à cet archétype. Il attire à sa cour poètes et philosophes (Platon, Aristippe). Isocrate, à l’inverse, le loue d’avoir défendu la Sicile grecque contre Carthage."
+   ]
+  },
+  {
+   "titre": "5. Denys le Jeune, Dion et Platon (367-344)",
+   "texte": [
+    "**Denys le Jeune** succède à son père en 367. **Dion**, son beau-frère, disciple de Platon, fait venir le philosophe : toute la cour se met à la géométrie, mais Denys ne veut rien changer à son pouvoir et exile Dion. Sa politique extérieure est prudente (paix avec Carthage, alliance avec Tarente d’**Archytas**).",
+    "En 357, Dion débarque avec 800 mercenaires et est accueilli en libérateur, mais devient vite impopulaire, puis est assassiné par l’Athénien Callippos. La Sicile retombe dans la division ; Denys II revient en 346. Platon recommande de renoncer à une meilleure constitution s’il faut l’obtenir par des massacres."
+   ]
+  },
+  {
+   "titre": "6. Timoléon et l’Italie du Sud (344-323)",
+   "texte": [
+    "En 346-345, **Corinthe**, métropole de Syracuse, envoie **Timoléon**. Denys II capitule et finit maître d’école à Corinthe. Timoléon fait raser Ortygie et le palais, chasse les petits tyrans et bat les Carthaginois sur le **Crimisos** (339).",
+    "Ses constitutions modérées durent peu, mais le **repeuplement** des cités par des colons venus de Grèce et la reconstruction d’Agrigente et de Géla comptent à long terme. Vers 337, il dépose le pouvoir : une abdication exceptionnelle.",
+    "En Italie du Sud, l’effondrement syracusain laisse les cités grecques face aux **Brettiens**, aux Lucaniens et aux Messapiens : Tarente appelle Archidamos III de Sparte puis le roi d’Épire. La piraterie reprend. **Rome**, engagée dans les guerres samnites, s’impose : en 327, Naples devient son alliée."
+   ]
+  }
+ ],
+ "retenir": [
+  "Grèce d’Occident : unité culturelle avec la Grèce égéenne, mais zone politique séparée.",
+  "Carthage reprend l’offensive (409-405) : Sélinonte, Himère, Agrigente.",
+  "Denys l’Ancien (406-367) : tyrannie militaire, Ortygie, guerres contre Carthage, empire de part et d’autre du détroit et en Adriatique.",
+  "Denys le Jeune, Dion et Platon : l’échec du « roi-philosophe ».",
+  "Timoléon (344-337) : chute des tyrans, victoire du Crimisos, repeuplement de la Sicile.",
+  "Fin du siècle : pression des peuples italiens et montée de Rome."
+ ],
+ "notions": [
+  {"mot": "Epikrateia", "def": "Zone de Sicile occidentale contrôlée par Carthage."},
+  {"mot": "Ortygie", "def": "Presqu’île de Syracuse transformée par Denys en citadelle du tyran."},
+  {"mot": "Neopolitai", "def": "« Nouveaux citoyens », souvent esclaves affranchis, favorisés par Denys."},
+  {"mot": "Ligue italiote", "def": "Fédération de cités grecques d’Italie du Sud opposée à Denys."},
+  {"mot": "Mercenaires campaniens", "def": "Soldats italiens recrutés en Sicile depuis 415-413, facteur d’instabilité."}
+ ],
+ "chrono": [
+  {"date": "413", "evt": "Désastre athénien en Sicile"},
+  {"date": "409", "evt": "Prise de Sélinonte et d’Himère par Carthage"},
+  {"date": "406", "evt": "Prise d’Agrigente ; Denys au pouvoir"},
+  {"date": "405", "evt": "Paix entre Carthage et Denys"},
+  {"date": "397", "evt": "Prise de Motyè"},
+  {"date": "396", "evt": "Siège carthaginois de Syracuse"},
+  {"date": "388", "evt": "Victoire de Denys sur l’Elléporos"},
+  {"date": "387", "evt": "Capitulation de Rhégion"},
+  {"date": "367", "evt": "Mort de Denys l’Ancien ; Denys le Jeune"},
+  {"date": "357", "evt": "Expédition de Dion"},
+  {"date": "339", "evt": "Victoire de Timoléon sur le Crimisos"},
+  {"date": "327", "evt": "Naples alliée de Rome"}
+ ]
+});
+L.push({
+ "titre": "Chapitre 16. Sociétés et économies en Grèce au IVe siècle",
+ "src": "c8",
+ "texte": [
+  "La société athénienne du IVe siècle est l’une des mieux connues de l’Antiquité grâce aux **orateurs attiques** (Lysias, Isée, le corpus démosthénien). Mais chaque plaideur déforme les faits selon ses intérêts : il faut se demander si un cas reflète la règle ou l’exception.",
+  "Carlier met en garde contre une opposition trop simple entre l’**homo politicus** du Ve siècle et l’**homo œconomicus** du IVe : les statuts juridiques restent les mêmes et les mentalités évoluent lentement. Statut juridique et rôle économique ne coïncident pas : il y a des artisans citoyens, métèques ou esclaves, riches ou pauvres."
+ ],
+ "parties": [
+  {
+   "titre": "1. Les esclaves",
+   "texte": [
+    "Selon l’historien Ctésiclès, un recensement de **Démétrios de Phalère** (entre 317 et 307) aurait compté **21 000 citoyens, 10 000 métèques et 400 000 esclaves**. Ce dernier chiffre est sans doute exagéré, mais divers indices montrent que les esclaves étaient très nombreux : même les paysans pauvres du *Ploutos* d’Aristophane (388) en ont plusieurs.",
+    "Les esclaves travaillent partout : maisons, champs, ateliers (le père de Démosthène a des esclaves couteliers et fabricants de lits), **mines du Laurion** dont l’exploitation reprend nettement à partir de 355. Athènes possède aussi plusieurs centaines d’**esclaves publics** (gardiens de prison, vérificateurs des poids et mesures, sous-greffiers). Un esclave coutelier vaut 500 à 600 drachmes, un esclave mineur 180 selon Xénophon : l’achat d’un esclave est peu onéreux.",
+    "L’esclave n’a pas de droits, mais un citoyen qui maltraite gravement un esclave peut être poursuivi par une action publique pour violences (**graphè hubreôs**). Les conditions sont très inégales : les mineurs ont une vie misérable, tandis que les esclaves « vivant à part » (**chôris oikountes**), qui tiennent une échoppe et versent une redevance (**apophora**) à leur maître, jouissent d’une relative indépendance et peuvent amasser un pécule. Certains obtiennent leur **affranchissement**.",
+    "Il existe aussi une **dépendance de type hilotique** : outre les hilotes de Sparte, les **Pénestes** de Thessalie, les clarotes de Crète, les **Mariandyniens** d’Héraclée du Pont, les Kyllyriens de Syracuse. Ce sont des autochtones attachés à la terre, au statut héréditaire, qu’on ne peut vendre à l’étranger.",
+    "L’esclavage est une évidence pour la plupart des Grecs, mais il est contesté : le rhéteur **Alcidamas** proclame que « la nature ne fait de personne un esclave ». **Aristote** répond en définissant l’esclave comme un « **instrument animé** » au service du maître et en défendant l’idée d’un **esclavage par nature**, tout en admettant que certains esclaves ne le sont pas par nature."
+   ]
+  },
+  {
+   "titre": "2. Les femmes",
+   "texte": [
+    "La femme athénienne est toute sa vie sous l’autorité d’un tuteur (**kurios**) : son père, puis son mari. Le mariage est précédé d’un engagement solennel devant témoins (**engyè**) entre le père et le futur époux. La dot accompagne l’épouse mais doit être restituée en cas de répudiation.",
+    "Une fille sans frère est **épiclère** : elle n’hérite pas vraiment mais transmet l’héritage, et doit épouser son plus proche parent paternel ; l’archonte l’attribue au terme de la procédure d’**epidikasia**.",
+    "Dans l’*Économique* de **Xénophon**, Ischomaque épouse une jeune fille de moins de quinze ans et lui enseigne son rôle : **l’intérieur à la femme, l’extérieur à l’homme**. L’adultère de l’épouse est durement puni alors que l’infidélité du mari paraît naturelle ; Apollodore distingue les courtisanes pour le plaisir, les concubines (**pallakai**) et les épouses pour la descendance légitime. Le **gynécée** est interdit aux hommes étrangers à la famille.",
+    "Les femmes ont pourtant un rôle religieux central (les **Thesmophories**, en l’honneur de Déméter) et une influence politique indirecte. Les Spartiates passent pour dominés par leurs femmes. Nulle part elles ne participent directement à la vie politique : c’est le ressort comique de *L’Assemblée des femmes* d’Aristophane (**392**). Dans *La République* (vers 380), **Platon** admet certaines femmes parmi les gardiens et les philosophes, ce qui suppose la suppression de la famille dans cette classe."
+   ]
+  },
+  {
+   "titre": "3. Citoyens et non-citoyens",
+   "texte": [
+    "Pour Aristote, le citoyen se définit par la participation au pouvoir politique et à l’exercice de la justice. À Athènes, la citoyenneté reste une **caste fermée** : en 403, Thrasybule veut l’accorder aux métèques qui ont combattu les Trente, mais **Archinos** le fait condamner pour illégalité (**graphè paranomôn**). La loi de Périclès sur la double ascendance athénienne est remise en vigueur ; les octrois sont rares (princes étrangers, banquiers comme **Pasion** et **Phormion**).",
+    "Les **métèques** sont pourtant bien accueillis : vers 355, Xénophon (*Sur les revenus*) propose des mesures pour les attirer à Athènes. Lysias et Aristote eux-mêmes sont des métèques. Sparte, à l’inverse, est connue pour ses expulsions d’étrangers (**xénélasies**).",
+    "Les **périèques** ne sont pas des étrangers mais des autochtones des zones marginales du territoire, au statut inférieur. Ceux de Sparte sont lacédémoniens et servent dans l’armée. Certaines annexions en créent de nouveaux : les gens d’**Orôpos** devenu athénien ne deviennent pas citoyens."
+   ]
+  },
+  {
+   "titre": "4. Riches et pauvres à Athènes",
+   "texte": [
+    "En **378**, **Callistratos** réorganise l’**eisphora** (impôt exceptionnel sur la fortune) en **100 symmories** ; 300 Athéniens très riches avancent l’impôt au trésor (**proeisphora**). En **358/357**, la **loi de Périandre** répartit la triérarchie entre les **1 200** plus riches. Les 300 ont tous plus de 3 ou 4 talents, les 1 200 plus d’un talent.",
+    "Les sources de richesse sont variées : terres, ateliers d’esclaves, prêts, mines. Les orateurs distinguent un **bon usage** de la richesse (liturgies, contributions volontaires ou **epidoseis**, rançons, dots, bref l’évergétisme) et un **mauvais usage**, l’arrogance du riche que Démosthène dénonce dans le *Contre Midias*. Aristote critique la **chrématistique**, l’accumulation illimitée de l’argent, où la monnaie devient une fin.",
+    "Les pauvres sont nombreux. En 403, la proposition de **Phormisios** aurait privé 5 000 citoyens de leurs droits. En **322/321**, Antipater impose un **cens de 2 000 drachmes** : 9 000 Athéniens seulement gardent leurs droits (22 000 exclus selon Diodore, 12 000 selon Plutarque). Démétrios de Phalère fixe ensuite le cens à 1 000 drachmes. Les Grecs distinguent les riches (**plousioi**), les pauvres qui doivent travailler (**pénètes**) et les miséreux (**ptôchoi**).",
+    "Entre les deux, un **groupe moyen** d’environ 8 000 personnes (artisans, commerçants, surtout paysans aisés). Les écarts de fortune vont **de un à mille** : la démocratie s’accommode de grandes inégalités."
+   ]
+  },
+  {
+   "titre": "5. Une crise économique et sociale ?",
+   "texte": [
+    "À **Athènes**, pas de crise durable mais des difficultés passagères : finances pendant la guerre de Corinthe, en 355 et en 346, disettes. La **paix sociale** y est remarquable : la démocratie accepte l’ordre social, et dans le serment des héliastes les juges s’engagent à ne voter ni l’abolition des dettes ni le partage des terres.",
+    "**Hors d’Athènes**, les troubles (**stasis**) entre riches et pauvres sont nombreux, avec des revendications d’**abolition des dettes** et de **partage des terres**. Énée le Tacticien conseille de prévenir les troubles dans une cité assiégée ; le serment de la **ligue de Corinthe** imposé par Philippe interdit justement ces deux mesures. Le nombre des **ptôchoi** augmente, et beaucoup d’hommes sans ressources deviennent **mercenaires**, facteur d’instabilité. Isocrate voit dans la colonisation de l’Asie un moyen d’éloigner ces « classes dangereuses ».",
+    "Le mot de « crise » est donc à manier avec prudence : les situations varient beaucoup selon les cités et les périodes."
+   ]
+  }
+ ],
+ "retenir": [
+  "Il ne faut pas opposer un Ve siècle politique à un IVe siècle « économique » : les statuts restent les mêmes.",
+  "Esclaves très nombreux et très divers ; Aristote théorise l’esclavage par nature contre Alcidamas.",
+  "Femme sous tutelle (kurios), rôle religieux important, aucune participation politique directe.",
+  "Citoyenneté fermée à Athènes, mais métèques bien accueillis.",
+  "Fiscalité des riches : symmories (378), loi de Périandre (358/357) ; inégalités de un à mille.",
+  "Paix sociale à Athènes, stasis ailleurs : dettes, partage des terres, mercenaires."
+ ],
+ "notions": [
+  {"mot": "Chôris oikountes", "def": "Esclaves « vivant à part », tenant une échoppe et versant une redevance (apophora) au maître."},
+  {"mot": "Kurios", "def": "Tuteur légal d’une femme : son père, puis son mari."},
+  {"mot": "Épiclère", "def": "Fille sans frère, chargée de transmettre l’héritage en épousant son plus proche parent paternel."},
+  {"mot": "Symmorie", "def": "Groupe de contribuables chargé collectivement de l’eisphora (378) ou de la triérarchie (358/357)."},
+  {"mot": "Chrématistique", "def": "Chez Aristote, accumulation illimitée de l’argent, pour lui-même."},
+  {"mot": "Ptôchoi", "def": "Miséreux réduits à la mendicité, distincts des pénètes qui travaillent."}
+ ]
+});
+L.push({
+ "titre": "Chapitre 17. Institutions et vie politique au IVe siècle",
+ "src": "c9",
+ "texte": [
+  "Grâce à *La Constitution d’Athènes* d’Aristote, aux inscriptions et aux orateurs, les institutions athéniennes sont exceptionnellement bien connues entre 360 et 320. Les grandes œuvres de réflexion politique (Platon, *La République*, le *Politique*, les *Lois* ; Aristote, *La Politique*) datent aussi du IVe siècle.",
+  "On a longtemps décrit ce siècle comme celui d’une **crise politique** : citoyens désintéressés, peuple manipulé par les démagogues, « faillite de la démocratie », stasis généralisée, recours croissant au monarque. Carlier invite à **nuancer** toutes ces thèses."
+ ],
+ "parties": [
+  {
+   "titre": "1. Les parties de la constitution selon Aristote",
+   "texte": [
+    "Pour Aristote, toute constitution comprend trois parties : la **partie délibérative**, les **magistratures** (*arkhai*) et les **tribunaux**. Ce n’est pas la séparation des pouvoirs de Montesquieu : la partie délibérative décide de la guerre et de la paix, des alliances, des lois, de la peine de mort et de l’exil, du choix des magistrats et de leurs comptes.",
+    "En démocratie, la partie délibérative est l’assemblée de tous les citoyens ; dans les oligarchies extrêmes, un petit groupe qui se coopte. Le **tirage au sort** est le mode de désignation le plus démocratique ; l’**élection** passe pour aristocratique, car elle vise à choisir le meilleur."
+   ]
+  },
+  {
+   "titre": "2. Les institutions athéniennes",
+   "texte": [
+    "Athènes est une **démocratie directe**. L’**Ecclèsia** se réunit quatre fois par prytanie, soit **quarante fois par an**. Un quorum de 6 000 votants est exigé pour certaines décisions ; la Pnyx réaménagée vers 400 n’offre que 6 500 places pour environ 25 000 citoyens. Une indemnité (**misthos ecclèsiasticos**) est créée au début du IVe siècle pour attirer les pauvres. Le bureau est tiré au sort à chaque séance. Le principe de l’**iségoria** donne à chacun le droit de parler et de proposer un décret, à ses risques et périls.",
+    "La **Boulè** compte **500 membres** tirés au sort (50 par tribu clisthénienne) ; on ne peut être bouleute deux ans de suite ni plus de deux fois dans sa vie. Chaque groupe de cinquante exerce la **prytanie** un dixième de l’année ; un épistate tiré au sort chaque jour préside. Indemnité : cinq oboles par jour à l’époque de Démosthène.",
+    "Un décret passe par trois étapes : **initiative** d’un citoyen, examen par la Boulè (**probouleuma**), vote final de l’Assemblée. À tout moment, l’auteur peut être poursuivi par la **graphè paranomôn** (accusation d’illégalité) : les tribunaux peuvent casser une décision de l’Assemblée.",
+    "Après 411 et 404, où les oligarques ont fait abolir « démocratiquement » la démocratie, les Athéniens codifient leurs lois et créent en 403 une procédure législative plus lente : l’Assemblée autorise la révision, puis une commission de **nomothètes** tirés au sort parmi les héliastes tranche, après avoir entendu dix défenseurs des lois existantes.",
+    "Les **magistrats** sont environ 700 selon Aristote, désignés pour un an, le plus souvent par tirage au sort ; les **stratèges**, certains trésoriers et les ambassadeurs sont élus. Ils subissent un contrôle strict : **docimasie** avant l’entrée en charge, vote de confiance à chaque prytanie (**épicheirotonia**), reddition de comptes en sortie de charge.",
+    "La justice est rendue surtout par l’**Héliée** : 6 000 juges tirés au sort chaque année, indemnisés (**misthos héliastikos**). L’**Aréopage**, réduit en 462-461 par Éphialte aux affaires de meurtre, retrouve au IVe siècle un certain rôle de dénonciation. On distingue les procès privés (**dikai**), réservés à la victime, et les procès publics (**graphai**), ouverts à tout citoyen faute de ministère public. Contre les accusateurs de métier (**sycophantes**), une amende frappe celui qui n’obtient pas le cinquième des voix. Au procès, chaque partie parle le même temps, mesuré par la **clepsydre**."
+   ]
+  },
+  {
+   "titre": "3. La vie politique à Athènes",
+   "texte": [
+    "Toute décision résulte d’une initiative individuelle : celle de l’orateur (**rhètôr**) qui propose, ou de l’accusateur. M. Hansen a relevé 368 noms d’orateurs entre 403 et 322. Un homme politique comme Callistratos ou Démosthène ne décide pas : il **persuade** le dèmos, et son influence reste fragile.",
+    "Il n’y a plus de **partis** au sens strict après les Trente, seulement des **coteries** mouvantes autour d’un orateur, souvent lié à un stratège. On peut parler de « parti antimacédonien » pour l’association de Démosthène, Hégésippe et Hypéride (346-338). Démosthène dénonce une politique « par symmories », mais ce texte polémique ne prouve pas que l’Assemblée soit noyautée.",
+    "La vigueur des luttes tient à la démocratie directe elle-même : pas de majorité qui gouverne face à une opposition, mais un combat permanent. L’**ostracisme** étant tombé en désuétude, on élimine un adversaire par un **procès politique** (graphè paranomôn, eisangélie, accusation de corruption).",
+    "Aristote parle de **démocratie extrême**, mais la codification des lois, les nomothètes, la graphè paranomôn et des magistrats financiers élus pour quatre ans permettent de parler, avec M. Hansen, de « **démocratie réformée** ». Elle est solide : en 322, elle n’est pas renversée par une révolution, mais abolie sur ordre d’**Antipater**. Le dèmos, loin d’être une masse manipulée, apprécie assez justement ses intérêts : Démosthène obtient son sursaut contre Philippe de 342 à 338."
+   ]
+  },
+  {
+   "titre": "4. La vie politique à Sparte",
+   "texte": [
+    "L’**Assemblée** des Spartiates décide de la guerre et ratifie les traités. La **Gérousia** (les deux rois et vingt-huit anciens de plus de soixante ans élus à vie) a un rôle préalable mais n’apparaît guère au IVe siècle en politique extérieure ; les cinq **éphores**, annuels, préparent les décisions et négocient les traités.",
+    "L’impulsion vient souvent d’un des deux rois : « les deux rois règnent mais un seul gouverne », comme **Agésilas** face à Agésipolis puis Cléombrote ; Lysandre montre qu’un autre personnage peut dominer un temps. Le soutien populaire fonde l’autorité, mais la vie politique n’est pas démocratique : l’éphore président contrôle le débat, la parole est réservée à quelques-uns. Agésilas se constitue une clientèle par ses services ; l’**oliganthropie** et l’inégalité croissante facilitent ce contrôle de l’Assemblée."
+   ]
+  },
+  {
+   "titre": "5. La stasis",
+   "texte": [
+    "H.J. Gehrke a relevé **139 guerres civiles** au IVe siècle. Les causes sont multiples : opposition riches-pauvres, dettes, problèmes agraires. Pour Aristote, la cause fondamentale est le **sentiment d’injustice** : les inférieurs veulent l’égalité, ceux qui se croient supérieurs veulent davantage. La démocratie lui paraît plus stable que l’oligarchie.",
+    "Les historiens anciens insistent sur les **causes externes** : chaque belligérant suscite des révolutions chez l’adversaire. Le déclin d’une puissance hégémonique en provoque : après **Leuctres**, le Péloponnèse connaît une vague de bouleversements. Les staseis touchent surtout les **cités moyennes** (Corinthe, Argos, Chios, Byzance, Rhodes) ; Athènes, Sparte et Thèbes après 378 y échappent. Exils et confiscations rendent le phénomène **répétitif**.",
+    "Ce n’est pas pour autant une « crise de la cité » : la stasis n’est pas nouvelle (123 cas au Ve siècle, dont 87 de 432 à 404), elle n’est ni générale ni permanente, et les Grecs cherchent à la surmonter (réconciliation athénienne de 403, rescrit d’Alexandre de 324 sur le retour des bannis). Platon et Aristote veulent avant tout la prévenir."
+   ]
+  }
+ ],
+ "retenir": [
+  "Aristote distingue partie délibérative, magistratures et tribunaux (pas la séparation des pouvoirs de Montesquieu).",
+  "Athènes : Ecclèsia 40 fois par an, Boulè de 500, Héliée de 6 000 juges, misthoi, graphè paranomôn, nomothètes (403).",
+  "Au IVe siècle, une « démocratie réformée » solide, abolie en 322 par Antipater et non par une révolution.",
+  "Sparte : deux rois, Gérousia, éphores ; Agésilas domine grâce au soutien populaire et à sa clientèle.",
+  "Stasis : 139 cas au IVe siècle, mais moins qu’à la fin du Ve ; pas de « crise de la cité »."
+ ],
+ "notions": [
+  {"mot": "Probouleuma", "def": "Projet de décret préparé par la Boulè avant le vote de l’Assemblée."},
+  {"mot": "Graphè paranomôn", "def": "Accusation publique d’illégalité contre l’auteur d’un décret."},
+  {"mot": "Nomothètes", "def": "Commission tirée au sort parmi les héliastes qui vote les lois depuis 403."},
+  {"mot": "Docimasie", "def": "Examen préalable d’un citoyen avant son entrée en charge."},
+  {"mot": "Sycophante", "def": "Accusateur de métier qui abuse des procès publics."},
+  {"mot": "Stasis", "def": "Guerre civile, affrontement violent au sein d’une cité."}
+ ]
+});
+L.push({
+ "titre": "Chapitre 18. Réflexion politique, monarchie et formes au-delà de la cité",
+ "src": "c9",
+ "texte": [
+  "Carlier examine un thème de la pensée politique du IVe siècle, la **royauté**, pour répondre à une question : peut-on parler d’un progrès de l’idéologie monarchique lié à une « crise de la cité » ? Les textes (Isocrate, Xénophon, Platon, Aristote) sont très variés et polémiques, et destinés à des cercles cultivés restreints : ils ne reflètent pas forcément l’opinion de la majorité des citoyens."
+ ],
+ "parties": [
+  {
+   "titre": "1. Royauté et tyrannie",
+   "texte": [
+    "L’opposition entre **royauté** (forme correcte de la monarchie) et **tyrannie** (forme dégénérée) est un lieu commun. Les critères varient : origine sociale du monarque, respect des lois, pouvoirs limités ou non. Les deux critères principaux sont psychologiques : l’**accord des gouvernés** (on obéit de plein gré au roi, contre son gré au tyran, d’où une garde de sujets ou de mercenaires) et le but du monarque (l’**intérêt des sujets** ou le sien propre). La monarchie perse est ainsi classée tantôt comme royauté, tantôt comme tyrannie."
+   ]
+  },
+  {
+   "titre": "2. Platon : le philosophe-roi au-dessus des lois",
+   "texte": [
+    "Dans le *Politique*, Platon écarte l’image du **roi-pasteur**, qui ne convient qu’au règne direct de la divinité. Le **philosophe-roi** se définit par la **Science** (*épistèmè*) : connaissant le Bien, il gouverne dans l’intérêt commun et n’a besoin ni de lois ni de l’accord des gouvernés. Tous les autres gouvernants sont des ignorants « factieux ».",
+    "Parmi ces régimes imparfaits, le **respect de la loi** distingue royauté et tyrannie, aristocratie et oligarchie, démocratie légale et arbitraire : la royauté est le meilleur des régimes légaux, la tyrannie le pire des régimes arbitraires.",
+    "La loi, générale et rigide, est inférieure au roi savant : c’est la comparaison du **médecin**, qui ne suit pas ses anciennes ordonnances à son retour de voyage. Mais dans les *Lois*, Platon juge cette science presque inaccessible et redoute que le pouvoir illimité tombe dans l’**hubris** : tout le système des *Lois* repose sur la légalité et l’équilibre, avec une **constitution mixte** associant autorité et liberté."
+   ]
+  },
+  {
+   "titre": "3. Aristote : le règne de la loi",
+   "texte": [
+    "Aristote part de l’expérience historique : royauté laconienne, barbare, aisymnètes archaïques, royautés héroïques, puis la **pambasileia** ou royauté absolue. La royauté spartiate n’est pour lui qu’une « stratégie à vie ».",
+    "Il réfute Platon : « Demander le règne de la loi, c’est demander que la divinité et la raison règnent seules ; demander le règne d’un homme, c’est demander aussi celui d’une bête féroce. » La loi est la « **raison libérée du désir** ». Un grand nombre d’hommes, même médiocres, juge mieux qu’un seul en confrontant ses avis : l’argument justifie un régime de tendance démocratique.",
+    "Pour Aristote, le pouvoir royal, paternel, est **prépolitique** : il convient aux familles et aux peuples anciens, mais la cité est une **communauté d’égaux** régie par l’égalité proportionnelle. Face à un homme exceptionnel, la cité peut créer un honneur nouveau ou l’ostraciser ; s’il surpasse tous les autres réunis, « comme un dieu parmi les hommes », il faudrait lui confier le pouvoir absolu, cas limite qu’Aristote n’exclut pas. Son régime préféré est la **constitution moyenne** (*politeia*), où une classe moyenne nombreuse arbitre entre riches et pauvres.",
+    "Contre les Sophistes (Thrasymaque, Calliclès du *Gorgias*) qui prônent le droit du plus fort, Platon montre que le tyran est le plus malheureux des hommes. Les deux philosophes restent sensibles à l’efficacité du pouvoir d’un seul : Platon espère convertir les tyrans de **Syracuse**, Aristote conseille **Hermias d’Atarnée**. Mais il est exagéré de qualifier de « monarchiste » la pensée du IVe siècle."
+   ]
+  },
+  {
+   "titre": "4. Le fait monarchique",
+   "texte": [
+    "La **tyrannie**, presque disparue vers 440, réapparaît : H. Berve compte **95 tyrans** au IVe siècle. Elle profite des luttes civiles et de la multiplication des **mercenaires**. En Grèce propre, les tyrannies sont rares, brèves et impopulaires (loi d’Eucratès contre la tyrannie à Athènes en 337) ; elles comptent surtout dans le monde colonial (Sicile, Héraclée du Pont avec Cléarque).",
+    "On assiste aussi à la montée de **monarchies traditionnelles** aux marges : tyrans de Phères devenus tagoi de Thessalie, Spartokides du Bosphore, rois de Chypre, Macédoine. L’hégémonie macédonienne ne supprime pas la cité : elle ajoute un **échelon de décision supérieur**, comme les cités hégémoniques limitaient déjà l’indépendance de leurs alliés. Les honneurs divins (Samos pour Lysandre, Alexandre en 324) suscitent sarcasmes et indignation."
+   ]
+  },
+  {
+   "titre": "5. À côté et au-dessus des cités",
+   "texte": [
+    "Les Grecs ont cherché à dépasser leurs divisions. M. Moggi relève **22 synœcismes** de 411 à 338 : regroupement de villages (**Mégalopolis**, 370-369) ou fusion de cités (Rhodes peu après 411, Cos vers 366), toujours pour renforcer la puissance face à un ennemi commun.",
+    "La **seconde Confédération athénienne** (378) donne un rôle central à un conseil commun, le **synédrion**. Les congrès de **paix commune** et la **ligue de Corinthe** (hiver 338/337) organisent les relations entre cités. Pour Aristote, ces symmachies ne sont que des coalitions, non des communautés politiques.",
+    "Les **États fédéraux** se développent à partir des **ethnè** (Béotie, Thessalie, Arcadie, Achaïe, Épire). Le **koinon des Molosses** (370-330) fait tourner les magistratures entre ses tribus ; le koinon des Chalcidiens et la Confédération achéenne accueillent des cités extérieures, avec une **double citoyenneté** locale et fédérale.",
+    "Aristote estime que les Grecs pourraient dominer le monde avec une constitution unique, mais qu’une cité trop peuplée ne peut avoir de bonnes lois. Dans la *Cyropédie*, Xénophon montre que la monarchie impériale détruit l’éducation qui avait fait la conquête. À la fin du siècle, **Zénon de Kition** conçoit une cité universelle (*cosmopolis*)."
+   ]
+  }
+ ],
+ "retenir": [
+  "Royauté et tyrannie se distinguent surtout par l’accord des gouvernés et le but du monarque.",
+  "Platon (Politique) : le philosophe-roi au-dessus des lois ; les Lois : constitution mixte.",
+  "Aristote : la loi est « raison libérée du désir », la cité une communauté d’égaux ; constitution moyenne.",
+  "95 tyrans au IVe siècle, mais surtout aux marges ; la Macédoine ajoute un échelon sans abolir la cité.",
+  "Synœcismes, confédération de 378, paix commune, États fédéraux : les Grecs dépassent la cité."
+ ],
+ "notions": [
+  {"mot": "Pambasileia", "def": "Chez Aristote, royauté absolue sur le modèle du pouvoir domestique."},
+  {"mot": "Politeia", "def": "Constitution moyenne d’Aristote, entre démocratie et oligarchie."},
+  {"mot": "Synœcisme", "def": "Regroupement de villages ou de cités en une seule communauté politique."},
+  {"mot": "Koinon", "def": "État fédéral (Molosses, Chalcidiens, Achéens), avec double citoyenneté."},
+  {"mot": "Cosmopolis", "def": "Cité universelle conçue par Zénon de Kition."}
+ ]
+});
+L.push({
+ "titre": "Chapitre 19. Religion et culture grecques au IVe siècle",
+ "src": "c9",
+ "texte": [
+  "Ceux qui voient dans le IVe siècle un déclin lui prêtent aussi une crise religieuse (désaffection pour la religion civique, essor de la magie et du mysticisme) et culturelle (individualisme, maniérisme). Carlier rejette ce déterminisme simpliste : la religion relève de la **longue durée**, les modes changent vite, et la diversité est grande d’une région et d’un milieu à l’autre."
+ ],
+ "parties": [
+  {
+   "titre": "1. La religion civique : continuité et innovations",
+   "texte": [
+    "L’archéologie et l’épigraphie ne montrent **aucune rupture** entre le Ve et le IVe siècle : mêmes sacrifices, mêmes fêtes, mêmes sanctuaires. **Mégalopolis**, fondée en 370/369, installe des cultes tout à fait traditionnels (Zeus Lykaios, Athéna Polias).",
+    "La religion civique n’est pas figée : **Asclépios**, introduit à Athènes en 420, reçoit un culte dans de nombreuses cités au IVe siècle. Les calendriers religieux suscitent des débats passionnés (Lysias, *Contre Nichomachos* ; Isocrate, *Aréopagitique*), preuve d’un attachement profond. Les juges restent convaincus que le salut de la cité dépend des rites, comme le montre le *Contre Néaira*.",
+    "On ne peut opposer religion civique et religion à mystères : les **mystères d’Éleusis** sont organisés par Athènes. Le dionysisme est bien antérieur (les *Bacchantes* d’Euripide, 406 ; le cratère de Derveni) : pas de « déferlement ». Des sectes marginales existent (Démosthène raille les initiations conduites par Eschine et sa mère), mais l’orphisme, ascétique, ne se confond pas avec les sectes accusées de magie. Les autorités s’en méfient : condamnation de Ninos et Théoris, procès de Phryné défendue par Hypéride. Ces pratiques ne sont pas nouvelles ; simplement, la documentation augmente.",
+    "La religion laisse une grande liberté individuelle (choix des dieux, des oracles, des versions des mythes ; l’*Euthyphron* oppose la piété du don et la prière du juste), mais nier les dieux peut valoir une accusation d’**impiété**. Dans les *Lois*, Platon dénonce trois impiétés (nier les dieux, dire qu’ils ne s’occupent pas des hommes, croire qu’on peut les acheter) et interdit tout culte privé : la religion des philosophes est souvent moins tolérante que celle des cités."
+   ]
+  },
+  {
+   "titre": "2. Architecture, sculpture et peinture",
+   "texte": [
+    "Les temples gardent le plan du Ve siècle. On en construit moins, faute de moyens (Athènes) et parce que les emplacements prestigieux sont occupés, mais on reconstruit brillamment le temple d’Apollon à **Delphes**, l’Artémision d’**Éphèse**, le temple d’Athéna Aléa à **Tégée** (frontons de **Scopas**) ; on bâtit le temple d’Asclépios à **Épidaure** (vers 375). Les **tholos** circulaires sont à la mode (Marmaria à Delphes, Épidaure, Philippeion d’Olympie).",
+    "Les maisons des riches s’embellissent (Olynthe, Érétrie, Pella), mais l’architecture publique n’est pas négligée : Ecclésiastérion de Mégalopolis, **théâtres** (Épidaure, Delphes, Athènes après 335 sous **Lycurgue**). Les villes neuves (Priène, Mégalopolis, Alexandries) suivent un plan d’ensemble ; Platon et Aristote réfléchissent à l’**urbanisme**.",
+    "Les **monuments funéraires** se développent (Céramique, jusqu’à la réglementation de Démétrios de Phalère). Le **Mausolée d’Halicarnasse**, l’une des Sept Merveilles, est décoré pour Mausole et Artémise par Scopas, Timothéos, Bryaxis et Léocharès.",
+    "La **sculpture** innove : nu féminin, mouvement et passion, portraits exacts, allégories (la Démocratie, la Paix). Les chefs-d’œuvre de **Scopas** (Ménade), **Praxitèle** (Aphrodite de Cnide, Hermès dionysophore) et **Lysippe** (Athlète au strigile, Alexandre à la lance) seront copiés pendant des siècles : parler de crise serait absurde.",
+    "La **grande peinture** est florissante (tombes de Vergina, copies de Pompéi) : **Apelle**, Philoxénos d’Érétrie (la bataille d’Issos de la mosaïque de Pompéi). La céramique attique décline à la fin du Ve siècle mais renaît vers 370 avec le **style de Kertch** ; les ateliers d’**Italie du Sud** (apulien) se développent."
+   ]
+  },
+  {
+   "titre": "3. Théâtre, éducation et écoles",
+   "texte": [
+    "Le **théâtre** a beaucoup de succès. Mais les tragédies nouvelles semblent inférieures à celles d’Eschyle, Sophocle et Euripide, qu’on décide de **reprendre** : les grandes périodes de création sont toujours courtes. La **comédie** évolue de la satire politique d’Aristophane à la **comédie nouvelle** de **Ménandre** (*La Samienne*, *Le Dyscolos*), purement familiale.",
+    "Un illettré grec peut être très cultivé (Homère, cultes, débats publics). L’écriture progresse : à Athènes, une forte majorité des citoyens sait sans doute lire. L’enfant fréquente trois maîtres : **pédotribe** (gymnastique), **cithariste** (musique), **grammatiste** (lettres) ; Homère est au cœur de cette éducation.",
+    "Héritières des Sophistes, les écoles de rhétorique et de philosophie forment une élite, ce qui crée un **clivage durable** entre masse et élite. **Isocrate** (437-338) tient la plus célèbre école de rhétorique : pour lui, parler et réfléchir sont une même démarche, et il milite pour l’**union des Grecs**. Eschine finit maître de rhétorique à Rhodes."
+   ]
+  },
+  {
+   "titre": "4. La philosophie",
+   "texte": [
+    "La philosophie est diverse : héritage des Présocratiques, **Démocrite** (mort vers 370, théorie des atomes), « petits socratiques » (école mégarique d’Euclide, Cyrénaïques d’Aristippe pour qui le Bien est le plaisir, Cyniques d’Antisthène et de **Diogène**).",
+    "**Platon**, marqué par les Trente et la condamnation de Socrate, fonde l’**Académie** en **387** et y enseigne jusqu’à sa mort en 347 (au moins 29 dialogues authentiques). Il rejette l’apparence et l’opinion (**allégorie de la caverne**, *République* VII) ; l’Amour peut mener au Beau et au Bien (*Le Banquet*) ; les mathématiques préparent à la dialectique (« Que nul n’entre ici s’il n’est géomètre ») ; « nul n’est méchant volontairement ».",
+    "**Aristote** (384-322), élève de Platon pendant près de vingt ans, fonde le **Lycée** en 336 ou 335. Seuls ses écrits d’enseignement subsistent. Il sépare les domaines du savoir, fonde la logique du **syllogisme**, recense et confronte les opinions, et définit la vertu comme un **juste milieu** entre deux vices (le courage entre lâcheté et témérité). À la fin du siècle naissent l’**épicurisme** et le **stoïcisme**."
+   ]
+  }
+ ],
+ "retenir": [
+  "Pas de crise religieuse : continuité des cultes civiques, innovations (Asclépios), mystères intégrés à la cité.",
+  "Pas de crise artistique : Scopas, Praxitèle, Lysippe, Apelle ; Mausolée, tholos, théâtres, urbanisme.",
+  "Déclin de la tragédie nouvelle, essor de la comédie nouvelle (Ménandre).",
+  "Écoles : Isocrate (rhétorique), Académie de Platon (387), Lycée d’Aristote (336-335), puis épicurisme et stoïcisme."
+ ],
+ "notions": [
+  {"mot": "Tholos", "def": "Édifice sacré circulaire, à la mode au IVe siècle (Delphes, Épidaure, Olympie)."},
+  {"mot": "Style de Kertch", "def": "Céramique attique polychrome, vers 370, du nom d’un site d’Ukraine méridionale."},
+  {"mot": "Grammatiste", "def": "Maître qui enseigne les lettres, à côté du pédotribe et du cithariste."},
+  {"mot": "Juste milieu", "def": "Chez Aristote, la vertu comme point d’équilibre entre deux vices."}
+ ],
+ "encadre": {
+  "titre": "Bilan de Carlier",
+  "texte": "Économie, société, politique, religion, culture : sur tous ces plans, l’idée d’une « crise du IVe siècle » doit être fortement nuancée. Le siècle se distingue par l’exceptionnelle richesse de ses expériences et de sa pensée."
+ }
+});
 const Q = [
 {"q": "Quelle révolte ouvre le conflit entre Grecs et Perses en 499 ?", "choix": ["La révolte ionienne", "La révolte de l’Égypte", "La révolte de Thasos", "La révolte de Samos"], "bonne": 0, "expl": "Les Ioniens chassent leurs tyrans soutenus par la Perse ; la révolte dure de 499 à 493."},
 {"q": "Quelle ville perse est incendiée par les Ioniens et leurs alliés en 498 ?", "choix": ["Suse", "Sardes", "Persépolis", "Babylone"], "bonne": 1, "expl": "L’incendie de Sardes est l’un des épisodes majeurs de la révolte ionienne."},
@@ -723,7 +1543,42 @@ const Q = [
 {"q": "Thucydide veut que son œuvre soit une « acquisition pour toujours ».", "choix": ["Vrai", "Faux"], "bonne": 0, "expl": "Il cherche des lois générales fondées sur la nature humaine."},
 {"q": "Pour Lévy, le Ve siècle marque un recul de l’art et de la littérature.", "choix": ["Vrai", "Faux"], "bonne": 1, "expl": "C’est au contraire « le grand siècle de l’art et de la littérature »."},
 {"q": "Selon Carlier, le IVe siècle doit être vu avant tout comme un siècle de crise générale de la cité.", "choix": ["Vrai", "Faux"], "bonne": 1, "expl": "Il rejette ce schéma « grandeur et décadence » et souligne les permanences."},
-{"q": "Les métèques servent surtout dans la marine athénienne.", "choix": ["Vrai", "Faux"], "bonne": 0, "expl": "Leur protection juridique reste limitée."}
+{"q": "Les métèques servent surtout dans la marine athénienne.", "choix": ["Vrai", "Faux"], "bonne": 0, "expl": "Leur protection juridique reste limitée."},
+{"q": "Quel chef spartiate, vainqueur en 405, reçoit des honneurs divins à Samos ?", "choix": ["Lysandre", "Agésilas", "Pausanias", "Cléombrote"], "bonne": 0, "expl": "Il est ensuite écarté par les rois et les éphores ; il meurt à Haliarte en 395."},
+{"q": "La conspiration de Cinadon (397) révèle à Sparte :", "choix": ["Une révolte des Perses", "Le mécontentement des inférieurs", "Un complot d’Athènes", "Une trahison des éphores"], "bonne": 1, "expl": "Les inférieurs sont la clé de l’impérialisme spartiate."},
+{"q": "La paix du Roi, ou d’Antalcidas, est conclue en :", "choix": ["394", "371", "386", "404"], "bonne": 2, "expl": "Les Grecs d’Asie reviennent au Roi, les autres cités sont autonomes, Sparte est garante."},
+{"q": "En 382, les Spartiates s’emparent par surprise de :", "choix": ["L’Acropole d’Athènes", "Mantinée", "Messène", "La Cadmée de Thèbes"], "bonne": 3, "expl": "Thèbes est libérée en 379 ; Sparte y installe d’abord une oligarchie laconisante."},
+{"q": "La seconde Confédération athénienne se distingue de la ligue de Délos par :", "choix": ["L’absence de tribut et de clérouquies", "Un trésor gardé à Délos", "L’absence de conseil commun", "La présence de Sparte"], "bonne": 0, "expl": "Les alliés siègent au synédrion et versent des syntaxeis (décret d’Aristotélès, 377)."},
+{"q": "Qui commande les Thébains vainqueurs à Leuctres (371) ?", "choix": ["Pélopidas seul", "Épaminondas", "Jason de Phères", "Philippe"], "bonne": 1, "expl": "Son dispositif nouveau brise la phalange spartiate."},
+{"q": "Quelle cité est fondée pendant l’invasion de la Laconie en 370-369 ?", "choix": ["Mégalopolis seule", "Olynthe", "Messène", "Amphipolis"], "bonne": 2, "expl": "Sparte perd la moitié de son territoire avec la Messénie."},
+{"q": "Épaminondas meurt à la bataille de :", "choix": ["Leuctres (371)", "Cynoscéphales (364)", "Chéronée (338)", "Mantinée (362)"], "bonne": 3, "expl": "Pélopidas était mort à Cynoscéphales en 364."},
+{"q": "Philippe II devient roi de Macédoine en :", "choix": ["360", "369", "357", "346"], "bonne": 0, "expl": "Il avait été otage à Thèbes."},
+{"q": "La prise d’Amphipolis par Philippe date de :", "choix": ["348", "357", "338", "362"], "bonne": 1, "expl": "La même année commence la guerre des Alliés contre Athènes."},
+{"q": "Quel homme d’État athénien mène une politique de paix et de bonne gestion après 355 ?", "choix": ["Démosthène", "Callistratos", "Eubule", "Hypéride"], "bonne": 2, "expl": "Les excédents vont au théôrikon."},
+{"q": "La troisième guerre sacrée oppose surtout l’amphictionie aux :", "choix": ["Thessaliens", "Macédoniens", "Spartiates seuls", "Phocidiens"], "bonne": 3, "expl": "Elle dure de 356 à 346 et s’achève avec la paix de Philocrate."},
+{"q": "Olynthe est prise et détruite par Philippe en :", "choix": ["348", "357", "338", "335"], "bonne": 0, "expl": "Démosthène avait prononcé les Olynthiennes."},
+{"q": "La paix entre Athènes et Philippe en 346 porte le nom de :", "choix": ["Démade", "Philocrate", "Antalcidas", "Callias"], "bonne": 1, "expl": "Philippe entre dans l’amphictionie de Delphes."},
+{"q": "La bataille de Chéronée a lieu en :", "choix": ["346", "336", "338", "371"], "bonne": 2, "expl": "Philippe et Alexandre battent Athéniens et Thébains."},
+{"q": "Que garantit la ligue de Corinthe, en plus de la paix commune ?", "choix": ["L’indépendance de Sparte", "Le partage des terres", "Le retour des tyrans", "Le maintien de l’ordre social"], "bonne": 3, "expl": "Le serment interdit partage des terres et abolition des dettes."},
+{"q": "Quelle cité Alexandre rase-t-il en 335 ?", "choix": ["Thèbes", "Athènes", "Corinthe", "Olynthe"], "bonne": 0, "expl": "Philippe avait été assassiné en 336."},
+{"q": "Range la série de victoires d’Alexandre :", "choix": ["Issos, Granique, Gaugamèles", "Granique, Issos, Gaugamèles", "Gaugamèles, Issos, Granique", "Granique, Gaugamèles, Issos"], "bonne": 1, "expl": "334, 333 et 331."},
+{"q": "Alexandre meurt à Babylone en :", "choix": ["324", "330", "323", "322"], "bonne": 2, "expl": "Le 13 juin 323."},
+{"q": "Qui prend le pouvoir à Syracuse en 406-405 ?", "choix": ["Timoléon", "Dion", "Hermocrate", "Denys l’Ancien"], "bonne": 3, "expl": "Il règne jusqu’en 367."},
+{"q": "Qui libère la Sicile des tyrans et bat Carthage au Crimisos ?", "choix": ["Timoléon", "Dion", "Denys le Jeune", "Agathocle"], "bonne": 0, "expl": "Il agit de 344 à 337 ; le Crimisos date de 339."},
+{"q": "Selon le recensement de Démétrios de Phalère, l’Attique compterait :", "choix": ["42 000 citoyens et 9 000 esclaves", "21 000 citoyens, 10 000 métèques, 400 000 esclaves", "6 000 citoyens et 25 000 métèques", "9 000 citoyens et 22 000 esclaves"], "bonne": 1, "expl": "Le chiffre des esclaves est sans doute exagéré."},
+{"q": "Pour Aristote, l’esclave est :", "choix": ["Un citoyen inférieur", "Un étranger de passage", "Un « instrument animé »", "Un métèque sans garant"], "bonne": 2, "expl": "Il défend l’esclavage par nature, contre Alcidamas."},
+{"q": "La loi de Périandre (358/357) répartit la triérarchie entre :", "choix": ["Tous les citoyens", "Les 300 stratèges", "Les métèques", "Les 1 200 Athéniens les plus riches"], "bonne": 3, "expl": "Callistratos avait créé les symmories de l’eisphora en 378."},
+{"q": "En 322/321, Antipater réserve la citoyenneté athénienne aux fortunes de plus de :", "choix": ["2 000 drachmes", "1 000 drachmes", "1 talent", "500 drachmes"], "bonne": 0, "expl": "9 000 Athéniens seulement gardent leurs droits."},
+{"q": "Les nomothètes, créés en 403, sont chargés de :", "choix": ["Juger les meurtres", "Voter les lois", "Commander la flotte", "Tirer au sort la Boulè"], "bonne": 1, "expl": "Ils sont tirés au sort parmi les héliastes."},
+{"q": "Que désigne la « démocratie réformée » (M. Hansen) ?", "choix": ["L’oligarchie de 411", "Le régime de Clisthène", "La démocratie athénienne du IVe siècle, soucieuse du règne des lois", "La constitution de Sparte"], "bonne": 2, "expl": "Elle est abolie en 322 par Antipater, non par une révolution."},
+{"q": "Pour Aristote, la loi est :", "choix": ["La volonté du plus fort", "L’ordre du roi-pasteur", "La coutume des ancêtres seule", "La « raison libérée du désir »"], "bonne": 3, "expl": "Il réfute le philosophe-roi du Politique de Platon."},
+{"q": "Le régime préféré d’Aristote est :", "choix": ["La constitution moyenne (politeia)", "La royauté absolue", "L’oligarchie étroite", "La démocratie extrême"], "bonne": 0, "expl": "Une classe moyenne nombreuse y arbitre entre riches et pauvres."},
+{"q": "Platon fonde l’Académie en :", "choix": ["399", "387", "347", "335"], "bonne": 1, "expl": "Aristote fonde le Lycée en 336 ou 335."},
+{"q": "Qui sculpte l’Aphrodite de Cnide ?", "choix": ["Scopas", "Lysippe", "Praxitèle", "Phidias"], "bonne": 2, "expl": "Lysippe est l’auteur de l’Athlète au strigile."},
+{"q": "Le Mausolée d’Halicarnasse est le tombeau du dynaste de Carie :", "choix": ["Hermias", "Jason", "Cléarque", "Mausole"], "bonne": 3, "expl": "Scopas, Timothéos, Bryaxis et Léocharès le décorent."},
+{"q": "Selon Carlier, la stasis est plus fréquente au IVe siècle que pendant la guerre du Péloponnèse.", "choix": ["Vrai", "Faux"], "bonne": 1, "expl": "Gehrke compte 139 cas au IVe siècle, mais 87 rien que de 432 à 404."},
+{"q": "Les grandes cités hégémoniques, comme Athènes, échappent presque totalement à la stasis au IVe siècle.", "choix": ["Vrai", "Faux"], "bonne": 0, "expl": "Les staseis touchent surtout les cités moyennes : Corinthe, Argos, Chios, Byzance, Rhodes."},
+{"q": "Selon Carlier, l’hégémonie macédonienne met fin au régime de la cité.", "choix": ["Vrai", "Faux"], "bonne": 1, "expl": "Elle ajoute un échelon de décision supérieur à la cité, sans la supprimer."}
 ];
 const X = [
   {
@@ -880,12 +1735,107 @@ const X = [
       ]
     }
   }
+  ,
+  {
+    type: "chrono",
+    titre: "Le IVe siècle : de l’hégémonie spartiate à la mort d’Alexandre",
+    items: [
+      { date: "405", evt: "Aigos-potamoi : victoire de Lysandre" },
+      { date: "395", evt: "Début de la guerre de Corinthe" },
+      { date: "386", evt: "Paix du Roi (d’Antalcidas)" },
+      { date: "382", evt: "Prise de la Cadmée par les Spartiates" },
+      { date: "377", evt: "Seconde Confédération athénienne (décret d’Aristotélès)" },
+      { date: "371", evt: "Bataille de Leuctres" },
+      { date: "362", evt: "Mantinée ; mort d’Épaminondas" },
+      { date: "357", evt: "Philippe prend Amphipolis" },
+      { date: "346", evt: "Paix de Philocrate" },
+      { date: "338", evt: "Chéronée" },
+      { date: "334", evt: "Alexandre franchit l’Hellespont ; Granique" },
+      { date: "323", evt: "Mort d’Alexandre à Babylone" }
+    ]
+  },
+  {
+    type: "cartes",
+    titre: "Notions du IVe siècle grec",
+    cartes: [
+      { recto: "Harmoste", verso: "Gouverneur spartiate installé dans une cité après 405." },
+      { recto: "Paix commune", verso: "Paix générale entre Grecs garantissant l’autonomie des cités (dès 386)." },
+      { recto: "Synédrion", verso: "Conseil des alliés de la seconde Confédération athénienne, puis de la ligue de Corinthe." },
+      { recto: "Syntaxeis", verso: "Contributions des alliés de la seconde Confédération, qui remplacent le phoros." },
+      { recto: "Théôrikon", verso: "Fonds des spectacles à Athènes, alimenté par les excédents sous Eubule." },
+      { recto: "Hègémôn", verso: "Commandant de la ligue de Corinthe : Philippe, puis Alexandre." },
+      { recto: "Symmorie", verso: "Groupe de contribuables pour l’eisphora (378) ou la triérarchie (358/357)." },
+      { recto: "Graphè paranomôn", verso: "Accusation publique d’illégalité contre l’auteur d’un décret." },
+      { recto: "Nomothètes", verso: "Juges tirés au sort qui votent les lois depuis 403." },
+      { recto: "Stasis", verso: "Guerre civile ; 139 cas recensés au IVe siècle par Gehrke." },
+      { recto: "Politeia", verso: "Constitution moyenne d’Aristote, entre démocratie et oligarchie." },
+      { recto: "Koinon", verso: "État fédéral (Molosses, Achéens), avec double citoyenneté." }
+    ]
+  },
+  {
+    type: "dissertation",
+    sujet: "Philippe II et les cités grecques (360-336)",
+    conseils: [
+      "Bornes : avènement de Philippe (360) et assassinat (336).",
+      "Ne pas réduire le sujet à une conquête : diplomatie, amphictionie, ligue de Corinthe.",
+      "Montrer les réactions grecques : Eubule, Démosthène, Eschine, Isocrate."
+    ],
+    corrige: {
+      definitions: "Philippe II, roi de Macédoine, d’abord souverain balkanique, devient l’arbitre puis l’hègémôn des Grecs. Les cités restent des États, mais leur liberté d’action se réduit.",
+      problematique: "Comment Philippe impose-t-il sa domination aux cités grecques, et que devient la cité sous cette hégémonie ?",
+      plan: [
+        { titre: "I. Un roi qui profite des divisions grecques (360-346)", sous: ["Une Macédoine sauvée par une armée nouvelle", "Amphipolis (357), guerre des Alliés, chute d’Olynthe (348)", "La guerre sacrée et la paix de Philocrate (346)"] },
+        { titre: "II. L’affrontement avec Athènes (346-338)", sous: ["Démosthène contre Eschine ; les Philippiques", "Périnthe et Byzance (340), Élatée (339) : l’alliance Athènes-Thèbes", "Chéronée (338)"] },
+        { titre: "III. Une domination organisée (338-336)", sous: ["Paix douce pour Athènes, dure pour Thèbes", "La ligue de Corinthe : paix commune, synédrion, ordre social", "Un échelon supérieur, pas la fin de la cité ; le projet asiatique"] }
+      ],
+      exemples: "Paix de Philocrate, Ire et IIIe Philippiques, Chéronée, serment de la ligue de Corinthe (ni partage des terres ni abolition des dettes)."
+    }
+  },
+  {
+    type: "dissertation",
+    sujet: "Le IVe siècle grec, un siècle de crise de la cité ?",
+    conseils: [
+      "Le sujet invite à discuter une thèse ancienne, rejetée par Carlier.",
+      "Mobiliser économie et société, vie politique, idées et culture.",
+      "Distinguer Athènes et les autres cités."
+    ],
+    corrige: {
+      definitions: "La « crise de la cité » désigne l’idée d’un déclin du IVe siècle : stasis, désintérêt civique, montée de la monarchie, décadence culturelle.",
+      problematique: "Les difficultés du IVe siècle traduisent-elles un déclin de la polis ou une adaptation féconde ?",
+      plan: [
+        { titre: "I. Des signes de crise réels", sous: ["Hégémonies successives et guerres incessantes", "Stasis (139 cas), dettes, ptôchoi, mercenaires", "Retour de la tyrannie (95 tyrans) et puissance macédonienne"] },
+        { titre: "II. Une cité qui résiste et se réforme", sous: ["Athènes : paix sociale, « démocratie réformée », abolie seulement en 322", "Moins de staseis qu’à la fin du Ve siècle ; réconciliations", "Synœcismes, confédérations, États fédéraux"] },
+        { titre: "III. Un siècle d’une exceptionnelle richesse", sous: ["Pensée politique : Platon, Aristote, Isocrate", "Religion civique continue ; art de Scopas, Praxitèle, Lysippe", "La Macédoine ajoute un échelon sans abolir la cité"] }
+      ],
+      exemples: "Leuctres, Mégalopolis, loi de Périandre, nomothètes, Mausolée, Académie et Lycée."
+    }
+  },
+  {
+    type: "redaction",
+    titre: "Introduction sur Alexandre",
+    sujet: "Alexandre et la conquête de l’Orient (334-323)",
+    consigne: "Rédige une introduction complète : accroche, définitions, bornes, problématique, annonce du plan.",
+    conseils: [
+      "Expliquer les bornes : passage de l’Hellespont (334) et mort à Babylone (323).",
+      "Présenter l’adversaire : un Empire perse pacifique mais sans grande armée permanente.",
+      "Problématique sur la nature de l’empire construit."
+    ],
+    corrige: {
+      texte: [
+        "En 334, Alexandre franchit l’Hellespont ; onze ans plus tard, il meurt à Babylone, maître d’un empire qui s’étend de la Grèce à l’Indus.",
+        "La conquête oppose l’héritier de Philippe, hègémôn de la ligue de Corinthe, à l’**Empire achéménide**, tolérant et pacifique mais dépourvu d’une grande armée permanente.",
+        "Comment Alexandre passe-t-il d’une guerre de revanche panhellénique à la construction d’un empire dont il se veut le successeur des Achéménides ?",
+        "Nous verrons les grandes victoires et la conquête des côtes (334-331), puis la prise de l’Empire et les hautes satrapies jusqu’à l’Inde (330-325), enfin les dernières années et l’organisation de l’empire (324-323)."
+      ],
+      points: ["Des bornes justifiées", "Un adversaire présenté", "Une problématique sur la nature de l’empire"]
+    }
+  }
 ];
 const EL = "Edmond Lévy, *La Grèce au Ve siècle. De Clisthène à Socrate*, Seuil, coll. « Points Histoire », Nouvelle histoire de l’Antiquité, 1995";
 const PC = "Pierre Carlier, *Le IVe siècle grec*, Seuil, coll. « Points Histoire », Nouvelle histoire de l’Antiquité, 1995";
 const S = [
   "**Edmond Lévy**, *La Grèce au Ve siècle. De Clisthène à Socrate*, Seuil, coll. « Points Histoire », Nouvelle histoire de l’Antiquité, 1995 : introduction, chapitres 1 à 6, conclusion et chronologie.",
-  "**Pierre Carlier**, *Le IVe siècle grec*, Seuil, coll. « Points Histoire », Nouvelle histoire de l’Antiquité, 1995 : avant-propos (les chapitres sur le IVe siècle seront ajoutés prochainement).",
+  "**Pierre Carlier**, *Le IVe siècle grec*, Seuil, coll. « Points Histoire », Nouvelle histoire de l’Antiquité, 1995 : avant-propos et chapitres 1 à 9.",
   "Le document de l’étude « discours d’un Athénien après la restauration de 403 » est un texte d’entraînement rédigé pour ce site, pas une source authentique."
 ];
 const R = {
@@ -897,10 +1847,19 @@ const R = {
   l5: EL + ", chap. 5, « L’évolution démocratique à Athènes ».",
   l6: EL + ", chap. 6, « L’évolution culturelle ».",
   l7: EL + ", conclusion.",
-  c0: PC + ", avant-propos."
+  c0: PC + ", avant-propos.",
+  c1: PC + ", chap. 1, « L’hégémonie de Sparte, de la victoire à la paix d’Antalcidas ».",
+  c2: PC + ", chap. 2, « La fin de l’hégémonie spartiate, de la paix d’Antalcidas à la bataille de Leuctres ».",
+  c3: PC + ", chap. 3, « L’hégémonie de Thèbes ».",
+  c4: PC + ", chap. 4, « L’ascension de Philippe de Macédoine (360-346) ».",
+  c5: PC + ", chap. 5, « L’établissement de la domination macédonienne en Grèce (346-334) ».",
+  c6: PC + ", chap. 6, « La conquête de l’Orient par Alexandre ».",
+  c7: PC + ", chap. 7, « La Grèce d’Occident au IVe siècle ».",
+  c8: PC + ", chap. 8, « Sociétés et économies en Grèce au IVe siècle ».",
+  c9: PC + ", chap. 9, « Vie politique et réflexion politique en Grèce au IVe siècle »."
 };
 CONTENU.h1 = {
-  intro: "La Grèce classique d’après Edmond Lévy : guerres médiques, ligue de Délos et empire athénien, guerre du Péloponnèse, citoyens et non-citoyens à Athènes et à Sparte, évolution de la démocratie de Clisthène à 403, art, théâtre, sophistes et Socrate. La partie sur le IVe siècle (Pierre Carlier) sera ajoutée prochainement. Lis les chapitres dans l’ordre, puis teste-toi avec le quiz et les exercices de méthode.",
+  intro: "La Grèce classique d’après Edmond Lévy (Ve siècle : guerres médiques, empire athénien, guerre du Péloponnèse, démocratie, culture) et Pierre Carlier (IVe siècle : hégémonies de Sparte et de Thèbes, Philippe et Alexandre, Grèce d’Occident, sociétés, vie politique et culture). Lis les chapitres dans l’ordre, puis teste-toi avec le quiz et les exercices de méthode.",
   lecons: L, quiz: Q, exercices: X, sources: S, refs: R
 };
 })();
