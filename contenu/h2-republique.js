@@ -909,3 +909,291 @@ CONTENU.h2 = {
   lecons: L, quiz: Q, exercices: X, sources: S, refs: R
 };
 })();
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.h2.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Scipion l’Africain",
+  "texte": [
+   "La guerre oblige aussi à confier le commandement aux plus **compétents** : Fabius Maximus (tactique d’usure), Marcellus (Syracuse), et surtout **Scipion l’Africain**.",
+   "218-202 : Trasimène (217), Cannes (216), puis Zama (202) ; Scipion l’Africain incarne la victoire.",
+   "Les Gracques appartiennent à la plus haute aristocratie : leur père a été deux fois consul et censeur, leur mère **Cornelia** est la fille de **Scipion l’Africain** ; ils sont cousins et beaux-frères de **Scipion Émilien**."
+  ],
+  "chapitres": [
+   "Chapitre 2. La puissance de Rome à l’issue de la deuxième guerre punique",
+   "Chapitre 5. Réformes et pratiques politiques nouvelles : les Gracques"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Caton l’Ancien",
+  "texte": [
+   "En Afrique, poussé notamment par **Caton** à partir de 153, Rome décide la disparition de **Carthage**, prise et détruite par Scipion Émilien en **146** : son territoire devient la province d’**Afrique**.",
+   "**Caton** (né en 234), originaire de Tusculum, est un **homme nouveau**.",
+   "Caton, censeur en 184, combat la luxuria et les généraux trop puissants ; loi Villia annalis (180).",
+   "**Caton** écrit le premier traité d’agronomie latin, puis **Varron** ; en 146, le Sénat fait traduire le traité du Carthaginois **Magon**.",
+   "Caton prédit qu’il causera la fin de la République."
+  ],
+  "chapitres": [
+   "Chapitre 3. Les enjeux de la conquête",
+   "Chapitre 4. Les nouveaux équilibres économiques et sociaux",
+   "Chapitre 7. Pompée ou le faux équilibre"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Les Gracques",
+  "texte": [
+   "Deux frères, **Tiberius** et **Caius Sempronius Gracchus**, osent innover.",
+   "Les Gracques appartiennent à la plus haute aristocratie : leur père a été deux fois consul et censeur, leur mère **Cornelia** est la fille de **Scipion l’Africain** ; ils sont cousins et beaux-frères de **Scipion Émilien**.",
+   "**Tiberius** sert à Carthage et à Numance, où il est compromis dans la reddition honteuse du consul Mancinus.",
+   "133 : Tiberius Gracchus, loi agraire, déposition d’Octavius, assassinat.",
+   "123-122 : Caius Gracchus, loi frumentaire, jurys aux chevaliers, dîme d’Asie aux publicains ; tué en 121 après un sénatus-consulte ultime."
+  ],
+  "chapitres": [
+   "Chapitre 5. Réformes et pratiques politiques nouvelles : les Gracques"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Marius",
+  "texte": [
+   "**Marius**, né à **Arpinum** dans une famille équestre municipale, est un **homme nouveau**, remarqué par Scipion Émilien à Numance.",
+   "Face aux Germains, Marius est réélu consul chaque année de **104 à 100**, contre la loi.",
+   "Bilan : Marius a inventé un **modèle**, consul six fois, sauveur de Rome, protégé des dieux.",
+   "En **87**, **Cinna** et **Marius** reprennent Rome et massacrent leurs ennemis.",
+   "Marius meurt pendant son **septième consulat** (86)."
+  ],
+  "chapitres": [
+   "Chapitre 6. Les premiers grands imperatores : Marius et Sylla"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Sylla",
+  "texte": [
+   "Sylla, coupé de Rome, paie ses troupes avec les trésors de **Delphes** et d’Olympie, prend **Athènes** (86) et signe la **paix de Dardanos** (85) : Mithridate rend ses conquêtes.",
+   "Sylla dispose de ressources immenses : confiscations, milliers d’affranchis portant son nom (les anciens esclaves des proscrits), vétérans.",
+   "88 : Sylla marche sur Rome ; 87-82 : domination marianiste ; 82 : retour de Sylla et proscriptions.",
+   "Dictature de Sylla : Sénat de 600 membres, tribunat affaibli, cours permanentes ; abdication en 80, mort en 78.",
+   "La République aristocratique rêvée par Sylla ne correspond plus à la réalité."
+  ],
+  "chapitres": [
+   "Chapitre 6. Les premiers grands imperatores : Marius et Sylla",
+   "Chapitre 7. Pompée ou le faux équilibre"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Pompée",
+  "texte": [
+   "Pompée reconquiert la Sicile et l’Afrique ; **Sertorius** résiste en Espagne.",
+   "Avec **Pompée**, la concentration du pouvoir atteint son degré ultime avant les guerres civiles.",
+   "**Pompée**, fils du consul de 89, a levé une armée dans le Picenum pour Sylla, vaincu les marianistes en Sicile et en Afrique et pris le surnom de **Magnus** (le Grand), comme Alexandre.",
+   "Pompée et Crassus, qui se détestent, sont consuls ensemble en **70** : ils **rétablissent le tribunat** et une loi partage les jurys entre sénateurs, chevaliers et tribuns du Trésor.",
+   "En **67**, la **loi Gabinia** donne à Pompée un **imperium** sur toute la Méditerranée et ses côtes, avec 24 légats et 500 navires : le jour du vote, le prix du blé baisse."
+  ],
+  "chapitres": [
+   "Chapitre 6. Les premiers grands imperatores : Marius et Sylla",
+   "Chapitre 7. Pompée ou le faux équilibre"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Cicéron",
+  "texte": [
+   "Cicéron distingue des cités tributaires ou non, avec un traité inégal (*foedus iniquum*) ou égal (*foedus aequum*), mais toutes doivent obéir.",
+   "Le consul **Cicéron**, homme nouveau d’Arpinum, la déjoue, obtient un sénatus-consulte ultime et fait **exécuter sans jugement** les complices : il a sauvé la République, mais il le paiera.",
+   "63 : consulat de Cicéron et conjuration de Catilina.",
+   "Pompée oblige même **Cicéron** à défendre **Gabinius**, qu’il avait fait accuser.",
+   "**Cicéron**, après son exil, écrit ses grands traités (*De oratore*, *De re publica*, *De legibus*) pour regagner par l’esprit l’autorité qu’il a perdue, et appelle les élites de toute l’Italie au **consensus des gens de bien**."
+  ],
+  "chapitres": [
+   "Chapitre 2. La puissance de Rome à l’issue de la deuxième guerre punique",
+   "Chapitre 7. Pompée ou le faux équilibre",
+   "Chapitre 8. César ou la naissance de la monarchie"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "César",
+  "texte": [
+   "Le débat révèle deux figures : **César**, patricien neveu par alliance de Marius, grand pontife, qui s’oppose à l’exécution, et **Caton d’Utique**, arrière-petit-fils du censeur, défenseur de l’égalité aristocratique, dont l’avis l’emporte.",
+   "En **60**, **César** rapproche Pompée et **Crassus** (qui défend les publicains d’Asie) : c’est le **premier triumvirat**, une alliance privée qui réunit le consulat de César, la fortune de Crassus et le prestige de Pompée.",
+   "**Consul en 59**, César fait voter des lois agraires (Campanie, colonie de Capoue), la ratification des actes de Pompée et un allègement pour les publicains ; son collègue **Bibulus**, menacé, s’enferme chez lui.",
+   "César cumule dictature (à vie en 44), puissance tribunicienne, grand pontificat ; clémence, calendrier julien, Sénat de 900 membres.",
+   "**Calendrier julien** : Réforme de César : une année de 365 jours et quart."
+  ],
+  "chapitres": [
+   "Chapitre 7. Pompée ou le faux équilibre",
+   "Chapitre 8. César ou la naissance de la monarchie"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Crassus",
+  "texte": [
+   "Licinius Crassus fait voter le peuple **en tournant le dos au Sénat**.",
+   "**Crassus**, enrichi par les proscriptions, les écrase et fait crucifier **6 000 prisonniers** le long de la via Appia ; Pompée lui vole une partie de la gloire.",
+   "Pompée et Crassus, qui se détestent, sont consuls ensemble en **70** : ils **rétablissent le tribunat** et une loi partage les jurys entre sénateurs, chevaliers et tribuns du Trésor.",
+   "En **60**, **César** rapproche Pompée et **Crassus** (qui défend les publicains d’Asie) : c’est le **premier triumvirat**, une alliance privée qui réunit le consulat de César, la fortune de Crassus et le prestige de Pompée.",
+   "**Crassus**, qui veut une conquête digne d’Alexandre, attaque les **Parthes** : désastre de **Carrhes** (**53**), mort de Crassus, aigles de 7 légions perdues."
+  ],
+  "chapitres": [
+   "Chapitre 5. Réformes et pratiques politiques nouvelles : les Gracques",
+   "Chapitre 7. Pompée ou le faux équilibre"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Antoine",
+  "texte": [
+   "Aux **Lupercales** de **44**, Marc Antoine lui tend un **diadème** royal ; César le refuse et se fait applaudir.",
+   "Les **césariens** restent puissants (Antoine est consul, Lépide commande des troupes).",
+   "Il s’oppose d’abord à Antoine aux côtés du Sénat et de **Cicéron** (les *Philippiques*) : c’est la **guerre de Modène** (43).",
+   "À **Philippes** (42), Antoine et Octavien écrasent Brutus et Cassius.",
+   "En 32, les consuls antoniens défendent Antoine ; Octavien impose sa volonté au Sénat et les consuls partent rejoindre Antoine avec **300 sénateurs**."
+  ],
+  "chapitres": [
+   "Chapitre 8. César ou la naissance de la monarchie",
+   "Chapitre 9. Les dernières guerres civiles (44-31)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Octavien-Auguste",
+  "texte": [
+   "David retient la victoire d’**Octavien** à **Actium** (31) et la prise d’**Alexandrie** (30), quand un seul prétendant l’a emporté sur tous les autres.",
+   "Après Actium, le futur Auguste détient seul tous les instruments du pouvoir : une **fortune** immense, des **fidélités** dans toute l’Italie et l’Empire, et le **prestige** de la victoire et d’une ascendance divine.",
+   "Le jeune **Octavien**, fils adoptif de César, arrive et s’appuie sur le nom de son père ; la **comète** de 44 est vue comme le signe de la divinisation de César.",
+   "Le Sénat lui refusant le consulat, Octavien marche sur Rome avec ses troupes et obtient le **consulat suffect** de 43, de l’argent pour ses hommes et la ratification de son adoption.",
+   "César est divinisé en 42 et Octavien devient **divi filius**."
+  ],
+  "chapitres": [
+   "Introduction. La fin de la République romaine, un succès et une tragédie (218-31 av. J.-C.)",
+   "Chapitre 9. Les dernières guerres civiles (44-31)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Cléopâtre",
+  "texte": [
+   "César soutient **Cléopâtre** dans la guerre d’Alexandrie, bat Pharnace à **Zéla** (47), puis les pompéiens à **Thapsus** (**46**), où **Caton** se suicide à Utique, et les fils de Pompée à **Munda** (**45**).",
+   "Antoine prend en charge l’Orient et rencontre **Cléopâtre**.",
+   "Il réorganise l’Orient en confiant les royaumes à des dynasties qui lui sont dévouées (Pont, Galatie, Cappadoce) ; Cléopâtre reçoit d’importants territoires (Phénicie, Coelé-Syrie, une partie de la Cilicie).",
+   "Il célèbre cette victoire à Alexandrie par les **Donations d’Alexandrie** (34) : des royaumes sont promis aux enfants qu’il a eus de Cléopâtre, qui devient « reine des rois », associée à **Césarion**.",
+   "Antoine en Orient : Cléopâtre, échec contre les Parthes, Donations d’Alexandrie (34)."
+  ],
+  "chapitres": [
+   "Chapitre 8. César ou la naissance de la monarchie",
+   "Chapitre 9. Les dernières guerres civiles (44-31)"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Les guerres puniques",
+  "texte": [
+   "À la fin de la deuxième guerre punique, Rome est la première puissance de la Méditerranée occidentale, et sans doute déjà de toute la Méditerranée.",
+   "En **218**, Hannibal part d’Espagne, franchit les **Alpes** et bat les Romains sur le **Tessin** et la **Trébie** ; les Celtes (Boïens, Insubres) le rejoignent.",
+   "En **204**, il débarque en Afrique ; Hannibal est rappelé et vaincu à **Zama** en **202**.",
+   "**Philippe V** de Macédoine s’allie à Hannibal (215) : c’est la **première guerre de Macédoine**, menée surtout par les Étoliens, close en 205.",
+   "146 : destruction de Corinthe et de Carthage ; 133 : legs de Pergame et prise de Numance."
+  ],
+  "chapitres": [
+   "Chapitre 1. La cité de Rome à la fin du IIIe siècle",
+   "Chapitre 2. La puissance de Rome à l’issue de la deuxième guerre punique",
+   "Chapitre 3. Les enjeux de la conquête"
+  ],
+  "date": "218-202"
+ },
+ {
+  "type": "evenement",
+  "nom": "La guerre sociale",
+  "texte": [
+   "Les peuples italiens les plus engagés (Marses, Samnites, Picentins…) se soulèvent : c’est la **guerre sociale** (*socii*, les alliés).",
+   "91-88 : guerre sociale ; les Italiens obtiennent la citoyenneté (loi Julia, 90).",
+   "Les censeurs recensent plus de **900 000 citoyens** : le corps civique a doublé depuis la guerre sociale."
+  ],
+  "chapitres": [
+   "Chapitre 6. Les premiers grands imperatores : Marius et Sylla",
+   "Chapitre 7. Pompée ou le faux équilibre"
+  ],
+  "date": "91"
+ },
+ {
+  "type": "evenement",
+  "nom": "La révolte de Spartacus",
+  "texte": [
+   "D’où de grandes **révoltes serviles** : Sicile (vers 135-132), Campanie et Sicile (104-102), et surtout **Spartacus** (73-71), qui bat plusieurs fois les légions.",
+   "Révoltes serviles : Sicile (vers 135-132 et 104-102), Spartacus (73-71).",
+   "En **73**, les gladiateurs **Spartacus** et Crixus soulèvent des milliers d’esclaves.",
+   "Années 70 : Lépide (78), Sertorius (fin en 72), Spartacus (73-71) ; Pompée et Crassus consuls en 70 rétablissent le tribunat."
+  ],
+  "chapitres": [
+   "Chapitre 4. Les nouveaux équilibres économiques et sociaux",
+   "Chapitre 7. Pompée ou le faux équilibre"
+  ],
+  "date": "73-71"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le premier triumvirat",
+  "texte": [
+   "En **60**, **César** rapproche Pompée et **Crassus** (qui défend les publicains d’Asie) : c’est le **premier triumvirat**, une alliance privée qui réunit le consulat de César, la fortune de Crassus et le prestige de Pompée.",
+   "60 : premier triumvirat (César, Pompée, Crassus) ; 59 : consulat de César ; 58-51 : conquête de la Gaule.",
+   "L’accord de **Misène** (39) ménage **Sextus Pompée**, maître des mers, puis à **Tarente** (37) le triumvirat est renouvelé."
+  ],
+  "chapitres": [
+   "Chapitre 7. Pompée ou le faux équilibre",
+   "Chapitre 9. Les dernières guerres civiles (44-31)"
+  ],
+  "date": "60"
+ },
+ {
+  "type": "evenement",
+  "nom": "La guerre civile de César",
+  "texte": [
+   "César franchit le **Rubicon** : c’est la **guerre civile**.",
+   "En **48**, il écrase Pompée à **Pharsale** ; Pompée, réfugié en Égypte, y est **assassiné**.",
+   "49 : César franchit le Rubicon ; 48 : Pharsale et mort de Pompée ; 46 : Thapsus ; 45 : Munda."
+  ],
+  "chapitres": [
+   "Chapitre 8. César ou la naissance de la monarchie"
+  ],
+  "date": "49"
+ },
+ {
+  "type": "evenement",
+  "nom": "Les ides de mars (44)",
+  "texte": [
+   "Il prépare une expédition contre les **Parthes** quand il est **assassiné aux ides de mars 44** par une conjuration de sénateurs.",
+   "Lupercales de 44 : refus du diadème ; assassinat aux ides de mars 44.",
+   "Les **tyrannicides** échouent, les chefs césariens s’allient puis s’affrontent, et la victoire d’**Octavien** à **Actium** (31) laisse au monde romain un seul maître.",
+   "À **Philippes** (42), Antoine et Octavien écrasent Brutus et Cassius.",
+   "Les tyrannicides n’ont pas de projet ; les césariens dominent."
+  ],
+  "chapitres": [
+   "Chapitre 8. César ou la naissance de la monarchie",
+   "Chapitre 9. Les dernières guerres civiles (44-31)"
+  ],
+  "date": "44"
+ },
+ {
+  "type": "evenement",
+  "nom": "Actium (31)",
+  "texte": [
+   "David retient la victoire d’**Octavien** à **Actium** (31) et la prise d’**Alexandrie** (30), quand un seul prétendant l’a emporté sur tous les autres.",
+   "Après Actium, le futur Auguste détient seul tous les instruments du pouvoir : une **fortune** immense, des **fidélités** dans toute l’Italie et l’Empire, et le **prestige** de la victoire et d’une ascendance divine.",
+   "Les **tyrannicides** échouent, les chefs césariens s’allient puis s’affrontent, et la victoire d’**Octavien** à **Actium** (31) laisse au monde romain un seul maître.",
+   "En septembre 31, la flotte d’**Agrippa** l’emporte à **Actium**, sur la côte d’Épire.",
+   "Actium (31) puis Alexandrie (30) : un seul maître, Octavien."
+  ],
+  "chapitres": [
+   "Introduction. La fin de la République romaine, un succès et une tragédie (218-31 av. J.-C.)",
+   "Chapitre 9. Les dernières guerres civiles (44-31)"
+  ],
+  "date": "31"
+ }
+];
+// ZOOM-FIN

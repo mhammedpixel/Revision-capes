@@ -1445,3 +1445,277 @@ CONTENU.h5 = {
   lecons: L, quiz: Q, exercices: X, sources: S, refs: R
 };
 })();
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.h5.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Érasme",
+  "texte": [
+   "Pour **Érasme**, elle est inséparable d’une unité chrétienne à retrouver.",
+   "Érasme désigne Budé comme le prince de cette république.",
+   "Dolet défend un latin cicéronien pur, Érasme une langue plus utile aux échanges.",
+   "Devant la mort de Socrate, Érasme est tenté de dire « Saint Socrate, priez pour nous ! ».",
+   "Érasme, si dur pour les prêtres et les moines dans l’*Éloge de la folie* (1511), n’adhère pas à la Réforme."
+  ],
+  "chapitres": [
+   "Chapitre 2. Le projet humaniste",
+   "Chapitre 5. Pourquoi la Réforme ?"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Lefèvre d’Étaples",
+  "texte": [
+   "Dans les années 1520 naît l’**évangélisme**, nourri par l’humanisme chrétien d’**Érasme** et de **Lefèvre d’Étaples** : retour à l’Écriture et aux Pères, place centrale du Christ, dénonciation des superstitions.",
+   "Attaqué par la faculté de théologie et le parlement de Paris, le **cercle de Meaux** se disperse en **1525** : Briçonnet et Lefèvre restent catholiques, **Farel** passe à la Réforme, d’autres refusent de choisir.",
+   "Le cercle de Meaux (Briçonnet, Lefèvre d’Étaples) incarne l’évangélisme, dispersé en 1525.",
+   "En 1517, une querelle oppose Lefèvre d’Étaples à Noël Béda, docteur de la Sorbonne, et à l’Anglais John Fisher : y a-t-il une ou trois Madeleines dans les Évangiles ?",
+   "Lefèvre traduit en français le Nouveau Testament (**1523**) puis l’Ancien (1528), et la faculté de théologie le condamne : selon elle, les fidèles ordinaires ne peuvent pas lire la Bible sans médiation."
+  ],
+  "chapitres": [
+   "Chapitre 1. Une religion « flamboyante » et le désir de réforme",
+   "Chapitre 2. Le projet humaniste"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Luther",
+  "texte": [
+   "Pour Jean Delumeau, **Martin Luther** (1483-1546) a été conduit par son propre désespoir à « la découverte de la miséricorde ».",
+   "L’intervention de Luther en **1517** découle de cette doctrine : celui qui se croit sauvé parce qu’il a acheté des indulgences s’endort dans une fausse sécurité.",
+   "Luther rencontre le cardinal **Cajetan** à Augsbourg (octobre 1518), sans résultat.",
+   "Des humanistes rejoignent Luther (Ulrich de Hutten, **Mélanchthon**, qui met en forme sa doctrine dès 1521), ainsi que des artistes comme Dürer et Cranach.",
+   "Luther traduit le Nouveau Testament dès 1522 et la Bible entière en **1534**, dans un allemand simple : on compte 84 éditions originales de son vivant."
+  ],
+  "chapitres": [
+   "Chapitre 6. Luther et la Réforme allemande"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Zwingli",
+  "texte": [
+   "**Zwingli** (1484-1531), réformateur de **Zurich** (1523), reste à certains égards un érasmien et insiste sur la **prédestination**.",
+   "Il s’oppose à Luther sur la **Cène** : pour Zwingli, elle est un mémorial, alors que Luther défend la présence réelle du Christ. Œcolampade à Bâle et **Bucer** à Strasbourg simplifient radicalement le culte (plus d’images, d’autels ni de vêtements sacrés).",
+   "**Consubstantiation / présence réelle** : Pour Luther, le corps du Christ est réellement présent avec le pain dans la Cène ; Zwingli n’y voit qu’un mémorial.",
+   "Pour lui, la Cène n’est ni un simple symbole comme chez Zwingli, ni une présence matérielle comme chez les catholiques et Luther, mais une **participation réelle** et spirituelle aux bienfaits du Christ.",
+   "Dans les années 1520 apparaît un courant plus radical, inspiré de **Zwingli** et diffusé par **Farel** : le courant **sacramentaire**, qui refuse toute présence matérielle du Christ, en image comme dans l’eucharistie."
+  ],
+  "chapitres": [
+   "Chapitre 6. Luther et la Réforme allemande",
+   "Chapitre 7. Calvin et l’expansion de la Réforme en Europe",
+   "Chapitre 8. La Réforme française (1520-1559)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Calvin",
+  "texte": [
+   "Calvin veut aussi former la jeunesse « tant au ministère que gouvernement civil ».",
+   "En **Écosse**, **John Knox**, ami de Calvin, fonde une Église **presbytérienne** sans évêques (1560), dirigée par des ministres et des anciens.",
+   "Calvin (1509-1564) : Institution de la religion chrétienne (1536) ; Genève à partir de 1541.",
+   "Calvin travaille ensuite à unir la Réforme française et à harmoniser les croyances, en encadrant une mouvance provocatrice : en 1551, on lui demande de calmer les compagnons imprimeurs de Lyon qui chantent des psaumes en injuriant le clergé.",
+   "Calvin unifie la Réforme française depuis Genève : *Institution* (1536, 1541), refus de la présence réelle, prédestination."
+  ],
+  "chapitres": [
+   "Chapitre 7. Calvin et l’expansion de la Réforme en Europe",
+   "Chapitre 8. La Réforme française (1520-1559)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Charles Quint",
+  "texte": [
+   "À la **diète de Worms** (avril 1521), devant **Charles Quint**, il refuse de se rétracter : « Je ne puis ni ne veux me rétracter, car il n’est pas sûr ni sincère d’agir contre sa conscience ».",
+   "La guerre entre la ligue de Smalkalde et Charles Quint aboutit à l’**Interim d’Augsbourg** (1548), aboli en 1552.",
+   "À la diète d’Augsbourg de **1530**, Mélanchthon rédige la **Confession d’Augsbourg**, qui arrondit les angles, mais Charles Quint refuse toutes les confessions protestantes.",
+   "Aux **Pays-Bas**, Charles Quint organise dès 1522 une répression calquée sur l’inquisition espagnole, et les anabaptistes y sont nombreux.",
+   "Devant Charles Quint à la **diète de Worms** (18 avril 1521), Luther refuse de se rétracter : sa conscience est « captive des paroles de Dieu »."
+  ],
+  "chapitres": [
+   "Chapitre 6. Luther et la Réforme allemande",
+   "Chapitre 7. Calvin et l’expansion de la Réforme en Europe",
+   "Chapitre 9. Religion et pouvoir des princes : Empire, Angleterre, réception de Trente"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "François Ier",
+  "texte": [
+   "En **1516**, le **concordat de Bologne** entre François Ier et Léon X change tout : le roi nomme aux bénéfices majeurs, le pape les institue et la Pragmatique est abandonnée.",
+   "D’où le projet de Budé et de François Ier, réalisé en **1530** après treize ans d’efforts : le **Collège des lecteurs royaux**, ancêtre du Collège de France.",
+   "Après les Placards, François Ier va jusqu’à **interdire l’imprimerie** par l’édit du 13 janvier 1535.",
+   "François Ier, après avoir protégé un temps l’évangélisme, s’oppose tôt à Luther et ne répond pas à l’appel de Calvin dans la préface de l’*Institution*.",
+   "Répression intense sous François Ier (Vaudois, 1545), plus nuancée sous Henri II."
+  ],
+  "chapitres": [
+   "Chapitre 1. Une religion « flamboyante » et le désir de réforme",
+   "Chapitre 2. Le projet humaniste",
+   "Chapitre 3. L’imprimé : une « révolution » ?",
+   "Chapitre 8. La Réforme française (1520-1559)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Henri VIII",
+  "texte": [
+   "**Henri VIII** rompt avec Rome pour faire annuler son mariage.",
+   "Mais Henri VIII garde l’essentiel du culte catholique.",
+   "**Henri VIII** commence en champion de l’orthodoxie : son traité contre Luther (1521) lui vaut le titre de **Défenseur de la foi**.",
+   "Henri VIII fait pression sur le clergé, épouse Anne Boleyn (1533), est excommunié, puis obtient l’**Acte de Suprématie** (28 novembre 1534) : il devient chef de l’Église d’Angleterre.",
+   "**Acte de Suprématie** : Loi de 1534 faisant d’Henri VIII le chef de l’Église d’Angleterre."
+  ],
+  "chapitres": [
+   "Chapitre 7. Calvin et l’expansion de la Réforme en Europe",
+   "Chapitre 9. Religion et pouvoir des princes : Empire, Angleterre, réception de Trente"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Élisabeth Ire",
+  "texte": [
+   "**Élisabeth Ire** (1558-1603), « gouverneur suprême » de l’Église en 1559, fixe la confession de foi dans les **Trente-Neuf Articles**, d’inspiration largement **calviniste**, tout en gardant les évêques et des apparences catholiques.",
+   "Angleterre : Acte de suprématie (1534), Marie Tudor, Trente-Neuf Articles sous Élisabeth.",
+   "**Élisabeth Ire** (1558) agit par pragmatisme politique : lois de Suprématie et d’Uniformité (1559), titre de **Gouverneur suprême** de l’Église, puis les **XXXIX Articles**.",
+   "Angleterre : Acte de Suprématie (1534), protestantisme sous Édouard VI, restauration catholique sous Marie, anglicanisme d’Élisabeth (1559)."
+  ],
+  "chapitres": [
+   "Chapitre 7. Calvin et l’expansion de la Réforme en Europe",
+   "Chapitre 9. Religion et pouvoir des princes : Empire, Angleterre, réception de Trente"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Les 95 thèses (1517)",
+  "texte": [
+   "En 1517, une querelle oppose Lefèvre d’Étaples à Noël Béda, docteur de la Sorbonne, et à l’Anglais John Fisher : y a-t-il une ou trois Madeleines dans les Évangiles ?",
+   "Il reste qu’entre 1517 et le milieu des années 1520 se déroule « la **première campagne de presse de l’histoire** » (J.-F.",
+   "Les 95 thèses sont rééditées en cascade ; entre 1517 et 1526 paraissent **1 960 éditions de Luther**.",
+   "L’intervention de Luther en **1517** découle de cette doctrine : celui qui se croit sauvé parce qu’il a acheté des indulgences s’endort dans une fausse sécurité.",
+   "Delumeau signale que l’affichage des thèses le 31 octobre 1517 est discuté par certains historiens."
+  ],
+  "chapitres": [
+   "Chapitre 2. Le projet humaniste",
+   "Chapitre 3. L’imprimé : une « révolution » ?",
+   "Chapitre 6. Luther et la Réforme allemande"
+  ],
+  "date": "1517"
+ },
+ {
+  "type": "evenement",
+  "nom": "La diète de Worms (1521)",
+  "texte": [
+   "À la **diète de Worms** (avril 1521), devant **Charles Quint**, il refuse de se rétracter : « Je ne puis ni ne veux me rétracter, car il n’est pas sûr ni sincère d’agir contre sa conscience ».",
+   "En 1529, quand une diète veut appliquer l’édit de Worms, six princes et quatorze villes **protestent** : on les appelle désormais **protestants**.",
+   "**Protestants** : Nom donné aux six princes et quatorze villes qui protestent en 1529, lors d’une diète, contre l’application de l’édit de Worms.",
+   "Devant Charles Quint à la **diète de Worms** (18 avril 1521), Luther refuse de se rétracter : sa conscience est « captive des paroles de Dieu ».",
+   "L’**édit de Worms** (26 mai 1521) le met au ban de l’Empire, mais il est mal appliqué."
+  ],
+  "chapitres": [
+   "Chapitre 6. Luther et la Réforme allemande",
+   "Chapitre 9. Religion et pouvoir des princes : Empire, Angleterre, réception de Trente"
+  ],
+  "date": "avril 1521"
+ },
+ {
+  "type": "evenement",
+  "nom": "La confession d’Augsbourg",
+  "texte": [
+   "La Confession d’Augsbourg et l’affaire des **Placards** (1534) visent la **doctrine**, en particulier la messe, plus que les mœurs.",
+   "La **paix d’Augsbourg** (**1555**) partage l’Allemagne entre luthériens et catholiques selon le principe ***cujus regio, ejus religio*** : chacun suit la religion de son prince.",
+   "À la diète d’Augsbourg de **1530**, Mélanchthon rédige la **Confession d’Augsbourg**, qui arrondit les angles, mais Charles Quint refuse toutes les confessions protestantes.",
+   "Confession d’Augsbourg (1530) ; paix d’Augsbourg (1555) : cujus regio, ejus religio.",
+   "**Confession d’Augsbourg** : Profession de foi luthérienne rédigée par Mélanchthon en 1530."
+  ],
+  "chapitres": [
+   "Chapitre 5. Pourquoi la Réforme ?",
+   "Chapitre 6. Luther et la Réforme allemande"
+  ],
+  "date": "1530"
+ },
+ {
+  "type": "evenement",
+  "nom": "L’affaire des Placards (1534)",
+  "texte": [
+   "Après les Placards, François Ier va jusqu’à **interdire l’imprimerie** par l’édit du 13 janvier 1535.",
+   "La Confession d’Augsbourg et l’affaire des **Placards** (1534) visent la **doctrine**, en particulier la messe, plus que les mœurs.",
+   "Après l’**affaire des Placards** (17-18 octobre 1534), il quitte le royaume pour Bâle, où paraît en mars **1536** l’***Institution de la religion chrétienne***, précédée d’une épître à François Ier.",
+   "Il inspire les **Placards** d’octobre 1534 contre la « messe papale », affichés jusqu’à la porte de la chambre du roi à Amboise.",
+   "Les Placards (1534) et le courant sacramentaire marquent une rupture radicale."
+  ],
+  "chapitres": [
+   "Chapitre 3. L’imprimé : une « révolution » ?",
+   "Chapitre 5. Pourquoi la Réforme ?",
+   "Chapitre 7. Calvin et l’expansion de la Réforme en Europe",
+   "Chapitre 8. La Réforme française (1520-1559)"
+  ],
+  "date": "1534"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le concile de Trente",
+  "texte": [
+   "Le premier **index** romain (1559) interdit Machiavel, Érasme, Rabelais ou Boccace ; il est remplacé en 1564 par l’index voulu par le concile de Trente, et une congrégation de l’Index est créée en 1571.",
+   "Trente (1545-1563) est reçu par le Portugal et l’Espagne (1564), jamais officiellement par la France gallicane.",
+   "Le **concile de Trente** est le creuset de la réforme catholique, mais aussi un **refus du dialogue** avec les protestants.",
+   "Le concile de Trente réforme l’Église mais ferme la porte au dialogue : œuvres, présence réelle, refus de la langue vulgaire."
+  ],
+  "chapitres": [
+   "Chapitre 3. L’imprimé : une « révolution » ?",
+   "Chapitre 9. Religion et pouvoir des princes : Empire, Angleterre, réception de Trente",
+   "Chapitre 10. Contre-Réforme et conflits religieux en France"
+  ],
+  "date": "1545"
+ },
+ {
+  "type": "evenement",
+  "nom": "Les guerres de Religion",
+  "texte": [
+   "En 1559, les guerres de Religion ne sont pas encore écrites.",
+   "La Saint-Barthélemy et ses suites font quelque 30 000 victimes protestantes en France.",
+   "La **Saint-Barthélemy** (1572) ouvre la quatrième guerre, close par l’édit de **Boulogne** (1573).",
+   "L’**édit de Nantes** organise une coexistence limitée.",
+   "L’édit de Nantes (1598) organise une coexistence limitée ; Alès (1629) supprime le parti protestant ; Fontainebleau (1685) révoque Nantes."
+  ],
+  "chapitres": [
+   "Chapitre 8. La Réforme française (1520-1559)",
+   "Chapitre 10. Contre-Réforme et conflits religieux en France"
+  ],
+  "date": "1572"
+ },
+ {
+  "type": "evenement",
+  "nom": "Les grandes découvertes",
+  "texte": [
+   "Après Colomb, l’Espagne s’installe d’abord dans les **îles**.",
+   "En 1500, **Cabral**, en route vers l’Inde, touche le **Brésil**, qui revient au Portugal.",
+   "Entre l’arrivée de Vasco de Gama à Calicut (1498) et la mort d’Albuquerque devant Goa (1515), les Portugais mènent une autre conquête, qui vise « non un espace terrestre, mais un océan », et moins des hommes que leurs **relations commerciales**.",
+   "**Cabral** suit en 1500 avec treize navires et plus de mille hommes.",
+   "Vasco de Gama à Calicut (1498), Albuquerque (1509-1515) : Goa, Malacca, Ormuz, piliers de l’Estado da Índia."
+  ],
+  "chapitres": [
+   "Chapitre 12. Le désenclavement du monde et la conquête de l’Amérique",
+   "Chapitre 13. L’empire portugais d’Asie"
+  ],
+  "date": "1500"
+ },
+ {
+  "type": "evenement",
+  "nom": "L’imprimerie",
+  "texte": [
+   "L’entrée dans la « **galaxie Gutenberg** », vers 1470 en France, multiplie et standardise les textes : on sort du cercle des erreurs de copie.",
+   "Né à **Mayence** vers 1399, **Gutenberg** expérimente à Strasbourg puis à Mayence, financé par **Johann Fust**.",
+   "Gutenberg, Mayence, Bible à 42 lignes (1455) : une invention qui prolonge l’héritage médiéval.",
+   "Privilège, index (1559, 1564) : l’imprimé est vite surveillé.",
+   "L’imprimerie la diffuse : au moins **75 %** des livres imprimés entre 1445 et 1520 sont religieux."
+  ],
+  "chapitres": [
+   "Chapitre 2. Le projet humaniste",
+   "Chapitre 3. L’imprimé : une « révolution » ?",
+   "Chapitre 5. Pourquoi la Réforme ?"
+  ],
+  "date": "1470"
+ }
+];
+// ZOOM-FIN

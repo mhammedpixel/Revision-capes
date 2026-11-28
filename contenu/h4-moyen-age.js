@@ -1245,3 +1245,229 @@ CONTENU.h4 = {
   lecons: L, quiz: Q, exercices: X, sources: S, refs: R
 };
 })();
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.h4.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Grégoire VII",
+  "texte": [
+   "On appelle **réforme grégorienne**, d’après le pape **Grégoire VII** (1073-1085), la grande transformation de la Chrétienté latine entre le milieu du XIe et le début du XIIIe siècle.",
+   "**Rome et Brixen, 1080** : Grégoire VII excommunie et dépose **Henri IV**, roi de Germanie ; Henri IV dépose à son tour le pape et fait élire un antipape, Clément III.",
+   "Elle exagère le rôle du seul Grégoire VII et réduit le phénomène au conflit du pape et de l’empereur, que les historiens allemands appellent la **querelle des Investitures**.",
+   "Grégoire VII le résume : « Jésus n’a pas dit “Je suis la coutume” mais “Je suis la vérité” ».",
+   "**Dictatus papae** : Propositions de Grégoire VII (1075) affirmant la suprématie du pape."
+  ],
+  "chapitres": [
+   "Chapitre 1. La réforme grégorienne : un tournant fondateur"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Henri IV (empereur)",
+  "texte": [
+   "**Rome et Brixen, 1080** : Grégoire VII excommunie et dépose **Henri IV**, roi de Germanie ; Henri IV dépose à son tour le pape et fait élire un antipape, Clément III.",
+   "La pénitence de **Canossa** (janvier 1077), où Henri IV avait attendu trois jours dans la neige le pardon du pape, est relue après coup comme une humiliation ; sur le moment, elle lui avait permis de rétablir son autorité.",
+   "1059 : élection du pape par les cardinaux ; 1075 : Dictatus papae ; 1077 : Canossa."
+  ],
+  "chapitres": [
+   "Chapitre 1. La réforme grégorienne : un tournant fondateur"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Innocent III",
+  "texte": [
+   "Latran IV (1215), sous Innocent III, est à la fois un aboutissement et un commencement.",
+   "L’expression se trouve chez **Innocent III** (1198-1216) et dans les canons de **Latran IV** (1215).",
+   "**Innocent III** se dit « **vicaire du Christ** » et revendique la **plénitude de puissance** (*plenitudo potestatis*).",
+   "Innocent III, vicaire du Christ, revendique la plénitude de puissance.",
+   "**Innocent III** (1198-1216), formé en théologie et en droit, généralise la formule de **plénitude de puissance** et le titre de **vicaire du Christ**."
+  ],
+  "chapitres": [
+   "Chapitre 1. La réforme grégorienne : un tournant fondateur",
+   "Chapitre 3. Le dominium universel de l’Église (XIIe-XIIIe siècle)",
+   "Chapitre 6. Théocratie pontificale et renouvellements impériaux (milieu XIIe-milieu XIVe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Frédéric Barberousse",
+  "texte": [
+   "Au XIIe siècle, les pouvoirs laïques s’adaptent et répliquent : **Frédéric Barberousse** s’appuie sur le droit romain à la diète de Roncaglia (1158) ; **Henri II Plantagenêt** veut contrôler le clergé par les **Constitutions de Clarendon** (1164), mais doit y renoncer après le meurtre de Becket.",
+   "En 1180, Frédéric Barberousse prive Henri le Lion de ses duchés pour félonie.",
+   "En 1155, Frédéric Barberousse avait d’abord refusé de s’y plier avant d’accepter.",
+   "Le pape Adrien IV et Frédéric Barberousse s’allient : Arnaud de Brescia est pendu et Frédéric couronné empereur (1155).",
+   "Barberousse meurt en 1190 pendant la troisième croisade."
+  ],
+  "chapitres": [
+   "Chapitre 1. La réforme grégorienne : un tournant fondateur",
+   "Chapitre 4. La seigneurie territoriale (XIIe-XIIIe siècle)",
+   "Chapitre 6. Théocratie pontificale et renouvellements impériaux (milieu XIIe-milieu XIVe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Boniface VIII",
+  "texte": [
+   "**Boniface VIII** relance la théocratie dans un contexte défavorable : les monarchies taxent leur clergé et l’anticléricalisme progresse.",
+   "Pour empêcher l’excommunication du roi, **Guillaume de Nogaret** et les Colonna attaquent le pape à **Anagni** (septembre 1303) ; Boniface VIII meurt peu après.",
+   "Le conflit entre Philippe le Bel et Boniface VIII (*Clericis laicos*, 1296 ; *Unam Sanctam*, 1302) montre les limites de la tutelle pontificale."
+  ],
+  "chapitres": [
+   "Chapitre 6. Théocratie pontificale et renouvellements impériaux (milieu XIIe-milieu XIVe siècle)",
+   "Chapitre 7. Les monarchies d’Occident : nouveaux modèles (fin XIIe-début XIVe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Philippe le Bel",
+  "texte": [
+   "Philippe le Bel fait arrêter les **Templiers** (13 octobre 1307).",
+   "Le conflit entre Philippe le Bel et Boniface VIII (*Clericis laicos*, 1296 ; *Unam Sanctam*, 1302) montre les limites de la tutelle pontificale.",
+   "**Philippe le Bel** (1285-1314) subit la défaite de **Courtrai** (1302) face aux Flamands."
+  ],
+  "chapitres": [
+   "Chapitre 6. Théocratie pontificale et renouvellements impériaux (milieu XIIe-milieu XIVe siècle)",
+   "Chapitre 7. Les monarchies d’Occident : nouveaux modèles (fin XIIe-début XIVe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Jan Hus",
+  "texte": [
+   "Le concile juge **Wyclif**, **Jan Hus** et Jérôme de Prague ; il dépose Jean XXIII, obtient l’abdication de Grégoire XII, dépose Benoît XIII (1417) et élit **Martin V** (1417), reconnu partout.",
+   "Les Églises des royaumes s’affirment (Pragmatique Sanction 1438, concordat de Bologne 1516) ; Wyclif et Hus fondent des dissidences.",
+   "La dimension **religieuse** grandit : Fra Dolcino (1300-1307) en Italie, les lollards au pays de Galles (1408-1420), et surtout la **Bohême** après le bûcher de Jan Hus (1415), où se mêlent pour la première fois révolte, guerre et projet d’une autre organisation de la société."
+  ],
+  "chapitres": [
+   "Chapitre 10. Division de la papauté et dynamiques politiques de la Chrétienté latine (1378-1517)",
+   "Chapitre 11. Un temps de révoltes et de séditions ? (fin XIIIe-XVe siècle)"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "La réforme grégorienne",
+  "texte": [
+   "On appelle **réforme grégorienne**, d’après le pape **Grégoire VII** (1073-1085), la grande transformation de la Chrétienté latine entre le milieu du XIe et le début du XIIIe siècle.",
+   "L’expression « réforme grégorienne » date de 1873 (Charles Giraud).",
+   "Les **Dictatus papae** (1075) affirment que le pape peut juger tout le monde mais n’est jugé par personne.",
+   "**Dictatus papae** : Propositions de Grégoire VII (1075) affirmant la suprématie du pape.",
+   "La notion grégorienne de **libertas**, dès 1100, permet de penser ensemble le privilège et la protection des coutumes."
+  ],
+  "chapitres": [
+   "Chapitre 1. La réforme grégorienne : un tournant fondateur",
+   "Chapitre 8. Le laboratoire communal (XIIe-XIVe siècle)"
+  ],
+  "date": "1075"
+ },
+ {
+  "type": "evenement",
+  "nom": "La querelle des Investitures",
+  "texte": [
+   "La pénitence de **Canossa** (janvier 1077), où Henri IV avait attendu trois jours dans la neige le pardon du pape, est relue après coup comme une humiliation ; sur le moment, elle lui avait permis de rétablir son autorité.",
+   "À partir de 1075, il conteste l’élection de l’évêque, son **investiture** (remise de la crosse et de l’anneau) et l’exercice de ses droits par les laïcs.",
+   "Le compromis, inspiré par **Yves de Chartres**, est adopté en Angleterre (1107), en France (1108), puis dans l’Empire au **concordat de Worms** (**1122**).",
+   "Concordat de Worms (1122) : l’empereur renonce à l’investiture spirituelle, garde le temporel.",
+   "**Investiture** : Installation d’un évêque dans sa charge, par la remise de la crosse et de l’anneau."
+  ],
+  "chapitres": [
+   "Chapitre 1. La réforme grégorienne : un tournant fondateur"
+  ],
+  "date": "1077"
+ },
+ {
+  "type": "evenement",
+  "nom": "Latran IV (1215)",
+  "texte": [
+   "Latran IV (1215), sous Innocent III, est à la fois un aboutissement et un commencement.",
+   "Latran IV ramène les interdits au **quatrième degré** (1215).",
+   "Latran IV affirme que les dîmes sont le « signe du dominium universel » de Dieu et doivent passer avant tous les autres prélèvements.",
+   "**Latran IV** (1215) est la plus grande assemblée conciliaire depuis l’Antiquité.",
+   "Latran IV (1215) : confession annuelle, encadrement paroissial, procédure inquisitoire."
+  ],
+  "chapitres": [
+   "Chapitre 1. La réforme grégorienne : un tournant fondateur",
+   "Chapitre 2. La réforme grégorienne : un nouvel ordre social et seigneurial",
+   "Chapitre 3. Le dominium universel de l’Église (XIIe-XIIIe siècle)"
+  ],
+  "date": "1215"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le mouvement communal",
+  "texte": [
+   "Princes et communes construisent de nouveaux territoires (Land, bailliages, contado).",
+   "En Italie, les premières communes sont dominées par les **milites** ; dans les régions d’échevinage, par des ministériaux et de riches familles.",
+   "Michelet voyait dans les communes une révolution d’hommes qui découvrent leur liberté.",
+   "Ce qui unit des formes très variées (communes au Nord, **consulats** au Sud), c’est la capacité de la *communitas*, l’ensemble des habitants, à devenir une **personne collective** (*universitas*, *corpus*) qui se gouverne elle-même.",
+   "Les collèges de consuls comptent souvent **douze membres**, à l’image des apôtres et des chapitres cathédraux (Montpellier dès 1204)."
+  ],
+  "chapitres": [
+   "Chapitre 4. La seigneurie territoriale (XIIe-XIIIe siècle)",
+   "Chapitre 5. Mobilité et stratification sociales (XIe-XIIIe siècle)",
+   "Chapitre 8. Le laboratoire communal (XIIe-XIVe siècle)"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "La papauté d’Avignon",
+  "texte": [
+   "Clément V supprime l’ordre au **concile de Vienne** (1312) et transfère ses biens aux Hospitaliers ; Jacques de Molay meurt sur le bûcher en 1314.",
+   "Élu en 1305, **Clément V** ne passe jamais les Alpes et s’installe près du Comtat Venaissin, à **Avignon**.",
+   "Avignon centralise l’Église : **réserves** de bénéfices (constitution *Ex debito*, 1316), **annates** et services, une chancellerie d’environ cent trente clercs, le tribunal de la **Rote** (1336).",
+   "Anagni (1303) et les Templiers ; Avignon ne met pas fin à la théocratie mais centralise l’Église.",
+   "Les assemblées du clergé de France choisissent la cession puis la **soustraction d’obédience** : en 1398, Charles VI retire au pape d’Avignon l’obéissance du royaume."
+  ],
+  "chapitres": [
+   "Chapitre 6. Théocratie pontificale et renouvellements impériaux (milieu XIIe-milieu XIVe siècle)",
+   "Chapitre 10. Division de la papauté et dynamiques politiques de la Chrétienté latine (1378-1517)"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Le Grand Schisme",
+  "texte": [
+   "Le **Grand Schisme** et le **conciliarisme** divisent l’Église, les **révoltes** expriment des demandes de justice et de participation, et l’**État** se transforme entre moment parlementaire, absolutisme juridique et confiscation du pouvoir par les élites.",
+   "La papauté devient plus riche et plus puissante que jamais, ce qui nourrit les critiques qui éclatent avec le Grand Schisme.",
+   "Du **Grand Schisme** à la Réforme protestante (1378-1517), l’Église latine se divise.",
+   "1378 : une double élection crée le Grand Schisme ; les obédiences se répartissent selon les rivalités politiques."
+  ],
+  "chapitres": [
+   "Introduction. Le second Moyen Âge : un nouveau monde (milieu XIe-XVe siècle)",
+   "Chapitre 6. Théocratie pontificale et renouvellements impériaux (milieu XIIe-milieu XIVe siècle)",
+   "Chapitre 10. Division de la papauté et dynamiques politiques de la Chrétienté latine (1378-1517)"
+  ],
+  "date": "1378"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le concile de Constance",
+  "texte": [
+   "À Constance, on vote **par nations** (française, italienne, germanique, anglaise, puis hispanique), sans commune mesure avec les États-nations modernes ; la guerre de Cent Ans y attise les tensions.",
+   "Constance (1414-1418) met fin au schisme et affirme la supériorité du concile (Haec sancta, Frequens).",
+   "Le concile de Constance condamne le tyrannicide (1415)."
+  ],
+  "chapitres": [
+   "Chapitre 10. Division de la papauté et dynamiques politiques de la Chrétienté latine (1378-1517)",
+   "Chapitre 12. Les mutations d’État (XIVe-XVe siècle)"
+  ],
+  "date": "1414-1418"
+ },
+ {
+  "type": "evenement",
+  "nom": "Les révoltes de la fin du Moyen Âge",
+  "texte": [
+   "À **Florence** (1378), les **Ciompi**, ouvriers les plus mal payés de la laine, prennent la ville et font de Michele di Lando un gonfalonier de justice, avant d’être écrasés en août.",
+   "Les révoltes redessinent les frontières sociales : les élites associent pauvreté, marginalité et crime, et les premières **lois contre la mendicité** apparaissent (Londres 1349, Paris 1351).",
+   "Les révoltes se multiplient entre 1310 et 1430, avec une « vague » en 1378-1382 (Ciompi, Maillotins, Harelle, Angleterre).",
+   "**Jacquerie** : Soulèvement paysan de mai-juin 1358 dans le nord de la France ; par extension, révolte paysanne.",
+   "**Ciompi** : Ouvriers les plus mal payés de la laine à Florence, révoltés en 1378."
+  ],
+  "chapitres": [
+   "Chapitre 11. Un temps de révoltes et de séditions ? (fin XIIIe-XVe siècle)"
+  ],
+  "date": "1358"
+ }
+];
+// ZOOM-FIN

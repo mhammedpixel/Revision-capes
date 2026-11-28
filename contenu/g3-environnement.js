@@ -1520,3 +1520,90 @@ CONTENU.g3 = {
   "r32": "*Toute la géographie pour le CAPES*, chap. 3 « Environnement : milieux, ressources, risques », méthode et sujet corrigé, p. 216-217"
  }
 };
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.g3.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Will Steffen",
+  "texte": [
+   "**Will Steffen** et **Johan Rockström** insistent sur la **« Grande Accélération »** d'après 1950 (population, énergie, PIB).",
+   "Anthropocène : Crutzen (2000), Grande Accélération (Steffen), limites planétaires (Rockström), critique du Capitalocène (Malm).",
+   "**Grande Accélération** : Forte accélération, depuis 1950, des indicateurs de l'empreinte humaine (Steffen)."
+  ],
+  "chapitres": [
+   "Chapitre 3. L'Anthropocène : un environnement intégralement anthropisé ?"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Johan Rockström",
+  "texte": [
+   "**Will Steffen** et **Johan Rockström** insistent sur la **« Grande Accélération »** d'après 1950 (population, énergie, PIB).",
+   "Rockström a aussi conceptualisé les **limites planétaires** : six des neuf seraient déjà franchies.",
+   "Anthropocène : Crutzen (2000), Grande Accélération (Steffen), limites planétaires (Rockström), critique du Capitalocène (Malm).",
+   "**Limites planétaires** : Seuils à ne pas franchir pour la stabilité du système Terre (Rockström)."
+  ],
+  "chapitres": [
+   "Chapitre 3. L'Anthropocène : un environnement intégralement anthropisé ?"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Andreas Malm",
+  "texte": [
+   "Le concept est **critiqué** : le géographe **Andreas Malm** propose le **« Capitalocène »** pour rattacher ces mutations aux conséquences environnementales du capitalisme, plutôt qu'à une humanité indifférenciée.",
+   "Anthropocène : Crutzen (2000), Grande Accélération (Steffen), limites planétaires (Rockström), critique du Capitalocène (Malm).",
+   "**Capitalocène** : Terme proposé par Andreas Malm pour rattacher la crise environnementale au capitalisme."
+  ],
+  "chapitres": [
+   "Chapitre 3. L'Anthropocène : un environnement intégralement anthropisé ?"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "L’Anthropocène et la Grande Accélération",
+  "texte": [
+   "La notion d'**Anthropocène** suggère que la Terre est désormais un monde entièrement façonné par les sociétés.",
+   "Pour le CAPES, retiens que l'Anthropocène désigne une période de **déséquilibres croissants**, liés à l'accroissement des sociétés et de leurs besoins sur une planète aux ressources limitées.",
+   "Anthropocène : Crutzen (2000), Grande Accélération (Steffen), limites planétaires (Rockström), critique du Capitalocène (Malm).",
+   "**Grande Accélération** : Forte accélération, depuis 1950, des indicateurs de l'empreinte humaine (Steffen).",
+   "Face à l'Anthropocène, les politiques environnementales doivent articuler équilibres globaux et spécificités locales."
+  ],
+  "chapitres": [
+   "Chapitre 3. L'Anthropocène : un environnement intégralement anthropisé ?",
+   "Chapitre 6. Gérer l'environnement face aux mutations de l'Anthropocène"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Les COP et l’accord de Paris",
+  "texte": [
+   "**Rio** (1992) marque un tournant avec la **convention-cadre des Nations unies sur les changements climatiques** (CCNUCC), dont les « parties » se réunissent chaque année depuis 1995 en **COP**.",
+   "Le **protocole de Kyoto** (COP3, 1997) est **top-down** : il impose aux pays développés de réduire leurs émissions d'au moins 5,2 % par rapport à 1990 sur 2008-2012.",
+   "L'**accord de Paris** (COP21, 2015) est **bottom-up** : chaque pays fixe ses objectifs pour limiter le réchauffement à 1,5 °C.",
+   "Mais la **souveraineté des États prime** : les États-Unis n'ont pas ratifié Kyoto, le Canada en est sorti en 2011, les émergents (Chine, Inde, Russie) et les exportateurs d'hydrocarbures privilégient la croissance, et les États-Unis sont sortis de l'accord de Paris puis de la CCNUCC (début 2026).",
+   "Kyoto top-down, Paris bottom-up ; souveraineté des États."
+  ],
+  "chapitres": [
+   "Chapitre 6. Gérer l'environnement face aux mutations de l'Anthropocène"
+  ],
+  "date": "1992-2015"
+ },
+ {
+  "type": "evenement",
+  "nom": "La déforestation",
+  "texte": [
+   "Le dossier de Géoconfluences « Les systèmes socio-écologiques face aux changements globaux » insiste sur le **pluriel** : changement climatique, déforestation, surpêche, émissions de gaz à effet de serre, urbanisation, croissance démographique ou transition alimentaire **s'influencent mutuellement**.",
+   "**Régionale** : intensification agricole, destruction des haies, **eutrophisation** des bassins versants, déforestation (disparition de « points chauds » de biodiversité, risque de désertification).",
+   "Au Sud, la croissance des populations rurales et l'appétit des groupes agro-alimentaires entraînent la **déforestation**, première cause de disparition des forêts.",
+   "**Déforestation** : Conversion de la forêt vers d'autres utilisations (FAO). Une coupe suivie de repousse n'en est pas."
+  ],
+  "chapitres": [
+   "Introduction. Penser l'environnement en géographe",
+   "Chapitre 3. L'Anthropocène : un environnement intégralement anthropisé ?",
+   "Chapitre 4. Des ressources entre répartition inégale, renouvellement incertain et convoitises"
+  ]
+ }
+];
+// ZOOM-FIN

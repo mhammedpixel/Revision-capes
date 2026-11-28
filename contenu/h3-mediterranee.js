@@ -727,3 +727,213 @@ CONTENU.h3 = {
   lecons: L, quiz: Q, exercices: X, sources: S, refs: R
 };
 })();
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.h3.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Héraclius",
+  "texte": [
+   "**Héraclius** (610-641) reconquiert, mais les deux empires sont épuisés quand commencent les **conquêtes islamiques**, qui arrachent la Syrie, la Palestine et l’Égypte.",
+   "Les tensions sont théologiques : Rome, fidèle au concile de **Chalcédoine** (451), rejette le **monothélisme** d’Héraclius ; l’empereur fait déporter le pape Martin Ier.",
+   "**Monothélisme** : Doctrine d’une volonté unique du Christ, proposée par Héraclius et rejetée par Rome.",
+   "Les premiers califes, **Abû Bakr** et **‘Umar**, lancent les conquêtes : victoire du **Yarmûk** sur Héraclius, prise de Damas et de **Jérusalem**, conquête de l’Égypte, chute de l’Empire perse (Qâdisiya, Ctésiphon)."
+  ],
+  "chapitres": [
+   "Chapitre 1. L’horizon byzantin (VIIe-IXe siècle)",
+   "Chapitre 2. L’irruption de l’Islam (VIIe-Xe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Charlemagne",
+  "texte": [
+   "Charlemagne réunit le **concile de Francfort** qui le rejette et impose le **Filioque** (le Saint-Esprit procède du Père *et du Fils*), source durable de divergence.",
+   "Le **couronnement impérial de Charlemagne** à Noël 800 n’est pas une surprise : il était préparé.",
+   "Divergences : iconoclasme, Nicée II (787) contre Francfort, Filioque ; couronnement de Charlemagne (800).",
+   "Dans *Mahomet et Charlemagne* (posthume, 1937), **Henri Pirenne** affirme que les conquêtes islamiques ont brisé l’unité de la Méditerranée romaine et rejeté l’Occident vers le nord.",
+   "Charlemagne intervient : échec devant Saragosse, attaque de son arrière-garde par les Basques à **Roncevaux** (778), qui deviennent des Sarrasins dans la *Chanson de Roland* ; prise de **Barcelone** par Louis (801) et création de la **Marche d’Espagne**, ancêtre de la Catalogne."
+  ],
+  "chapitres": [
+   "Chapitre 1. L’horizon byzantin (VIIe-IXe siècle)",
+   "Chapitre 2. L’irruption de l’Islam (VIIe-Xe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Otton Ier",
+  "texte": [
+   "Le couronnement d’**Otton Ier** à Rome (962) est un basculement.",
+   "Otton II épouse la princesse byzantine **Théophanô** et se fait représenter en basileus.",
+   "**Otton III** pousse l’imitation au plus loin : cérémonial et titres byzantins, nomination de son cousin pape (Grégoire V), puis de **Gerbert d’Aurillac** (Silvestre II), pour recréer le couple Constantin-Silvestre.",
+   "Les Ottoniens imitent Byzance (Théophanô, Otton III) et rivalisent pour convertir Hongrois et Rus’.",
+   "Les rois d’Italie et Otton Ier envoient des ambassades à Cordoue pour obtenir une trêve, qui tient sous al-Hakam II."
+  ],
+  "chapitres": [
+   "Chapitre 3. Byzance et les Latins : imitation, compétition, éloignement (Xe-milieu XIe siècle)",
+   "Chapitre 4. L’Islam à l’horizon (Xe-XIe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Michel Cérulaire",
+  "texte": [
+   "Maladresses et arrogance d’un côté, intransigeance du patriarche **Michel Cérulaire** de l’autre : c’est une **double excommunication**.",
+   "C’est aussi une affaire **interne** à Byzance : Cérulaire, qui porte les sandales de pourpre et invoque la **Donation de Constantin** envoyée par Léon IX, veut pour le patriarche de la Nouvelle Rome les privilèges du pape ; il imite Rome autant qu’il la concurrence (Gilbert Dagron).",
+   "En juillet 1054, un légat du pape et le patriarche **Michel Cérulaire** s’excommunient mutuellement."
+  ],
+  "chapitres": [
+   "Chapitre 3. Byzance et les Latins : imitation, compétition, éloignement (Xe-milieu XIe siècle)",
+   "Chapitre 6. La progressive et difficile intégration de Byzance au monde latin (XIe-XIIIe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Alexis Ier Comnène",
+  "texte": [
+   "**Alexis Ier Comnène** (1081-1118) redresse l’Empire en confiant les ressources et les charges à son **clan familial**.",
+   "Pour les contrer, Alexis Ier accorde en **1082** aux **Vénitiens** d’immenses privilèges et un quartier à Constantinople, contre l’aide de leur flotte.",
+   "Devenu Alexis IV (1203), il ne peut payer ; un nouveau coup d’État et des émeutes conduisent au **sac de la ville** par les croisés (1204).",
+   "Mantzikert (1071) ouvre l’Asie Mineure aux Turcs ; Alexis Ier Comnène redresse l’Empire par son clan familial.",
+   "**Comnènes** : Dynastie byzantine fondée par Alexis Ier (1081), qui gouverne par le clan familial."
+  ],
+  "chapitres": [
+   "Chapitre 6. La progressive et difficile intégration de Byzance au monde latin (XIe-XIIIe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Saladin",
+  "texte": [
+   "La vraie rupture vient avec le **sac de Constantinople en 1204**, comparé à la modération de Saladin à Jérusalem en 1187.",
+   "**Nûr al-Dîn** unifie la Syrie ; **Saladin** met fin au califat fatimide et fonde la dynastie **ayyoubide**.",
+   "**Ayyoubides** : Dynastie fondée par Saladin en Égypte et en Syrie (1174-1250)."
+  ],
+  "chapitres": [
+   "Chapitre 3. Byzance et les Latins : imitation, compétition, éloignement (Xe-milieu XIe siècle)",
+   "Chapitre 5. L’assaut contre l’Islam (XIe-XIIIe siècle)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Averroès",
+  "texte": [
+   "C’est pourtant sous les Almohades que vit **Averroès** (1126-1198).",
+   "Les traductions continuent sous **Alphonse X** ; à la cour de Frédéric II, **Michel Scot** fait connaître les commentaires d’Aristote par **Averroès**.",
+   "Commerce (fondouks, traités) et transferts culturels (Tolède, Averroès) accompagnent la guerre."
+  ],
+  "chapitres": [
+   "Chapitre 5. L’assaut contre l’Islam (XIe-XIIIe siècle)"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "L’iconoclasme",
+  "texte": [
+   "Viennent ensuite la menace **bulgare** et la crise **iconoclaste** (début VIIIe-milieu IXe siècle), querelle sur le culte des images.",
+   "L’**iconoclasme** impérial choque Rome, refuge des défenseurs des images.",
+   "À Byzance, le « **triomphe de l’orthodoxie** » met fin à l’iconoclasme et la dynastie **macédonienne** renforce l’Empire.",
+   "Divergences : iconoclasme, Nicée II (787) contre Francfort, Filioque ; couronnement de Charlemagne (800).",
+   "**Iconoclasme** : Refus et destruction des images saintes, soutenu par des empereurs aux VIIIe-IXe siècles."
+  ],
+  "chapitres": [
+   "Chapitre 1. L’horizon byzantin (VIIe-IXe siècle)"
+  ],
+  "date": "843"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le schisme de 1054",
+  "texte": [
+   "En **1054**, **Léon IX** envoie des légats, dont **Humbert de Moyenmoutier**, pour discuter des « erreurs des Latins » et chercher une alliance contre les Normands, qui ont battu le pape à **Civitate** (1053).",
+   "1054 : double excommunication, devenue après coup le « schisme » ; la vraie rupture est 1204.",
+   "En juillet 1054, un légat du pape et le patriarche **Michel Cérulaire** s’excommunient mutuellement.",
+   "1054 est une double excommunication passée presque inaperçue ; la séparation des Églises est progressive.",
+   "**Schisme d’Orient** : Séparation entre l’Église latine et l’Église byzantine, datée par convention de 1054."
+  ],
+  "chapitres": [
+   "Chapitre 3. Byzance et les Latins : imitation, compétition, éloignement (Xe-milieu XIe siècle)",
+   "Chapitre 6. La progressive et difficile intégration de Byzance au monde latin (XIe-XIIIe siècle)"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Mantzikert (1071)",
+  "texte": [
+   "La défaite de **Mantzikert** (1071) ouvre l’**Asie Mineure** aux **Turcs seldjoukides**.",
+   "Mantzikert (1071) ouvre l’Asie Mineure aux Turcs ; Alexis Ier Comnène redresse l’Empire par son clan familial.",
+   "**Mantzikert** : Défaite byzantine de 1071 face aux Turcs seldjoukides."
+  ],
+  "chapitres": [
+   "Chapitre 6. La progressive et difficile intégration de Byzance au monde latin (XIe-XIIIe siècle)"
+  ],
+  "date": "1071"
+ },
+ {
+  "type": "evenement",
+  "nom": "La Reconquista",
+  "texte": [
+   "Après la prise de **Tolède** par Alphonse VI (1085), les Taïfas appellent les **Almoravides**, Berbères du Maghreb, qui écrasent les Castillans à **Zallâqa** (1086), puis déposent les princes des Taïfas (1090-1091) : al-Andalus est rattachée au Maghreb.",
+   "Ibn al-Athîr relie Tolède, Palerme et la croisade : la poussée des **Francs** en Méditerranée.",
+   "**Alphonse VI** prend **Tolède** (1085), ancienne capitale wisigothe, et se dit « empereur de toute l’Hispanie ».",
+   "À **Tolède**, des mozarabes, des juifs et des savants venus de tout l’Occident traduisent : **Gérard de Crémone** (mort en 1187) traduit plus de soixante-dix ouvrages, dont l’*Almageste* de Ptolémée.",
+   "Péninsule Ibérique : Tolède (1085), Almoravides, Almohades, Las Navas de Tolosa (1212), Grenade seule jusqu’en 1492."
+  ],
+  "chapitres": [
+   "Chapitre 4. L’Islam à l’horizon (Xe-XIe siècle)",
+   "Chapitre 5. L’assaut contre l’Islam (XIe-XIIIe siècle)"
+  ],
+  "date": "1085"
+ },
+ {
+  "type": "evenement",
+  "nom": "La première croisade",
+  "texte": [
+   "Les listes byzantines des « erreurs des Latins » se multiplient après la première croisade.",
+   "À **Clermont** (1095), **Urbain II** appelle à secourir les chrétiens d’Orient menacés par les Turcs et à cesser les guerres privées.",
+   "Les armées (Godefroi de Bouillon, Bohémond de Tarente, Raimond de Saint-Gilles) profitent des divisions entre Abbassides sous tutelle seldjoukide et Fatimides : prise de **Jérusalem** (1099) et création de **quatre États latins** (comté d’**Édesse**, principauté d’**Antioche**, royaume de **Jérusalem**, comté de **Tripoli**).",
+   "Croisades : Jérusalem 1099, Hattîn et perte de Jérusalem 1187, Constantinople 1204, chute d’Acre 1291.",
+   "**États latins d’Orient** : Édesse, Antioche, Jérusalem et Tripoli, fondés après la première croisade."
+  ],
+  "chapitres": [
+   "Chapitre 3. Byzance et les Latins : imitation, compétition, éloignement (Xe-milieu XIe siècle)",
+   "Chapitre 5. L’assaut contre l’Islam (XIe-XIIIe siècle)"
+  ],
+  "date": "1095-1099"
+ },
+ {
+  "type": "evenement",
+  "nom": "La quatrième croisade et 1204",
+  "texte": [
+   "L’éloignement entre Rome et Constantinople est **progressif** : le « schisme de 1054 » est une date conventionnelle, la vraie rupture vient avec **1204**.",
+   "La vraie rupture vient avec le **sac de Constantinople en 1204**, comparé à la modération de Saladin à Jérusalem en 1187.",
+   "1054 : double excommunication, devenue après coup le « schisme » ; la vraie rupture est 1204.",
+   "L’éclatement commence avant 1204 : dans les années 1180, les Bulgares **Pierre et Asen** se révoltent, des notables d’Asie Mineure et de Chypre font sécession.",
+   "1204 : sac de Constantinople et Empire latin, vécu comme un changement de régime ; Nicée reprend la ville en 1261."
+  ],
+  "chapitres": [
+   "Introduction. La Méditerranée, espace de contacts et de conflits (VIe-XIIIe siècle)",
+   "Chapitre 3. Byzance et les Latins : imitation, compétition, éloignement (Xe-milieu XIe siècle)",
+   "Chapitre 6. La progressive et difficile intégration de Byzance au monde latin (XIe-XIIIe siècle)"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Les Normands en Sicile",
+  "texte": [
+   "Les **Normands**, d’abord mercenaires dans les guerres entre Byzantins et Lombards, combattent pour eux-mêmes à partir des années 1040-1050 et conquièrent l’Italie du Sud puis la Sicile, ruinant les rêves byzantins en Méditerranée occidentale.",
+   "Byzance, plus en sûreté, néglige sa flotte et doit appeler Venise contre les Normands dans les années 1080.",
+   "Les Normands conquièrent la Sicile (Palerme 1072) ; premiers transferts culturels (Gerbert, Constantin l’Africain).",
+   "Recrutés comme mercenaires, les **Normands** s’imposent à partir de 1030 sous les **Hauteville** : **Robert Guiscard**, reconnu duc de Calabre et des Pouilles par le pape en 1059, et **Roger**, qui conquièrent la Sicile de 1060 à 1091 (Palerme 1072, Syracuse 1085).",
+   "Les **Normands** prennent **Bari** (1071), dernier bastion byzantin d’Italie, puis Corfou et Durazzo (1081), et fondent la principauté d’**Antioche** (1098)."
+  ],
+  "chapitres": [
+   "Chapitre 3. Byzance et les Latins : imitation, compétition, éloignement (Xe-milieu XIe siècle)",
+   "Chapitre 4. L’Islam à l’horizon (Xe-XIe siècle)",
+   "Chapitre 5. L’assaut contre l’Islam (XIe-XIIIe siècle)",
+   "Chapitre 6. La progressive et difficile intégration de Byzance au monde latin (XIe-XIIIe siècle)"
+  ],
+  "date": "1053"
+ }
+];
+// ZOOM-FIN

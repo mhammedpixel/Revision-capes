@@ -157,6 +157,7 @@ function home() {
 function tabs(t, cur) {
   const L = [["", "Vue d'ensemble"], ["lecons", "1. Leçons"], ["quiz", "2. Quiz"], ["exos", "3. Exercices"]]
     .concat(t.disc === "histoire" ? [["chrono", "Chronologie"]] : [["defs", "Définitions"]])
+    .concat(window.CONTENU && CONTENU[t.id] && CONTENU[t.id].zoom ? [["zoom", "Zoom"]] : [])
     .concat(window.AUDIO && AUDIO[t.id] ? [["audio", "Écouter"]] : []);
   return `<nav class="tabs" aria-label="Étapes">${L.map(([k, l]) => `<a href="#${t.id}${k ? "-" + k : ""}" class="${k === cur ? "on" : ""}">${l}</a>`).join("")}</nav>`;
 }
@@ -376,6 +377,17 @@ function chronoPage(t, c) {
     <ol class="frise2" id="lst">${items.map(d => { const r = resumeDe(d, L); return `<li data-q="${esc((d.date + " " + d.evt + " " + r).toLowerCase())}"><div class="fd">${esc(d.date)}</div><div class="ft">${fmt(d.evt)}</div>${r ? `<p class="fr">${fmt(r)}</p>` : ""}</li>`; }).join("")}</ol>`;
   filtre();
 }
+// ---------- zoom : fiches personnages et événements ----------
+function zoomPage(t, c) {
+  const Z = c.zoom || [];
+  const fiche = f => `<details class="zf"><summary><span class="zn">${esc(f.nom)}</span>${f.date ? `<span class="zd">${esc(f.date)}</span>` : ""}</summary>
+    <ul>${f.texte.map(s => `<li>${fmt(s)}</li>`).join("")}</ul>
+    <p class="note">Dans : ${f.chapitres.map(esc).join(" · ")}</p></details>`;
+  const part = (k, titre) => { const L = Z.filter(f => f.type === k); return L.length ? `<h2 class="zh">${titre}</h2>${L.map(fiche).join("")}` : ""; };
+  app.innerHTML = head(t) + tabs(t, "zoom") + `
+    <p class="lead">Une fiche par personnage ou événement important. Chaque fiche rassemble ce qu’en disent les leçons. Touche un nom pour l’ouvrir.</p>
+    ${part("personnage", t.disc === "histoire" ? "Personnages" : "Auteurs et notions clés")}${part("evenement", t.disc === "histoire" ? "Événements" : "Phénomènes et événements")}`;
+}
 // ---------- définitions (géographie) ----------
 function defsPage(t, c) {
   const seen = new Set(), items = [];
@@ -449,7 +461,7 @@ async function route() {
   const c = await loadTheme(t);
   REFS = (c && c.refs) || {};
   if (!c) { app.innerHTML = head(t) + `<div class="empty"><h2>Ce thème arrive bientôt</h2><p>Envoie ta matière (cours, photos de livres) pour qu'il soit rempli.</p></div>`; return; }
-  ({ lecons: lessons, quiz, exos: exercises, chrono: chronoPage, defs: defsPage, audio: audioPage }[part] || overview)(t, c);
+  ({ lecons: lessons, quiz, exos: exercises, chrono: chronoPage, defs: defsPage, zoom: zoomPage, audio: audioPage }[part] || overview)(t, c);
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", route);

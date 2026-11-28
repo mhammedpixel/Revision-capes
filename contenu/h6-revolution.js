@@ -1522,3 +1522,312 @@ CONTENU.h6 = {
   lecons: L, quiz: Q, exercices: X, sources: S, refs: R
 };
 })();
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.h6.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Louis XVI",
+  "texte": [
+   "Elle a aussi été intensément créatrice d’**images**, actrices d’une culture politique nouvelle : après Varennes, la caricature fait de Louis XVI un « roi cochon ».",
+   "Louis XVI devient « **roi des Français** » : il règne au nom de la **loi**, prête serment et n’est plus que le premier des fonctionnaires.",
+   "Louis XVI est guillotiné le **21 janvier 1793**, place de la Révolution.",
+   "21 janvier 1793 : exécution de Louis XVI après 387 voix pour la mort sans condition.",
+   "L’impact de la Révolution sur l’économie est très **controversé** : pour les uns, elle a éliminé les vestiges féodaux et promu le capitalisme moderne ; pour d’autres, elle a brisé l’élan de l’économie du règne de Louis XVI."
+  ],
+  "chapitres": [
+   "Introduction. Penser l’Europe des Lumières et la Révolution",
+   "Chapitre 6. 1789 et la monarchie constitutionnelle (1789-1792)",
+   "Chapitre 7. La République, la guerre et la Terreur (1792-1795)",
+   "Chapitre 11. L’économie et la société : propriété, assignats, guerre économique"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Necker",
+  "texte": [
+   "Le pouvoir est affaibli par l’échec des réformes de **Turgot** (1775-1776) et de **Necker** (disgracié en 1781), et surtout par le coût de la **guerre d’Amérique** : environ **deux milliards de livres** en cinq ans (1778-1783).",
+   "**Necker**, rappelé le 26 août 1788, impose le doublement du tiers, sans trancher le vote par tête.",
+   "Le renvoi de **Necker** (11 juillet) provoque les troubles parisiens."
+  ],
+  "chapitres": [
+   "Chapitre 5. La crise de l’Ancien Régime (1787-1789)",
+   "Chapitre 6. 1789 et la monarchie constitutionnelle (1789-1792)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Mirabeau",
+  "texte": [
+   "En février 1788 naît la **Société des Amis des Noirs** (Brissot, Condorcet, La Fayette, Mirabeau) ; Duport fonde le **Comité des Trente**.",
+   "Tour à tour, La Fayette, Mirabeau puis le **triumvirat** (Barnave, Duport, Lameth) cherchent à « **terminer la Révolution** » avec le roi.",
+   "Grégoire, Mirabeau, Rabaud Saint-Étienne et Clermont-Tonnerre défendent leur émancipation, contre les députés de l’Est.",
+   "La **fête de la Fédération** (14 juillet 1790) reste le modèle des fêtes de la République, mais la place du catholicisme y décroît au profit d’une **religion civique** : serments, autels de la patrie, **arbres de la liberté**, funérailles nationales (Mirabeau, premier panthéonisé en avril 1791), martyrs de la liberté.",
+   "La **Société des Amis des Noirs** (1788 : Brissot, Clavière, Condorcet, Mirabeau, La Fayette) réclame l’abolition immédiate de la **traite** et progressive de l’esclavage ; le **club Massiac** (1789) défend les colons."
+  ],
+  "chapitres": [
+   "Chapitre 5. La crise de l’Ancien Régime (1787-1789)",
+   "Chapitre 6. 1789 et la monarchie constitutionnelle (1789-1792)",
+   "Chapitre 12. La Révolution, les cultes et les contre-révolutions",
+   "Chapitre 13. La France, l’Europe et les colonies : guerres, frontières, esclavage"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Robespierre",
+  "texte": [
+   "Les Montagnards (**Robespierre**, **Saint-Just** : « Louis doit mourir, parce qu’il faut que la patrie vive ») raisonnent sur les principes ; les Girondins sur les conséquences et proposent l’**appel au peuple**.",
+   "Robespierre associe « terreur » et « **vertu** » dans son discours du 5 février 1794.",
+   "**Robespierre**, déiste à la manière de Rousseau, dénonce l’« **athéisme aristocratique** » (21 novembre 1793) et fait instituer le culte de l’**Être suprême**, célébré le **20 prairial an II (8 juin 1794)**.",
+   "L’historiographie hostile fait de Robespierre un « monstre ».",
+   "**Albert Mathiez**, défenseur de Robespierre contre Danton, puis **Georges Lefebvre** la prolongent."
+  ],
+  "chapitres": [
+   "Chapitre 7. La République, la guerre et la Terreur (1792-1795)",
+   "Chapitre 12. La Révolution, les cultes et les contre-révolutions",
+   "Chapitre 15. Débats et historiographie : femmes, Terreur, interprétations"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Danton",
+  "texte": [
+   "En germinal an II (mars-avril 1794), la Convention élimine les **Exagérés** (hébertistes) puis les **Indulgents** (Danton, Desmoulins) : « la Révolution, tel Cronos, dévorait ses propres enfants ».",
+   "**Montagnards** : Députés siégeant sur les bancs hauts de la Convention (Robespierre, Danton, Saint-Just), alliés aux sans-culottes en 1793.",
+   "**Albert Mathiez**, défenseur de Robespierre contre Danton, puis **Georges Lefebvre** la prolongent."
+  ],
+  "chapitres": [
+   "Chapitre 7. La République, la guerre et la Terreur (1792-1795)",
+   "Chapitre 15. Débats et historiographie : femmes, Terreur, interprétations"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Condorcet",
+  "texte": [
+   "Le rêve se prolonge jusqu’à **Condorcet**, qui imagine une « république universelle des sciences » fondée sur l’égalité des droits des deux sexes, et jusqu’à Kant, qui évoque une « république scientifique » travaillant au bonheur universel.",
+   "En février 1788 naît la **Société des Amis des Noirs** (Brissot, Condorcet, La Fayette, Mirabeau) ; Duport fonde le **Comité des Trente**.",
+   "La **Société des Amis des Noirs** (1788 : Brissot, Clavière, Condorcet, Mirabeau, La Fayette) réclame l’abolition immédiate de la **traite** et progressive de l’esclavage ; le **club Massiac** (1789) défend les colons.",
+   "Le militantisme féminin se développe surtout entre 1789 et 1792, dans les **salons**, comme ceux de Germaine de Staël, de Sophie de Condorcet ou de Manon Roland.",
+   "En juillet 1790, **Condorcet** plaide *Sur l’admission des femmes au droit de cité*."
+  ],
+  "chapitres": [
+   "Chapitre 1. République des Lettres, académies et bonne société",
+   "Chapitre 5. La crise de l’Ancien Régime (1787-1789)",
+   "Chapitre 13. La France, l’Europe et les colonies : guerres, frontières, esclavage",
+   "Chapitre 15. Débats et historiographie : femmes, Terreur, interprétations"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Napoléon Bonaparte",
+  "texte": [
+   "À l’extérieur, **Bonaparte** mène la **campagne d’Italie** (1796-1797 : Lodi, Arcole, Rivoli) jusqu’au traité de **Campo-Formio** (17 octobre 1797).",
+   "Bonaparte épure le **Tribunat** (1802), où des opposants s’étaient manifestés.",
+   "Le danger venant surtout de la droite, Bonaparte rallie les émigrés : l’**amnistie du 26 avril 1802** leur rouvre les carrières dans l’Église, l’armée et l’administration, à condition de prêter serment.",
+   "Napoléon nomme les maires des communes de plus de 5 000 habitants, le préfet les autres : c’est le retour à une **forte centralisation**.",
+   "**Concordat** : Accord de 1801 entre Bonaparte et Pie VII : le Premier Consul nomme les évêques, le pape les investit, l’État salarie le clergé."
+  ],
+  "chapitres": [
+   "Chapitre 8. Le Directoire (1795-1799), une République des propriétaires",
+   "Chapitre 9. Le Consulat (1799-1804) : terminer la Révolution"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Kant",
+  "texte": [
+   "En 1784, **Kant** répond à la question qui taraude les gens de lettres : *Was ist Aufklärung ?* (« Qu’est-ce que les Lumières ? »), avec la devise *Sapere aude !* (« Ose savoir ! »), empruntée à Horace et interprétée de façons très diverses.",
+   "Le rêve se prolonge jusqu’à **Condorcet**, qui imagine une « république universelle des sciences » fondée sur l’égalité des droits des deux sexes, et jusqu’à Kant, qui évoque une « république scientifique » travaillant au bonheur universel.",
+   "Deux projets de **paix perpétuelle** encadrent le siècle : celui de l’**abbé de Saint-Pierre** et celui de **Kant**.",
+   "Paix perpétuelle (abbé de Saint-Pierre, Kant) contre réalité d’une guerre quasi permanente.",
+   "**Paix perpétuelle** : Projet d’organisation de l’Europe garantissant la paix par une union d’États et un tribunal commun (abbé de Saint-Pierre, Kant)."
+  ],
+  "chapitres": [
+   "Introduction. Penser l’Europe des Lumières et la Révolution",
+   "Chapitre 1. République des Lettres, académies et bonne société",
+   "Chapitre 4. Unité et divisions de l’Europe des Lumières"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Les États généraux et 1789",
+  "texte": [
+   "Le **21 juillet 1788**, l’**assemblée de Vizille**, réunie à l’initiative de **Mounier** et **Barnave**, rassemble près de 500 représentants des trois ordres du Dauphiné et réclame les États généraux.",
+   "Convoquer les **États généraux**, réunis pour la dernière fois en **1614**, c’est exhumer une institution oubliée depuis 175 ans et faire entrer massivement les Français en politique.",
+   "**Cahier de doléances** : Texte de plaintes et de vœux rédigé en 1789 par chaque assemblée électorale pour les États généraux.",
+   "Les États généraux s’ouvrent le **5 mai 1789** dans la salle des Menus Plaisirs.",
+   "Le **14 juillet**, après le pillage des armes aux Invalides, les émeutiers cherchent la poudre à la **Bastille**, forteresse plus symbolique que redoutable, que les *Mémoires sur la Bastille* de Linguet (1783) avaient noircie ; elle n’est défendue que par 82 invalides et 32 gardes suisses."
+  ],
+  "chapitres": [
+   "Chapitre 5. La crise de l’Ancien Régime (1787-1789)",
+   "Chapitre 6. 1789 et la monarchie constitutionnelle (1789-1792)"
+  ],
+  "date": "24 janvier 1789"
+ },
+ {
+  "type": "evenement",
+  "nom": "La nuit du 4 août",
+  "texte": [
+   "La **nuit du 4 août**, préparée par le **Club breton**, répond à cette révolte.",
+   "4 août : abolition des droits seigneuriaux, mais rachat des droits féodaux ; 26 août : la Déclaration, acte de décès de l’Ancien Régime.",
+   "Au printemps et à l’été 1789, une réelle **communion** unit pourtant le clergé patriote et la Révolution : les curés rejoignent le tiers et la nuit du 4 août supprime la dîme.",
+   "Ni la nuit du 4 août ni la Déclaration des droits ne remettent en cause l’esclavage ; la Constitution de 1791 ne s’applique pas aux colonies."
+  ],
+  "chapitres": [
+   "Chapitre 6. 1789 et la monarchie constitutionnelle (1789-1792)",
+   "Chapitre 12. La Révolution, les cultes et les contre-révolutions",
+   "Chapitre 13. La France, l’Europe et les colonies : guerres, frontières, esclavage"
+  ],
+  "date": "4 août 1789"
+ },
+ {
+  "type": "evenement",
+  "nom": "La Déclaration des droits",
+  "texte": [
+   "La **Déclaration des droits de l’homme et du citoyen** est adoptée le **26 août 1789**.",
+   "La **Constitution de 1793**, adoptée le 24 juin avec une nouvelle Déclaration des droits, est ratifiée par environ **2 millions de oui**, mais elle n’est **jamais appliquée**.",
+   "La Déclaration des droits est complétée par une **déclaration des devoirs**.",
+   "Ni la nuit du 4 août ni la Déclaration des droits ne remettent en cause l’esclavage ; la Constitution de 1791 ne s’applique pas aux colonies.",
+   "Olympe de Gouges, Déclaration des droits de la femme et de la citoyenne (1791) ; rapport Amar et interdiction des clubs féminins (30 octobre 1793)."
+  ],
+  "chapitres": [
+   "Chapitre 6. 1789 et la monarchie constitutionnelle (1789-1792)",
+   "Chapitre 7. La République, la guerre et la Terreur (1792-1795)",
+   "Chapitre 8. Le Directoire (1795-1799), une République des propriétaires",
+   "Chapitre 13. La France, l’Europe et les colonies : guerres, frontières, esclavage",
+   "Chapitre 15. Débats et historiographie : femmes, Terreur, interprétations"
+  ],
+  "date": "26 août 1789"
+ },
+ {
+  "type": "evenement",
+  "nom": "La Constitution civile du clergé",
+  "texte": [
+   "Le clergé ne pouvant plus vivre de ses revenus, l’Assemblée vote la **Constitution civile du clergé** (**12 juillet 1790**), qui impose un serment.",
+   "La Constitution civile du clergé divise la France ; Varennes ruine la confiance ; la guerre fait tomber la monarchie.",
+   "**Constitution civile du clergé** : Loi du 12 juillet 1790 qui réorganise l’Église de France (évêques et curés élus, serment), condamnée par Pie VI.",
+   "**Réfractaire** : Prêtre qui refuse le serment à la Constitution civile du clergé (insermenté), par opposition au jureur.",
+   "La **Constitution civile du clergé** (12 juillet 1790) calque les diocèses sur les **83 départements** et fait élire évêques et curés."
+  ],
+  "chapitres": [
+   "Chapitre 6. 1789 et la monarchie constitutionnelle (1789-1792)",
+   "Chapitre 12. La Révolution, les cultes et les contre-révolutions"
+  ],
+  "date": "12 juillet 1790"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le 10 août 1792",
+  "texte": [
+   "Le **10 août 1792**, l’insurrection prend les Tuileries et le roi est suspendu.",
+   "Le 10 août 1792, les députés jurent de « sauver la patrie ou périr avec elle ».",
+   "Après le 10 août 1792, une vague d’**émigration** et de **déportation** touche les prêtres."
+  ],
+  "chapitres": [
+   "Chapitre 6. 1789 et la monarchie constitutionnelle (1789-1792)",
+   "Chapitre 7. La République, la guerre et la Terreur (1792-1795)",
+   "Chapitre 12. La Révolution, les cultes et les contre-révolutions"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "La Terreur",
+  "texte": [
+   "Biard distingue la Terreur du **gouvernement révolutionnaire**, qui est un « gouvernement de guerre » destiné à fonder la République avant de céder la place à la Constitution (Robespierre, discours du 25 décembre 1793) ; il survit d’ailleurs à Thermidor.",
+   "Avec la fin de la Terreur, la discipline se relâche et les désertions se multiplient : les armées retombent à environ **380 000 hommes en 1797**.",
+   "La Terreur ne se confond pas non plus avec le **gouvernement révolutionnaire**, qui est un gouvernement de guerre « jusqu’à la paix » (décret du 14 frimaire an II, 4 décembre 1793).",
+   "Terreur : « système de la Terreur » de Tallien (1794) ; théorie des circonstances (historiographie jacobine) ; Terreur inhérente à la Révolution (Furet, Gueniffey) ; jeu politique et violence (J.-C.",
+   "**Système de la Terreur** : Formule de Tallien (28 août 1794) qui attribue la Terreur au seul Robespierre et à ses proches."
+  ],
+  "chapitres": [
+   "Chapitre 7. La République, la guerre et la Terreur (1792-1795)",
+   "Chapitre 14. L’omniprésence de la guerre (1792-1815)",
+   "Chapitre 15. Débats et historiographie : femmes, Terreur, interprétations"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Thermidor",
+  "texte": [
+   "La « Terreur » avec une majuscule est, selon Leuwers, une **étiquette posthume** forgée après Thermidor, quand les conventionnels dénoncent le « système de la terreur » et inventent le mot « **terroriste** ».",
+   "Contrairement à une idée répandue, la Convention ne décrète **pas** la « terreur à l’ordre du jour » le 5 septembre 1793, malgré la pression des sans-culottes, et la répression ne s’arrête pas le 9 thermidor.",
+   "Biard distingue la Terreur du **gouvernement révolutionnaire**, qui est un « gouvernement de guerre » destiné à fonder la République avant de céder la place à la Constitution (Robespierre, discours du 25 décembre 1793) ; il survit d’ailleurs à Thermidor.",
+   "Le **9 thermidor an II (27 juillet 1794)**, Robespierre, Saint-Just, Couthon et leurs amis sont arrêtés puis exécutés.",
+   "Thermidor : moins une rupture qu’une question, comment terminer la Révolution."
+  ],
+  "chapitres": [
+   "Chapitre 7. La République, la guerre et la Terreur (1792-1795)"
+  ],
+  "date": "27 juillet 1794"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le 18 Brumaire",
+  "texte": [
+   "Le **18-19 brumaire an VIII (9-10 novembre 1799)**, Sieyès et Bonaparte renversent le Directoire ; Murat fait évacuer les Cinq-Cents.",
+   "La guerre (Italie, Égypte, Républiques-sœurs) donne le premier rôle aux généraux et mène à Brumaire.",
+   "Pour Silvia Marzagalli, le coup d’État de Brumaire transforme profondément l’État et la vie politique.",
+   "Le **calendrier républicain** est adopté le **5 octobre 1793** : douze mois de trente jours aux noms de saisons (brumaire, nivôse, floréal, fructidor), divisés en **décades**, et des jours complémentaires, les **sans-culottides**.",
+   "D’autres servent les coups d’État du Directoire, jusqu’à **Brumaire** (novembre 1799), où Bonaparte se présente comme « soldat de la liberté » refusant « d’être l’homme d’un parti »."
+  ],
+  "chapitres": [
+   "Chapitre 8. Le Directoire (1795-1799), une République des propriétaires",
+   "Chapitre 9. Le Consulat (1799-1804) : terminer la Révolution",
+   "Chapitre 12. La Révolution, les cultes et les contre-révolutions",
+   "Chapitre 14. L’omniprésence de la guerre (1792-1815)"
+  ],
+  "date": "9-10 novembre 1799"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le Code civil",
+  "texte": [
+   "Pour Joël Cornette, qui préface le volume de Belin, 1789-1815 est une des **périodes clés** de l’histoire de France : nos institutions reposent encore sur ses créations, de la **Déclaration des droits de l’homme et du citoyen (1789)** au **Code civil (1804)**.",
+   "**Droit** : le **Code civil** des Français est adopté le **21 mars 1804** après l’épuration du Tribunat qui l’avait d’abord rejeté.",
+   "**Code civil** : Code des lois civiles adopté le 21 mars 1804, qui unifie le droit privé (propriété, famille, contrats).",
+   "En Europe, le **Code civil** et le Code de commerce inspirent les codifications du XIXe siècle et le **système métrique** est adopté partout où les Français ont exercé leur influence.",
+   "Héritage durable : égalité civile, Code civil, système métrique."
+  ],
+  "chapitres": [
+   "Introduction. Penser l’Europe des Lumières et la Révolution",
+   "Chapitre 9. Le Consulat (1799-1804) : terminer la Révolution",
+   "Chapitre 10. L’Empire (1804-1815) : société, Europe et chute"
+  ],
+  "date": "21 mars 1804"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le Blocus continental",
+  "texte": [
+   "Le **décret de Berlin** (**21 novembre 1806**) fonde le **Blocus continental** : il veut ruiner l’économie anglaise en lui fermant le continent.",
+   "Austerlitz, Iéna, Tilsit puis Blocus continental (1806) ; Espagne (1808) et Russie (1812) marquent l’échec.",
+   "**Blocus continental** : Interdiction du commerce avec la Grande-Bretagne imposée à l’Europe par le décret de Berlin (21 novembre 1806).",
+   "Dès le **1er mars 1793**, la Convention dénonce le traité de commerce franco-anglais de 1786 ; la loi du 31 octobre 1796 marque le retour au **protectionnisme**, que Napoléon pousse jusqu’au Blocus continental.",
+   "Silvia Marzagalli montre l’adaptation du négoce au Blocus (1999)."
+  ],
+  "chapitres": [
+   "Chapitre 10. L’Empire (1804-1815) : société, Europe et chute",
+   "Chapitre 11. L’économie et la société : propriété, assignats, guerre économique",
+   "Chapitre 15. Débats et historiographie : femmes, Terreur, interprétations"
+  ],
+  "date": "21 novembre 1806"
+ },
+ {
+  "type": "evenement",
+  "nom": "La révolution de Saint-Domingue",
+  "texte": [
+   "Mais l’époque marque la **fin du système** qui faisait la prospérité des ports atlantiques : perte de **Saint-Domingue** (Haïti, 1804) et fin de la traite.",
+   "Le décret est appliqué à Saint-Domingue, en **Guadeloupe** (reconquise par **Victor Hugues**) et en Guyane, mais pas en Martinique, occupée par les Anglais, ni aux Mascareignes, où les colons le refusent.",
+   "À Saint-Domingue, **Toussaint Louverture**, ancien esclave devenu général et maître de l’île, est capturé par l’expédition de **Leclerc** (23 000 hommes, février 1802) et meurt en France en 1803.",
+   "La perte de Saint-Domingue accélère la cause abolitionniste : l’Angleterre interdit la **traite** en **1807**.",
+   "Saint-Domingue : insurrection de 1791, liberté générale de 1793, abolition du 4 février 1794."
+  ],
+  "chapitres": [
+   "Chapitre 11. L’économie et la société : propriété, assignats, guerre économique",
+   "Chapitre 13. La France, l’Europe et les colonies : guerres, frontières, esclavage"
+  ],
+  "date": "22-23 août 1791"
+ }
+];
+// ZOOM-FIN

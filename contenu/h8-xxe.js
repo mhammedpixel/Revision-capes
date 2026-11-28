@@ -2311,3 +2311,293 @@ const R = {
 
 CONTENU.h8 = { intro: "Le XXe siècle de 1914 à 1992 : guerres totales, totalitarismes et régimes autoritaires, Seconde Guerre mondiale et génocides, guerre froide, décolonisations et tiers-monde, crise des années 1970 et mondialisation, construction européenne. Quatorze leçons, dont une introduction au siècle et un chapitre de méthode, rédigées à partir de Pautet, Chapoutot et des notes de cours de M’hammed, puis un quiz et des exercices sur les sujets de ta liste.", lecons: L, quiz: Q, exercices: X, sources: S, refs: R };
 })();
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.h8.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Lénine",
+  "texte": [
+   "**La lecture marxiste.** Lénine (*L’Impérialisme, stade suprême du capitalisme*, 1916) attribue la guerre au capitalisme : les industriels (Krupp, Schneider) et les détenteurs de capitaux y auraient intérêt.",
+   "Lénine, rentré d’exil, publie ses **Thèses d’avril** : tout le pouvoir aux soviets, la terre aux paysans, la sortie immédiate de la « guerre impérialiste ».",
+   "Lénine fait une pause : la **NEP** (nouvelle politique économique) autorise le petit commerce et un secteur privé.",
+   "Après la mort de Lénine (1924), Staline, secrétaire général du parti, élimine ses rivaux : l’aile gauche animée par Trotski, puis l’aile droite de Boukharine.",
+   "Débat central : continuité Lénine-Staline (école totalitaire) ou rupture et dynamiques sociales (révisionnistes)."
+  ],
+  "chapitres": [
+   "Chapitre 1. La Première Guerre mondiale et les bouleversements de l’Europe (1914-1922)",
+   "Chapitre 3. La Russie bolchevique et l’URSS stalinienne (1917-1953)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Staline",
+  "texte": [
+   "L’armée est soumise au parti : Staline fait exécuter une grande partie de l’état-major en 1937, dont le maréchal Toukhatchevski.",
+   "Après la mort de Lénine (1924), Staline, secrétaire général du parti, élimine ses rivaux : l’aile gauche animée par Trotski, puis l’aile droite de Boukharine.",
+   "Staline entre à la SDN en 1934 et prône des fronts populaires antifascistes, avant de signer le **pacte germano-soviétique** (23 août 1939), impensable pour beaucoup.",
+   "À Moscou (1944), Churchill et Staline s’accordent sur des « pourcentages » d’influence dans les Balkans.",
+   "Staline réplique par le **blocus de Berlin-Ouest** (juin 1948-mai 1949)."
+  ],
+  "chapitres": [
+   "Chapitre 2. Le totalitarisme : un concept, des débats",
+   "Chapitre 3. La Russie bolchevique et l’URSS stalinienne (1917-1953)",
+   "Chapitre 6. Régimes autoritaires et démocraties dans l’Europe de l’entre-deux-guerres",
+   "Chapitre 9. La guerre froide (1947-1991) : « paix impossible, guerre improbable »"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Mussolini",
+  "texte": [
+   "Le terme est d’abord employé par **Mussolini** en 1925, qui reprend en la retournant une critique de l’antifasciste Giovanni Amendola (1923) : le Duce revendique un État qui s’immisce dans la vie entière du peuple, « du berceau au tombeau ».",
+   "Le concept naît chez Mussolini (1925) et se refonde pendant la guerre froide (Arendt 1951, Friedrich et Brzezinski 1956).",
+   "Le **23 mars 1919**, à Milan, Mussolini, ancien dirigeant socialiste exclu du parti pour son interventionnisme en 1914, fonde les **Faisceaux italiens de combat** avec des *Arditi* (troupes de choc de la guerre), des syndicalistes révolutionnaires et des futuristes.",
+   "Mussolini pratique le **double jeu** : il laisse la violence se déployer à la base et se présente au sommet comme l’homme d’ordre capable de mettre fin au désordre.",
+   "Mussolini soutient Franco (1936), se rapproche d’Hitler (axe Rome-Berlin, 1936 ; pacte d’Acier, 1939)."
+  ],
+  "chapitres": [
+   "Chapitre 2. Le totalitarisme : un concept, des débats",
+   "Chapitre 4. Le fascisme italien : de la « victoire mutilée » à l’État totalitaire (1919-1945)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Hitler",
+  "texte": [
+   "En avril 1932, Hitler, candidat à la présidence, obtient 13,4 millions de voix au second tour contre 19 millions à Hindenburg.",
+   "Selon Pautet, Hitler n’a pas été porté d’abord par un mouvement ouvrier : ses électeurs sont surtout des petits commerçants, des employés, des professions intermédiaires et libérales.",
+   "Hitler n’a jamais obtenu la majorité absolue dans des élections libres.",
+   "La République de Weimar meurt avant Hitler : les cabinets présidentiels gouvernent sans Parlement dès 1930.",
+   "Hitler est appelé au pouvoir par les conservateurs, puis détruit l’État de droit en quelques mois (février-juillet 1933)."
+  ],
+  "chapitres": [
+   "Chapitre 5. De Weimar au IIIe Reich : le nazisme au pouvoir (1919-1939)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "De Gaulle",
+  "texte": [
+   "Paris tombe le 14 juin ; Pétain demande l’armistice le 17 ; de Gaulle lance son appel le 18 ; l’armistice est signé le 22 juin à Rethondes.",
+   "À l’Ouest, de Gaulle dote la France de la bombe (1960), retire la France du commandement intégré de l’OTAN (1966) et critique la guerre du Vietnam (discours de Phnom Penh, 1966).",
+   "La crise du **13 mai 1958** ramène de Gaulle au pouvoir.",
+   "**De Gaulle et l’« Europe des États ».** Il accepte le Marché commun, utile à la modernisation et à l’agriculture française, mais refuse la supranationalité et veut une « Europe européenne » indépendante des États-Unis.",
+   "Les documents vont du discours de De Gaulle à **Brazzaville** (1944) et des recommandations de la conférence, qui écartent « toute idée d’autonomie », jusqu’au **non de la Guinée** au référendum de 1958 (95 % de non) et à la phrase de Sékou Touré : « Nous préférons la pauvreté dans la liberté à la richesse dans l’esclavage. »"
+  ],
+  "chapitres": [
+   "Chapitre 7. La Seconde Guerre mondiale, une guerre d’anéantissement (1937-1945)",
+   "Chapitre 9. La guerre froide (1947-1991) : « paix impossible, guerre improbable »",
+   "Chapitre 10. Les décolonisations et le tiers-monde (1945-1990)",
+   "Chapitre 12. La construction européenne : de la déclaration Schuman à Maastricht (1945-1992)",
+   "Méthode. La dissertation et le commentaire en histoire du XXe siècle"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Churchill",
+  "texte": [
+   "Certains historiens parlent d’une **« guerre de Trente Ans »** (l’expression est employée par Ernst Nolte, auteur par ailleurs très contesté) et Churchill, Trotski ou Jünger parlaient déjà d’une **« guerre civile européenne »**.",
+   "À Moscou (1944), Churchill et Staline s’accordent sur des « pourcentages » d’influence dans les Balkans.",
+   "En mars 1946, à Fulton, Churchill dénonce le **rideau de fer** qui s’est abattu sur l’Europe.",
+   "À Zurich (19 septembre 1946), Churchill appelle à « une sorte d’États-Unis d’Europe » fondés sur la réconciliation franco-allemande, mais sans le Royaume-Uni."
+  ],
+  "chapitres": [
+   "Introduction : penser le XXe siècle, « l’âge des extrêmes »",
+   "Chapitre 9. La guerre froide (1947-1991) : « paix impossible, guerre improbable »",
+   "Chapitre 12. La construction européenne : de la déclaration Schuman à Maastricht (1945-1992)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Jean Monnet",
+  "texte": [
+   "**Trois conceptions s’affrontent** : **fédéraliste** (des « États-Unis d’Europe », Altiero Spinelli, Henri Frenay) ; **fonctionnaliste** ou néofonctionnaliste (l’intégration d’un secteur entraîne celle d’autres par « engrenage », *spillover* selon Ernst Haas ; c’est la méthode de Jean Monnet) ; **unioniste** ou confédérale (coopération entre États souverains : Royaume-Uni, de Gaulle, Thatcher).",
+   "**Une histoire des « pères » et de l’idée** : la première génération (Walter Lipgens, Pierre Gerbet, Jean-Baptiste Duroselle) met en avant Monnet, Schuman, Adenauer, De Gasperi, Spaak ; risque d’une histoire édifiante.",
+   "**La méthode Monnet-Schuman : la CECA.** La RFA se relève vite ; la France veut éviter l’erreur de 1919 : contrôler sans humilier.",
+   "Monnet, commissaire au Plan, a besoin du charbon allemand.",
+   "La Haute Autorité, présidée par Monnet, est supranationale."
+  ],
+  "chapitres": [
+   "Chapitre 12. La construction européenne : de la déclaration Schuman à Maastricht (1945-1992)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Robert Schuman",
+  "texte": [
+   "**1950-1992** : la construction européenne, de la déclaration Schuman à Maastricht.",
+   "Le 9 mai 1950, Robert Schuman propose de placer le charbon et l’acier français et allemands sous une autorité commune.",
+   "**Une histoire des « pères » et de l’idée** : la première génération (Walter Lipgens, Pierre Gerbet, Jean-Baptiste Duroselle) met en avant Monnet, Schuman, Adenauer, De Gasperi, Spaak ; risque d’une histoire édifiante.",
+   "**La méthode Monnet-Schuman : la CECA.** La RFA se relève vite ; la France veut éviter l’erreur de 1919 : contrôler sans humilier.",
+   "La **déclaration Schuman** (9 mai 1950), acceptée la veille par Adenauer, propose une Haute Autorité commune pour le charbon et l’acier, ouverte aux autres pays."
+  ],
+  "chapitres": [
+   "Introduction : penser le XXe siècle, « l’âge des extrêmes »",
+   "Chapitre 12. La construction européenne : de la déclaration Schuman à Maastricht (1945-1992)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Gorbatchev",
+  "texte": [
+   "La sortie du stalinisme est engagée par le pouvoir soviétique lui-même, par étapes, de Khrouchtchev à Gorbatchev.",
+   "**Gorbatchev** (1985) veut sauver le système par la **perestroïka** (restructuration économique) et la **glasnost** (transparence).",
+   "Au sommet de Malte (décembre 1989), Bush et Gorbatchev déclarent la fin de la guerre froide.",
+   "En URSS, Gorbatchev est concurrencé par **Boris Eltsine**, élu président de la Russie ; le putsch des conservateurs d’**août 1991** échoue ; les républiques proclament leur indépendance.",
+   "L’explication combine épuisement économique, coût de la course aux armements et de l’Afghanistan, contestations nationales et refus de Gorbatchev d’employer la force."
+  ],
+  "chapitres": [
+   "Chapitre 6. Régimes autoritaires et démocraties dans l’Europe de l’entre-deux-guerres",
+   "Chapitre 9. La guerre froide (1947-1991) : « paix impossible, guerre improbable »"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "La Grande Guerre",
+  "texte": [
+   "**1914-1918/1922** : la Grande Guerre, première guerre totale, et ses sorties de guerre (traités, révolutions, effondrement des empires).",
+   "Sur la **Marne** (6-12 septembre 1914), les Allemands, à une soixantaine de kilomètres de Paris, sont repoussés grâce à Foch et Gallieni (épisode des taxis de la Marne).",
+   "**Verdun** (février-décembre 1916) : Falkenhayn veut « saigner à blanc » l’armée française.",
+   "Dans la **Somme** (juillet-novembre 1916), Britanniques et Allemands livrent une bataille plus meurtrière encore : le 1er juillet, 30 000 hommes sont mis hors de combat en quelques dizaines de minutes ; plus de 400 000 combattants meurent.",
+   "La Grande Guerre fait figure non de matrice mais de **catalyseur** : selon Marc Ferro, elle « transforme en brute une société qui croyait que l’avenir appartenait au progrès de la civilisation »."
+  ],
+  "chapitres": [
+   "Introduction : penser le XXe siècle, « l’âge des extrêmes »",
+   "Chapitre 1. La Première Guerre mondiale et les bouleversements de l’Europe (1914-1922)",
+   "Chapitre 2. Le totalitarisme : un concept, des débats"
+  ],
+  "date": "1914-1918"
+ },
+ {
+  "type": "evenement",
+  "nom": "La révolution russe",
+  "texte": [
+   "**1991**, avec la fin de l’URSS, clôt le cycle ouvert par la révolution bolchevique de 1917 et met fin à l’affrontement bipolaire.",
+   "**La révolution russe.** En octobre 1917, les bolcheviks de Lénine prennent le pouvoir sur un programme simple (*Thèses d’avril*) : le pouvoir aux soviets, la terre aux paysans, la sortie de la « guerre impérialiste ».",
+   "Lénine, rentré d’exil, publie ses **Thèses d’avril** : tout le pouvoir aux soviets, la terre aux paysans, la sortie immédiate de la « guerre impérialiste ».",
+   "Les bolcheviks deviennent majoritaires dans de nombreux soviets.",
+   "Le parti socialiste, sous l’influence de la révolution russe, tient un discours maximaliste ; il se divise en 1921 au congrès de Livourne, d’où naît le Parti communiste italien."
+  ],
+  "chapitres": [
+   "Introduction : penser le XXe siècle, « l’âge des extrêmes »",
+   "Chapitre 1. La Première Guerre mondiale et les bouleversements de l’Europe (1914-1922)",
+   "Chapitre 3. La Russie bolchevique et l’URSS stalinienne (1917-1953)",
+   "Chapitre 4. Le fascisme italien : de la « victoire mutilée » à l’État totalitaire (1919-1945)"
+  ],
+  "date": "Octobre-novembre 1917"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le traité de Versailles",
+  "texte": [
+   "**Les traités.** Le **traité de Versailles** (28 juin 1919) impose à l’Allemagne la restitution de l’Alsace-Moselle, des pertes à l’est (Posnanie, corridor de Dantzig) et au nord, une armée limitée à 100 000 hommes, l’occupation de la rive gauche du Rhin, des réparations fixées en 1921 à 132 milliards de marks-or, et surtout l’**article 231** qui la déclare responsable de la guerre.",
+   "L’Italie est victorieuse mais n’a pas obtenu à Versailles tous les territoires promis : c’est la « **victoire mutilée** » (le poète D’Annunzio occupe Fiume en 1919).",
+   "La République porte à droite la « tache » de Versailles : la **légende du coup de poignard dans le dos** accuse les civils, les socialistes et les Juifs d’avoir trahi une armée invaincue.",
+   "**Le traité de Versailles** n’explique pas tout : il est dur, mais les traités imposés à l’Autriche et à la Hongrie ne le sont pas moins, et les plans Dawes et Young ont réduit les réparations."
+  ],
+  "chapitres": [
+   "Chapitre 1. La Première Guerre mondiale et les bouleversements de l’Europe (1914-1922)",
+   "Chapitre 4. Le fascisme italien : de la « victoire mutilée » à l’État totalitaire (1919-1945)",
+   "Chapitre 5. De Weimar au IIIe Reich : le nazisme au pouvoir (1919-1939)",
+   "Chapitre 7. La Seconde Guerre mondiale, une guerre d’anéantissement (1937-1945)"
+  ],
+  "date": "28 juin 1919"
+ },
+ {
+  "type": "evenement",
+  "nom": "La Shoah",
+  "texte": [
+   "**La « Shoah par balles » (1941-1942).** Avec l’invasion de l’URSS, la guerre devient une guerre raciale contre le « judéo-bolchevisme ».",
+   "Les **Einsatzgruppen**, unités mobiles de SS et de policiers, aidées d’auxiliaires locaux, fusillent les Juifs au bord des fosses.",
+   "**L’extermination industrielle (1942-1944).** Jugée trop lente et éprouvante pour les bourreaux, la tuerie par balles cède la place à un meurtre organisé industriellement.",
+   "La Shoah se radicalise par étapes : exclusion, ghettos, fusillades à l’Est (1941), centres de mise à mort (1942).",
+   "**L’anachronisme** : parler de « Shoah » pour les contemporains de 1942, d’« Union européenne » avant 1992, de « Tiers-monde » avant 1952 (l’expression est d’Alfred Sauvy)."
+  ],
+  "chapitres": [
+   "Chapitre 8. Le siècle des génocides : Arméniens, Juifs et Tsiganes d’Europe ; juger et se souvenir",
+   "Méthode. La dissertation et le commentaire en histoire du XXe siècle"
+  ],
+  "date": "Été 1941"
+ },
+ {
+  "type": "evenement",
+  "nom": "Yalta et Potsdam",
+  "texte": [
+   "**Géopolitique.** Les conférences de **Téhéran** (1943), **Yalta** (février 1945) et **Potsdam** (juillet-août 1945) organisent l’après-guerre : partage de l’Allemagne en quatre zones, principe des « 3 D » (dénazifier, démilitariser, décartelliser), déplacement de la Pologne vers l’ouest (ligne Oder-Neisse).",
+   "Yalta n’est pas un « partage du monde », contrairement à une légende.",
+   "À **Yalta** et à **Potsdam**, on s’entend sur l’occupation quadripartite de l’Allemagne, mais pas sur les réparations, la Ruhr ou la Pologne."
+  ],
+  "chapitres": [
+   "Chapitre 7. La Seconde Guerre mondiale, une guerre d’anéantissement (1937-1945)",
+   "Chapitre 9. La guerre froide (1947-1991) : « paix impossible, guerre improbable »"
+  ],
+  "date": "Février 1945"
+ },
+ {
+  "type": "evenement",
+  "nom": "Le mur de Berlin",
+  "texte": [
+   "Le **13 août 1961**, la RDA construit le **mur de Berlin**.",
+   "**1989-1991.** La Hongrie ouvre sa frontière avec l’Autriche ; Solidarność gagne les élections en Pologne ; le **mur de Berlin tombe le 9 novembre 1989** ; « révolution de velours » à Prague ; Ceaușescu est exécuté en Roumanie.",
+   "La chute du mur de Berlin (1989) et la fin de l’URSS (1991) parachèvent la recomposition : la bipolarité disparaît, le modèle néolibéral semble triompher, avant d’être à son tour contesté.",
+   "**Maastricht.** La chute du Mur et la **réunification allemande** (3 octobre 1990) changent l’équilibre : pour Paris, il faut arrimer l’Allemagne unie par la monnaie unique ; pour Bonn, prouver que l’unité n’éloigne pas de l’Europe.",
+   "La confrontation des deux discours est le cœur du commentaire : le premier est démenti par les faits deux mois plus tard (août 1961), le second transforme le Mur en argument de propagande pour le « monde libre »."
+  ],
+  "chapitres": [
+   "Chapitre 9. La guerre froide (1947-1991) : « paix impossible, guerre improbable »",
+   "Chapitre 11. La fin des Trente Glorieuses, la crise et la mondialisation néolibérale (1971-1990)",
+   "Chapitre 12. La construction européenne : de la déclaration Schuman à Maastricht (1945-1992)",
+   "Méthode. La dissertation et le commentaire en histoire du XXe siècle"
+  ],
+  "date": "1961"
+ },
+ {
+  "type": "evenement",
+  "nom": "La décolonisation",
+  "texte": [
+   "**1945-1975 (et au-delà)** : les décolonisations et l’émergence du Tiers-monde (Bandung 1955).",
+   "La décolonisation est aussi culturelle : *Présence africaine* (1947), Frantz Fanon (*Peau noire, masques blancs*, 1952 ; *Les Damnés de la terre*, 1961).",
+   "**Des décolonisations violentes.** Guerre des **Mau Mau** au Kenya (1952-1960).",
+   "**Les décolonisations tardives.** Le Portugal de Salazar refuse de décoloniser : guerres en Guinée-Bissau, en Angola, au Mozambique (jusqu’à 150 000 soldats portugais engagés).",
+   "Au moment où s’achèvent les grandes décolonisations, le monde occidental entre dans une crise d’une ampleur inédite depuis 1929."
+  ],
+  "chapitres": [
+   "Introduction : penser le XXe siècle, « l’âge des extrêmes »",
+   "Chapitre 10. Les décolonisations et le tiers-monde (1945-1990)",
+   "Chapitre 11. La fin des Trente Glorieuses, la crise et la mondialisation néolibérale (1971-1990)"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "La CECA et les traités de Rome",
+  "texte": [
+   "**La méthode Monnet-Schuman : la CECA.** La RFA se relève vite ; la France veut éviter l’erreur de 1919 : contrôler sans humilier.",
+   "Les **traités de Rome** (25 mars 1957) créent la **CEE** et l’**Euratom** : union douanière en douze ans avec tarif extérieur commun, libre circulation des marchandises, personnes, services et capitaux, politiques communes (agriculture, transports), association des pays et territoires d’outre-mer (projet « eurafricain »), institutions (Commission, Conseil, Assemblée, Cour).",
+   "La CEE négocie d’une seule voix au GATT (Kennedy Round).",
+   "**CEE** (1957), **Communautés européennes** (1967), **Union européenne** (1992).",
+   "La voie économique réussit (CECA, CEE), la voie politique et militaire échoue (CED, Fouchet)."
+  ],
+  "chapitres": [
+   "Chapitre 12. La construction européenne : de la déclaration Schuman à Maastricht (1945-1992)"
+  ],
+  "date": "18 avril 1951"
+ },
+ {
+  "type": "evenement",
+  "nom": "La chute de l’URSS",
+  "texte": [
+   "**1991**, avec la fin de l’URSS, clôt le cycle ouvert par la révolution bolchevique de 1917 et met fin à l’affrontement bipolaire.",
+   "**Court XXe siècle** : Expression d’E. Hobsbawm pour la période 1914-1991, de la Grande Guerre à la fin de l’URSS.",
+   "En URSS, Gorbatchev est concurrencé par **Boris Eltsine**, élu président de la Russie ; le putsch des conservateurs d’**août 1991** échoue ; les républiques proclament leur indépendance.",
+   "La chute du mur de Berlin (1989) et la fin de l’URSS (1991) parachèvent la recomposition : la bipolarité disparaît, le modèle néolibéral semble triompher, avant d’être à son tour contesté."
+  ],
+  "chapitres": [
+   "Introduction : penser le XXe siècle, « l’âge des extrêmes »",
+   "Chapitre 9. La guerre froide (1947-1991) : « paix impossible, guerre improbable »",
+   "Chapitre 11. La fin des Trente Glorieuses, la crise et la mondialisation néolibérale (1971-1990)"
+  ],
+  "date": "1991"
+ }
+];
+// ZOOM-FIN

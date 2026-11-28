@@ -127,3 +127,14 @@ summary{cursor:pointer;font-weight:600;min-height:32px}
 .frise2 .fd{font-size:26px;font-weight:800;line-height:1.1;color:var(--c);font-variant-numeric:tabular-nums}
 .frise2 .ft{font-size:18px;font-weight:600;line-height:1.3;margin-top:4px;color:var(--ink)}
 .frise2 .fr{font-size:14px;line-height:1.45;color:var(--soft);margin:6px 0 0}
+
+/* zoom */
+.zh{font-size:20px;margin:22px 0 8px;color:var(--c)}
+.zf{background:var(--paper);border-radius:14px;margin:10px 0;padding:0 16px}
+.zf summary{list-style:none;cursor:pointer;padding:14px 0;display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.zf summary::-webkit-details-marker{display:none}
+.zf .zn{font-size:18px;font-weight:700;color:var(--ink)}
+.zf .zd{font-size:15px;font-weight:700;color:var(--c);white-space:nowrap}
+.zf[open] summary{border-bottom:1px solid var(--line)}
+.zf ul{margin:10px 0;padding-left:18px}.zf li{margin:6px 0;line-height:1.5}
+.zf .note{font-size:13px;margin:0 0 14px}

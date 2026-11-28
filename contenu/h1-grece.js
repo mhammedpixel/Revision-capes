@@ -1845,3 +1845,401 @@ CONTENU.h1 = {
   lecons: L, quiz: Q, exercices: X, sources: S, refs: R
 };
 })();
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.h1.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Clisthène",
+  "texte": [
+   "Pour Lévy, l’année 500 ne marque rien : l’histoire politique d’Athènes va de la chute de la tyrannie (510) et des réformes de Clisthène au rétablissement de la démocratie (403), suivi en 399 de la mort de Socrate.",
+   "Lévy : la période politique athénienne va de 510-508 (Clisthène) à 403-399 (restauration et mort de Socrate) ; pour la Grèce, 404 est la vraie coupure.",
+   "En un siècle, Athènes passe des réformes de Clisthène à une démocratie où le peuple tient tous les pouvoirs, puis traverse deux révolutions oligarchiques avant une restauration placée sous le signe de la réconciliation.",
+   "Après la chute des tyrans (510), **Clisthène** l’Alcméonide s’allie au *dèmos* contre son rival **Isagoras**.",
+   "Clisthène (508-507) fonde la démocratie sur une nouvelle organisation de l’Attique : 10 tribus, 30 trittyes, environ 100 dèmes, Conseil des Cinq-Cents."
+  ],
+  "chapitres": [
+   "Introduction. La Grèce classique, de Clisthène à la mort d’Alexandre (508-323)",
+   "Chapitre 6. L’évolution démocratique à Athènes (508-399)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Thémistocle",
+  "texte": [
+   "Athènes se renforce : Miltiade échoue à Paros et est condamné ; une série d’**ostracismes** fait place nette à **Thémistocle**.",
+   "Athènes est évacuée (décret de Thémistocle, connu par une inscription de Trézène) et prise.",
+   "L’oracle du « **rempart de bois** » est interprété par Thémistocle comme désignant la flotte.",
+   "Flotte de Thémistocle (argent du Laurion) ; Thermopyles et Salamine (480), Platées et Mycale (479).",
+   "Dès 478, malgré l’opposition de Sparte, Athènes se fortifie : **Thémistocle** gagne du temps à Sparte pendant que toute la population élève un mur d’environ 6 km."
+  ],
+  "chapitres": [
+   "Chapitre 1. Grecs et Perses (499-449 et après)",
+   "Chapitre 2. La pentékontaétie ou Athènes entre deux guerres (479-432)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Cimon",
+  "texte": [
+   "**Cimon** remporte la double victoire de l’**Eurymédon** (467 ou 466).",
+   "Sous Cimon, la nature de la ligue change déjà : prise de **Skyros** (habitants asservis, clérouques installés), adhésion forcée de **Carystos**, répression de **Naxos**, « première cité alliée asservie », puis de **Thasos** (465-463).",
+   "En 462, Sparte renvoie l’expédition athénienne venue l’aider contre les **hilotes** révoltés ; c’est la rupture, et Cimon est ostracisé.",
+   "Cimon, revenu, obtient une paix de cinq ans (451).",
+   "La figure dominante est **Cimon**, stratège de 477 à 462."
+  ],
+  "chapitres": [
+   "Chapitre 1. Grecs et Perses (499-449 et après)",
+   "Chapitre 2. La pentékontaétie ou Athènes entre deux guerres (479-432)",
+   "Chapitre 6. L’évolution démocratique à Athènes (508-399)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Périclès",
+  "texte": [
+   "Périclès répond que l’argent appartient à ceux qui assurent la défense ; son adversaire **Thucydide fils de Mélésias** est ostracisé en 443.",
+   "Le **plan de Périclès** : ne pas affronter l’infanterie péloponnésienne, regrouper la population derrière les murs, abandonner la campagne, et utiliser la flotte (300 trières) et la richesse (6 000 talents de réserve en 431) pour ravager les côtes ennemies.",
+   "**Alcibiade**, neveu et pupille de Périclès, ancien familier de Socrate, monte en 420 une **quadruple alliance** entre Athènes, **Argos**, Élis et Mantinée.",
+   "Plan de Périclès : Athènes-île, flotte et richesse ; la « peste » (430) tue Périclès (429).",
+   "Pourtant, depuis la **loi de Périclès** (451), rétablie en 403, elle transmet la citoyenneté."
+  ],
+  "chapitres": [
+   "Chapitre 2. La pentékontaétie ou Athènes entre deux guerres (479-432)",
+   "Chapitre 3. La guerre du Péloponnèse (431-404)",
+   "Chapitre 4. Citoyens et non-citoyens (1) : Athènes"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Alcibiade",
+  "texte": [
+   "**Alcibiade**, neveu et pupille de Périclès, ancien familier de Socrate, monte en 420 une **quadruple alliance** entre Athènes, **Argos**, Élis et Mantinée.",
+   "Contre **Nicias**, Alcibiade entraîne les jeunes : 134 trières et près de 27 000 hommes partent en 415, sous trois chefs aux plans différents.",
+   "Mais Alcibiade conseille à Sparte d’envoyer **Gylippe** et de fortifier **Décélie**.",
+   "En 412, Alcibiade fait révolter **Chios**, Milet et l’Ionie ; les satrapes **Tissapherne** et **Pharnabaze** s’allient à Sparte.",
+   "Alcibiade, élu stratège par la flotte, l’empêche de rentrer contre Athènes et remporte **Abydos** et **Cyzique** (410)."
+  ],
+  "chapitres": [
+   "Chapitre 3. La guerre du Péloponnèse (431-404)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Socrate",
+  "texte": [
+   "**Alcibiade**, neveu et pupille de Périclès, ancien familier de Socrate, monte en 420 une **quadruple alliance** entre Athènes, **Argos**, Élis et Mantinée.",
+   "En **406**, après la victoire des **Arginuses**, six stratèges sont condamnés et exécutés pour ne pas avoir recueilli les naufragés ; **Socrate**, prytane, refuse de mettre au vote cette procédure illégale.",
+   "En **399**, le procès de **Socrate** montre une société qui ne rêve plus que de tranquillité.",
+   "La restauration de 403 repose sur l’amnistie, la concorde et la modération ; Socrate est condamné en 399.",
+   "**Socrate** n’a rien écrit : on le connaît par Platon, Xénophon et Aristophane."
+  ],
+  "chapitres": [
+   "Chapitre 3. La guerre du Péloponnèse (431-404)",
+   "Chapitre 6. L’évolution démocratique à Athènes (508-399)",
+   "Chapitre 7. L’évolution culturelle au Ve siècle"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Lysandre",
+  "texte": [
+   "En 405, à **Aigos-potamoi**, Lysandre surprend la flotte athénienne et prend 160 navires.",
+   "Sparte confie à Lysandre une triple mission : installer des gouverneurs lacédémoniens, les **harmostes** ; remplacer les démocraties par des oligarchies ; lever un tribut annuel de **mille talents**.",
+   "Lysandre installe des **décarchies** (conseils de dix) formées de ses amis, dont les crimes deviennent célèbres : Isocrate dira qu’elles ont tué plus de gens en trois mois qu’Athènes n’en a jugé pendant toute sa domination.",
+   "Lysandre, honoré comme un dieu, est écarté par les rois et les éphores ; Sparte laisse restaurer la démocratie à Athènes (403).",
+   "Les honneurs divins (Samos pour Lysandre, Alexandre en 324) suscitent sarcasmes et indignation."
+  ],
+  "chapitres": [
+   "Chapitre 3. La guerre du Péloponnèse (431-404)",
+   "Chapitre 9. L’hégémonie de Sparte, de la victoire à la paix d’Antalcidas (405-386)",
+   "Chapitre 18. Réflexion politique, monarchie et formes au-delà de la cité"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Agésilas",
+  "texte": [
+   "À la mort d’Agis II (vers 398), **Agésilas**, son frère, boiteux, l’emporte sur Léotychidas, soupçonné d’être le fils d’Alcibiade, grâce à Lysandre.",
+   "En 396, Agésilas part en Asie avec 2 000 néodamodes et 6 000 alliés, en se présentant comme un nouvel Agamemnon ; les béotarques l’empêchent de sacrifier à Aulis.",
+   "En 394, Sparte gagne à **Némée** et Agésilas à **Coronée**, mais la flotte spartiate est écrasée à **Cnide** par Conon et Pharnabaze.",
+   "Au nom de l’autonomie, Agésilas oblige Thèbes à dissoudre la **Confédération béotienne** et Argos à se séparer de Corinthe, où rentrent les oligarques.",
+   "Agésilas défend la ville non fortifiée sans livrer bataille ; on promet la liberté aux hilotes qui combattent, et beaucoup de hilotes de Laconie restent fidèles."
+  ],
+  "chapitres": [
+   "Chapitre 9. L’hégémonie de Sparte, de la victoire à la paix d’Antalcidas (405-386)",
+   "Chapitre 10. La fin de l’hégémonie spartiate, de la paix d’Antalcidas à Leuctres (386-371)",
+   "Chapitre 11. L’hégémonie de Thèbes (371-357)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Épaminondas",
+  "texte": [
+   "Sous **Épaminondas** et **Pélopidas**, l’armée s’aguerrit ; à sa tête, le **bataillon sacré** de trois cents soldats d’élite permanents.",
+   "Épaminondas convainc les autres béotarques de combattre dans la plaine de **Leuctres**.",
+   "Appelés par les Arcadiens, Épaminondas et Pélopidas envahissent la **Laconie** à la fin de 370 : pour la première fois, les Spartiates voient l’ennemi sur leur sol.",
+   "Mantinée (362) : mort d’Épaminondas ; paix commune de 362-361, la première sans le Roi ; Sparte isolée.",
+   "**Messène** : Cité fondée par Épaminondas sur l’Ithome avec les hilotes messéniens libérés (370-369)."
+  ],
+  "chapitres": [
+   "Chapitre 10. La fin de l’hégémonie spartiate, de la paix d’Antalcidas à Leuctres (386-371)",
+   "Chapitre 11. L’hégémonie de Thèbes (371-357)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Démosthène",
+  "texte": [
+   "**Sphactérie** (425) : Démosthène fortifie **Pylos** ; 420 Lacédémoniens sont bloqués dans l’îlot.",
+   "Démosthène : Ire Philippique (351), Olynthiennes ; chute d’Olynthe (348).",
+   "Démosthène met en garde les Péloponnésiens (*IIe Philippique*, 344).",
+   "Démosthène prononce la *IIIe Philippique* (341) et s’allie à **Byzance**.",
+   "Démosthène contre Eschine ; échec de Philippe à Périnthe et Byzance (340) ; guerre déclarée."
+  ],
+  "chapitres": [
+   "Chapitre 3. La guerre du Péloponnèse (431-404)",
+   "Chapitre 12. L’ascension de Philippe de Macédoine (360-346)",
+   "Chapitre 13. L’établissement de la domination macédonienne en Grèce (346-334)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Philippe II de Macédoine",
+  "texte": [
+   "En quatorze ans, Philippe II en fait la plus grande puissance militaire du monde égéen et, par la paix de Philocrate et la fin de la troisième guerre sacrée (346), l’arbitre des affaires grecques.",
+   "Pendant ce temps, Philippe chasse Athènes des côtes macédoniennes : Potidée (356), donnée à Olynthe, puis Méthone (355-354), où il perd un œil.",
+   "Les Thessaliens appellent **Philippe**, battu deux fois par Onomarchos en 353.",
+   "En 349, Philippe attaque **Olynthe**, qui s’est rapprochée d’Athènes.",
+   "Philippe reçoit leurs deux sièges amphictioniques et préside en septembre 346 les **jeux Pythiques** : il est devenu l’arbitre de la Grèce."
+  ],
+  "chapitres": [
+   "Chapitre 12. L’ascension de Philippe de Macédoine (360-346)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Alexandre le Grand",
+  "texte": [
+   "Alexandre se fait reconnaître par les Thessaliens, l’amphictionie et la ligue de Corinthe, élimine ses rivaux (Attale), fait campagne jusqu’au Danube et en Illyrie (335).",
+   "Alexandre la prend et remet son sort au Conseil de la ligue : elle est **entièrement rasée** et ses habitants vendus (335).",
+   "À l’automne 335, Alexandre se fait confirmer la direction de la guerre contre les Perses.",
+   "Mais rien n’était joué d’avance, et Alexandre meurt en 323 sans avoir eu le temps d’organiser son empire.",
+   "Alexandre laisse **Antipater** en Europe et part avec un peu plus de 30 000 fantassins et 4 500 cavaliers, trésor presque vide."
+  ],
+  "chapitres": [
+   "Chapitre 13. L’établissement de la domination macédonienne en Grèce (346-334)",
+   "Chapitre 14. La conquête de l’Orient par Alexandre (334-323)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Denys l’Ancien",
+  "texte": [
+   "**Denys**, vingt-cinq ans, ancien proche d’Hermocrate, accuse les stratèges de trahison, se fait élire stratège, puis chef unique de l’armée avec pleins pouvoirs.",
+   "En 397, Denys prend et rase **Motyè**, principale base punique.",
+   "La paix de 392 confirme les gains de Denys, qu’un décret athénien appelle « archonte de Sicile ».",
+   "La Sicile retombe dans la division ; Denys II revient en 346.",
+   "Denys l’Ancien (406-367) : tyrannie militaire, Ortygie, guerres contre Carthage, empire de part et d’autre du détroit et en Adriatique."
+  ],
+  "chapitres": [
+   "Chapitre 15. La Grèce d’Occident au IVe siècle (413-323)"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Platon",
+  "texte": [
+   "**Dion**, son beau-frère, disciple de Platon, fait venir le philosophe : toute la cour se met à la géométrie, mais Denys ne veut rien changer à son pouvoir et exile Dion.",
+   "Platon recommande de renoncer à une meilleure constitution s’il faut l’obtenir par des massacres.",
+   "Dans *La République* (vers 380), **Platon** admet certaines femmes parmi les gardiens et les philosophes, ce qui suppose la suppression de la famille dans cette classe.",
+   "**Platon**, marqué par les Trente et la condamnation de Socrate, fonde l’**Académie** en **387** et y enseigne jusqu’à sa mort en 347 (au moins 29 dialogues authentiques).",
+   "**Aristote** (384-322), élève de Platon pendant près de vingt ans, fonde le **Lycée** en 336 ou 335."
+  ],
+  "chapitres": [
+   "Chapitre 15. La Grèce d’Occident au IVe siècle (413-323)",
+   "Chapitre 16. Sociétés et économies en Grèce au IVe siècle",
+   "Chapitre 19. Religion et culture grecques au IVe siècle"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Aristote",
+  "texte": [
+   "**Aristote** répond en définissant l’esclave comme un « **instrument animé** » au service du maître et en défendant l’idée d’un **esclavage par nature**, tout en admettant que certains esclaves ne le sont pas par nature.",
+   "Pour Aristote, le citoyen se définit par la participation au pouvoir politique et à l’exercice de la justice.",
+   "Aristote critique la **chrématistique**, l’accumulation illimitée de l’argent, où la monnaie devient une fin.",
+   "Grâce à *La Constitution d’Athènes* d’Aristote, aux inscriptions et aux orateurs, les institutions athéniennes sont exceptionnellement bien connues entre 360 et 320.",
+   "**Aristote** (384-322), élève de Platon pendant près de vingt ans, fonde le **Lycée** en 336 ou 335."
+  ],
+  "chapitres": [
+   "Chapitre 16. Sociétés et économies en Grèce au IVe siècle",
+   "Chapitre 17. Institutions et vie politique au IVe siècle",
+   "Chapitre 19. Religion et culture grecques au IVe siècle"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Les guerres médiques",
+  "texte": [
+   "Mais les victoires de **Salamine** (480), **Platées** (479) et **Himère** (480) écartent le danger perse et carthaginois.",
+   "C’est un siècle de grandes guerres : guerres médiques, puis **guerre du Péloponnèse** (431-404).",
+   "À **Salamine** (septembre 480), les Perses s’engagent dans le détroit, perdent leur ordre de bataille et sont mis en fuite.",
+   "À **Platées** (479), les Spartiates de **Pausanias** et les Athéniens battent les Perses ; Mardonios est tué.",
+   "Marathon (490) : victoire limitée mais fondatrice pour Athènes."
+  ],
+  "chapitres": [
+   "Introduction. La Grèce classique, de Clisthène à la mort d’Alexandre (508-323)",
+   "Chapitre 1. Grecs et Perses (499-449 et après)"
+  ],
+  "date": "490-479"
+ },
+ {
+  "type": "evenement",
+  "nom": "La ligue de Délos",
+  "texte": [
+   "C’est alors que la **ligue de Délos** devient un **empire athénien** et que se rompt l’alliance entre Athènes et Sparte.",
+   "Les alliés fournissent des navires ou une contribution, le **phoros** (460 talents à l’origine selon Thucydide).",
+   "Ligue de Délos (477) : phoros, trésor à Délos, hellénotames athéniens, alliance perpétuelle.",
+   "Phidias dirige le décor du Parthénon (447-432) ; l’Acropole de Périclès est financée par le trésor de la ligue de Délos.",
+   "La ligue de Délos fut la tentative d’unification la plus poussée ; elle échoue avec la défaite d’Athènes."
+  ],
+  "chapitres": [
+   "Chapitre 2. La pentékontaétie ou Athènes entre deux guerres (479-432)",
+   "Chapitre 7. L’évolution culturelle au Ve siècle",
+   "Chapitre 8. Bilan du Ve siècle : apogée et premiers échecs"
+  ],
+  "date": "477"
+ },
+ {
+  "type": "evenement",
+  "nom": "La guerre du Péloponnèse",
+  "texte": [
+   "**Sphactérie** (425) : Démosthène fortifie **Pylos** ; 420 Lacédémoniens sont bloqués dans l’îlot.",
+   "La **paix de Nicias** (421), conclue pour cinquante ans, repose sur le retour au statu quo : Athènes doit retrouver Amphipolis, rendre Pylos et Cythère ; les prisonniers sont échangés.",
+   "En 405, à **Aigos-potamoi**, Lysandre surprend la flotte athénienne et prend 160 navires.",
+   "Sphactérie (425), Brasidas en Thrace (424), paix de Nicias (421).",
+   "Après Aigos-potamoi (405), il n’y a plus qu’une seule grande puissance en Grèce, qui domine sur terre et sur mer : Sparte."
+  ],
+  "chapitres": [
+   "Chapitre 3. La guerre du Péloponnèse (431-404)",
+   "Chapitre 9. L’hégémonie de Sparte, de la victoire à la paix d’Antalcidas (405-386)"
+  ],
+  "date": "425"
+ },
+ {
+  "type": "evenement",
+  "nom": "Les Trente et la restauration de 403",
+  "texte": [
+   "Pourtant, depuis la **loi de Périclès** (451), rétablie en 403, elle transmet la citoyenneté.",
+   "Après la défaite, les **Trente** (404) réservent la citoyenneté à **3 000** hommes et font environ **1 500** victimes ; **Critias** fait exécuter Théramène.",
+   "La restauration de 403 repose sur l’amnistie, la concorde et la modération ; Socrate est condamné en 399.",
+   "En 403, la proposition de **Phormisios** aurait privé 5 000 citoyens de leurs droits.",
+   "**Platon**, marqué par les Trente et la condamnation de Socrate, fonde l’**Académie** en **387** et y enseigne jusqu’à sa mort en 347 (au moins 29 dialogues authentiques)."
+  ],
+  "chapitres": [
+   "Chapitre 4. Citoyens et non-citoyens (1) : Athènes",
+   "Chapitre 6. L’évolution démocratique à Athènes (508-399)",
+   "Chapitre 16. Sociétés et économies en Grèce au IVe siècle",
+   "Chapitre 19. Religion et culture grecques au IVe siècle"
+  ],
+  "date": "404-403"
+ },
+ {
+  "type": "evenement",
+  "nom": "La paix du Roi (386)",
+  "texte": [
+   "Le Spartiate **Antalcidas** convainc les Perses que Conon reconstruit l’empire athénien avec leur argent.",
+   "Plus tard, avec 80 navires, Antalcidas menace le ravitaillement d’Athènes dans les Détroits, qui doit céder.",
+   "Jusqu’en 371, Sparte, garante (*prostatès*) de la paix du Roi, l’interprète à son profit pour briser les regroupements qui la gênent.",
+   "Après 386, Sparte, garante de la paix du Roi, impose son ordre à la Grèce d’Europe au nom de l’« autonomie ».",
+   "Allié de Sparte, il aide Antalcidas à imposer la paix du Roi (387-386)."
+  ],
+  "chapitres": [
+   "Chapitre 9. L’hégémonie de Sparte, de la victoire à la paix d’Antalcidas (405-386)",
+   "Chapitre 10. La fin de l’hégémonie spartiate, de la paix d’Antalcidas à Leuctres (386-371)",
+   "Chapitre 15. La Grèce d’Occident au IVe siècle (413-323)"
+  ],
+  "date": "386"
+ },
+ {
+  "type": "evenement",
+  "nom": "Leuctres (371)",
+  "texte": [
+   "La compétition à trois s’achève par la défaite spartiate de Leuctres (371).",
+   "Leuctres (371) : le dispositif nouveau d’Épaminondas brise la phalange spartiate ; 400 Spartiates sur 700 tués.",
+   "Après Leuctres, Thèbes, sous l’impulsion d’Épaminondas et de Pélopidas, abat la puissance de Sparte et vise l’hégémonie sur toute la Grèce, sur terre et même sur mer.",
+   "Athènes accueille froidement la nouvelle de Leuctres, mais en profite pour devenir la garante de la paix du Roi : à l’automne 371, les cités jurent à Athènes de respecter le traité du Roi et les votes d’Athènes et de ses alliés, et l’aide aux victimes d’une agression devient obligatoire.",
+   "Leuctres renforce les démocrates dans le Péloponnèse."
+  ],
+  "chapitres": [
+   "Chapitre 10. La fin de l’hégémonie spartiate, de la paix d’Antalcidas à Leuctres (386-371)",
+   "Chapitre 11. L’hégémonie de Thèbes (371-357)"
+  ],
+  "date": "371"
+ },
+ {
+  "type": "evenement",
+  "nom": "La seconde Confédération athénienne",
+  "texte": [
+   "Ses coups de force provoquent la libération de Thèbes (379) et la fondation d’une seconde Confédération athénienne (377).",
+   "Le **décret d’Aristotélès** (février-mars 377), retrouvé sur l’Agora, fonde la **seconde Confédération athénienne**.",
+   "Raid de Sphodrias (378) ; seconde Confédération athénienne (377) : ni tribut ni clérouquies, synédrion, syntaxeis.",
+   "En 357, Chios, Rhodes, Cos et Byzance, soutenues par **Mausole**, dynaste de Carie, quittent la seconde Confédération : c’est la **guerre des Alliés**.",
+   "La **seconde Confédération athénienne** (378) donne un rôle central à un conseil commun, le **synédrion**."
+  ],
+  "chapitres": [
+   "Chapitre 10. La fin de l’hégémonie spartiate, de la paix d’Antalcidas à Leuctres (386-371)",
+   "Chapitre 12. L’ascension de Philippe de Macédoine (360-346)",
+   "Chapitre 18. Réflexion politique, monarchie et formes au-delà de la cité"
+  ],
+  "date": "377"
+ },
+ {
+  "type": "evenement",
+  "nom": "Chéronée (338)",
+  "texte": [
+   "Beaucoup d’historiens ont vu dans le IVe siècle une **crise** générale de la cité, économique, sociale, politique, religieuse et culturelle, conclue logiquement par la défaite de **Chéronée** (338) et le triomphe de la monarchie macédonienne.",
+   "Le IVe siècle n’est pas seulement un siècle de « crise » : Chéronée (338) n’est pas la fin de l’histoire des cités.",
+   "De la paix de Philocrate au départ d’Alexandre pour l’Asie, Philippe puis son fils imposent leur domination aux cités : Chéronée (338), la ligue de Corinthe (338-337), puis la destruction de Thèbes (335).",
+   "Fin août 338, à **Chéronée**, Philippe feint de reculer devant les Athéniens, et la cavalerie d’**Alexandre**, dix-huit ans, attaque le point faible de la ligne grecque.",
+   "Chéronée (338) : victoire de Philippe et d’Alexandre ; paix douce pour Athènes, dure pour Thèbes."
+  ],
+  "chapitres": [
+   "Introduction. La Grèce classique, de Clisthène à la mort d’Alexandre (508-323)",
+   "Chapitre 13. L’établissement de la domination macédonienne en Grèce (346-334)"
+  ],
+  "date": "338"
+ },
+ {
+  "type": "evenement",
+  "nom": "La ligue de Corinthe",
+  "texte": [
+   "De la paix de Philocrate au départ d’Alexandre pour l’Asie, Philippe puis son fils imposent leur domination aux cités : Chéronée (338), la ligue de Corinthe (338-337), puis la destruction de Thèbes (335).",
+   "Alexandre se fait reconnaître par les Thessaliens, l’amphictionie et la ligue de Corinthe, élimine ses rivaux (Attale), fait campagne jusqu’au Danube et en Illyrie (335).",
+   "**Hègémôn** : Chef militaire de la ligue de Corinthe, élu par le Conseil : Philippe puis Alexandre.",
+   "Le **rescrit de Suse** (324) impose aux cités le retour des bannis, en violation de l’autonomie et des règles de la ligue de Corinthe ; il demande aussi un culte en son honneur.",
+   "Les congrès de **paix commune** et la **ligue de Corinthe** (hiver 338/337) organisent les relations entre cités."
+  ],
+  "chapitres": [
+   "Chapitre 13. L’établissement de la domination macédonienne en Grèce (346-334)",
+   "Chapitre 14. La conquête de l’Orient par Alexandre (334-323)",
+   "Chapitre 18. Réflexion politique, monarchie et formes au-delà de la cité"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Gaugamèles et la chute des Achéménides",
+  "texte": [
+   "À **Gaugamèles** (331), avec une double phalange, il frappe à nouveau la garde royale ; Darius fuit encore.",
+   "Au printemps 330, Alexandre fait incendier le **palais de Persépolis** : vengeur des Grecs, il montre aussi à l’Asie que la royauté de Darius est anéantie.",
+   "Granique (334), Issos (333), Gaugamèles (331) : trois victoires sur les Perses.",
+   "330 : incendie de Persépolis, mort de Darius ; Alexandre successeur des Achéménides."
+  ],
+  "chapitres": [
+   "Chapitre 14. La conquête de l’Orient par Alexandre (334-323)"
+  ],
+  "date": "331"
+ }
+];
+// ZOOM-FIN

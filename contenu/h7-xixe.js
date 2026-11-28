@@ -2568,3 +2568,240 @@ const R = {
 
 CONTENU.h7 = { intro: "Un cours long sur la France de 1815 à 1914 : les régimes politiques, la population, l’économie, la société, la religion et l’école, la politisation, les colonies. Lis les chapitres dans l’ordre, puis teste-toi avec le quiz et entraîne-toi aux exercices de méthode (intro, problématique, plan, conclusion).", lecons: L, quiz: Q, exercices: X, sources: S, refs: R };
 })();
+
+// ZOOM-DEBUT (fiches générées à partir des phrases des leçons)
+CONTENU.h7.zoom = [
+ {
+  "type": "personnage",
+  "nom": "Louis XVIII",
+  "texte": [
+   "Claire Fredj rappelle qu’en 1814 les Bourbons n’ont aucun appui populaire, mais que la population est lasse de la guerre ; Louis XVIII est installé par les vainqueurs.",
+   "Émigré depuis 1791, le comte de Provence s’est proclamé Louis XVIII en 1795, à la mort du fils de Louis XVI.",
+   "Pour éviter tout flottement, Louis XVIII promulgue dès le **4 juin 1814** la **Charte constitutionnelle**.",
+   "Le second retour de Louis XVIII, le 8 juillet 1815, se fait « **dans les fourgons de l’étranger** ».",
+   "À la mort de Louis XVIII (septembre 1824), le comte d’Artois devient **Charles X**."
+  ],
+  "chapitres": [
+   "Chapitre 1. La Restauration (1814-1830) : un compromis postrévolutionnaire progressivement défait"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Charles X",
+  "texte": [
+   "À la mort de Louis XVIII (septembre 1824), le comte d’Artois devient **Charles X**.",
+   "En 1827, Charles X dissout la Garde nationale, gagnée par l’agitation libérale, puis la Chambre : les libéraux obtiennent 180 sièges et Villèle tombe en janvier 1828.",
+   "Après l’intermède Martignac, Charles X nomme en **août 1829** l’ultra **Jules de Polignac**, entouré de Bourmont et La Bourdonnaye.",
+   "Charles X tente alors l’épreuve de force avec **quatre ordonnances** fondées sur l’article 14 (datées du 25 juillet et publiées le 26) : suspension de la liberté de la presse, dissolution de la Chambre à peine élue, réduction du droit de vote aux grands propriétaires fonciers, nouvelles élections.",
+   "Charles X abdique le 2 août et s’exile en Angleterre."
+  ],
+  "chapitres": [
+   "Chapitre 1. La Restauration (1814-1830) : un compromis postrévolutionnaire progressivement défait"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Louis-Philippe",
+  "texte": [
+   "Depuis les années 1990, les historiens ont réhabilité le régime, Louis-Philippe et Guizot, en insistant sur ce qui fait entrer la France dans la **modernité** : consolidation de la politisation, y compris dans les campagnes, et véritable démarrage de l’industrialisation.",
+   "Le 31 juillet 1830, Louis-Philippe apparaît au balcon de l’Hôtel de Ville aux côtés de **La Fayette**, héros de 1789 et caution morale, tous deux enveloppés du drapeau tricolore, rétabli pour de bon.",
+   "Né en 1773, petit-cousin de Louis XVI, Louis-Philippe a combattu à Valmy dans l’armée révolutionnaire ; son père, Philippe Égalité, avait voté la mort du roi avant d’être guillotiné en 1793.",
+   "Louis-Philippe hésite entre deux tendances orléanistes : le **Mouvement** (Laffitte), qui veut aller vers une monarchie parlementaire, et la **Résistance** (Casimir Perier, Guizot), pour qui la Charte révisée est un aboutissement et non un point de départ.",
+   "Le 24, la capitale est soulevée ; Louis-Philippe abdique en faveur de son petit-fils et s’exile en Angleterre."
+  ],
+  "chapitres": [
+   "Chapitre 2. La monarchie de Juillet (1830-1848) : la France des notables, de la résistance à l’épuisement"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Guizot",
+  "texte": [
+   "Les **libéraux** (Guizot, Thiers, Augustin Thierry) défendent la Charte et regardent désormais vers la branche d’Orléans.",
+   "**François Guizot (1787-1874)**, historien et professeur à la Sorbonne suspendu sous la Restauration, incarne la bourgeoisie intellectuelle en ascension.",
+   "Guizot refuse d’élargir le cens, même aux « **capacités** » (professions instruites mais peu fortunées).",
+   "Guizot interdit le banquet parisien prévu le **22 février 1848**.",
+   "Guizot refuse l’adjonction des capacités, ces « avocats et médecins les moins distingués »."
+  ],
+  "chapitres": [
+   "Chapitre 1. La Restauration (1814-1830) : un compromis postrévolutionnaire progressivement défait",
+   "Chapitre 2. La monarchie de Juillet (1830-1848) : la France des notables, de la résistance à l’épuisement",
+   "Chapitre 9. Société bloquée, société mobile ? Notables, question sociale et classes moyennes"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Louis-Napoléon Bonaparte",
+  "texte": [
+   "Le régime affronte aussi les **légitimistes** (équipée de la duchesse de Berry en 1832) et les **bonapartistes** (tentatives de Louis-Napoléon à Strasbourg en 1836 et à Boulogne en 1840).",
+   "Le **10 décembre 1848**, **Louis-Napoléon Bonaparte** l’emporte avec **75 % des voix** face à Cavaignac, Ledru-Rollin, Raspail et Lamartine.",
+   "La Constitution de 1848 crée un président fort sans arbitrage entre les pouvoirs : Louis-Napoléon exploite cette faille.",
+   "Napoléon III veut fonder une dynastie : il épouse **Eugénie de Montijo** en 1853 et la naissance du prince impérial en 1856 marque sans doute l’apogée du régime.",
+   "L’**État**, et Napoléon III lui-même, influencé par le saint-simonisme, est un acteur central."
+  ],
+  "chapitres": [
+   "Chapitre 2. La monarchie de Juillet (1830-1848) : la France des notables, de la résistance à l’épuisement",
+   "Chapitre 3. La Deuxième République (1848-1851) : l’apprentissage de la démocratie de masse et sa fracture",
+   "Chapitre 4. Le Second Empire (1852-1870) : autorité, modernisation, libéralisation"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Thiers",
+  "texte": [
+   "Dès les années 1820, Augustin Thierry, Thiers et Guizot écrivent l’histoire de la Révolution pour comprendre le présent ; Tocqueville, dans *L’Ancien Régime et la Révolution*, montre comment l’absolutisme y a conduit.",
+   "Les **libéraux** (Guizot, Thiers, Augustin Thierry) défendent la Charte et regardent désormais vers la branche d’Orléans.",
+   "Thiers et une vingtaine de députés sont arrêtés à l’aube, puis 218 députés réunis pour proclamer la déchéance du président (article 68).",
+   "Thiers, président de la République par la loi Rivet (août 1871), se rallie : en novembre 1872, il déclare que « la République existe, elle est le gouvernement légal du pays ».",
+   "La **loi Thiers-Montalivet du 21 mai 1836**, « acte de naissance de la vicinalité », organise les chemins vicinaux et désenclave les campagnes."
+  ],
+  "chapitres": [
+   "Introduction. Penser le XIXe siècle français (1815-1914)",
+   "Chapitre 1. La Restauration (1814-1830) : un compromis postrévolutionnaire progressivement défait",
+   "Chapitre 3. La Deuxième République (1848-1851) : l’apprentissage de la démocratie de masse et sa fracture",
+   "Chapitre 5. La Troisième République (1870-1914) : installer et défendre la démocratie libérale",
+   "Chapitre 7. Le territoire aménagé : réseaux, paysages et villes transformées"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Gambetta",
+  "texte": [
+   "L’opposition investit ces espaces : salon de Marie d’Agoult, jeunes journaux (Clemenceau), procès Baudin où l’avocat **Gambetta** se révèle (1868), *La Lanterne* d’Henri Rochefort (100 000 exemplaires).",
+   "Le **plébiscite du 8 mai 1870** donne environ 7,3 millions de oui : l’Empire est « plus fort que jamais », reconnaît Gambetta.",
+   "Paris est assiégé à partir du 19 septembre ; **Gambetta**, sorti en ballon, lève depuis Tours quelque 600 000 hommes, mais les armées de province sont vaincues.",
+   "Gambetta lui lance qu’il devra « **se soumettre ou se démettre** ».",
+   "Gambetta salue en 1872, à Grenoble, les « **couches nouvelles** » : petite et moyenne bourgeoisie des fonctionnaires, officiers, pharmaciens, notaires, instituteurs, qui diffusent l’hygiène, la morale et les idéaux républicains."
+  ],
+  "chapitres": [
+   "Chapitre 4. Le Second Empire (1852-1870) : autorité, modernisation, libéralisation",
+   "Chapitre 5. La Troisième République (1870-1914) : installer et défendre la démocratie libérale",
+   "Chapitre 9. Société bloquée, société mobile ? Notables, question sociale et classes moyennes"
+  ]
+ },
+ {
+  "type": "personnage",
+  "nom": "Jules Ferry",
+  "texte": [
+   "Les républicains « **opportunistes** », qui veulent réaliser leur programme par étapes (Gambetta, **Jules Ferry**, président du Conseil en 1880-1881 et 1883-1885), gouvernent.",
+   "Pour Ferry, l’instruction est « **la plus grande des réformes sociales** ».",
+   "Les **lois Ferry** établissent la gratuité (1881), l’obligation de 6 à 13 ans et la laïcité des programmes (1882), avec le jeudi libre pour le catéchisme ; la **loi Goblet (1886)** laïcise le personnel.",
+   "Avec Ferry, la République conquiert les paysans en faisant l’éloge du petit propriétaire.",
+   "Le projet colonial est d’abord celui de **minorités** : Jules Ferry défend en 1885 le « devoir » des « races supérieures » face à Clemenceau ; le « parti colonial » d’Eugène Étienne, le Comité de l’Afrique française (1890), les milieux d’affaires et les sociétés de géographie le soutiennent."
+  ],
+  "chapitres": [
+   "Chapitre 5. La Troisième République (1870-1914) : installer et défendre la démocratie libérale",
+   "Chapitre 10. Religion, école et culture : sécularisation, question scolaire et naissance de la culture de masse",
+   "Chapitre 11. L’État, les libertés et la politisation des Français",
+   "Chapitre 12. Métropole et colonies : le siècle de la colonisation en débat"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "La révolution de 1848",
+  "texte": [
+   "Guizot interdit le banquet parisien prévu le **22 février 1848**.",
+   "Cette fois, les républicains ne laissent pas échapper « leur » révolution : Lamartine et ses collègues proclament la **République à l’Hôtel de Ville le 24 février 1848**.",
+   "Février 1848 résulte d’une crise mixte (Labrousse), du refus de la réforme électorale et d’une société plus politisée que son système électoral.",
+   "Le régime le plus éphémère du siècle (février 1848 - décembre 1851) est aussi une **expérience fondatrice**.",
+   "Exemple : « La Deuxième République : un échec ? » se traite en trois temps : les réalisations d’une République démocratique et sociale, les causes de l’échec, puis un « échec fécond » (suffrage universel irréversible, mémoire républicaine, leçons tirées en 1875)."
+  ],
+  "chapitres": [
+   "Chapitre 2. La monarchie de Juillet (1830-1848) : la France des notables, de la résistance à l’épuisement",
+   "Chapitre 3. La Deuxième République (1848-1851) : l’apprentissage de la démocratie de masse et sa fracture",
+   "Méthode. La dissertation d’histoire contemporaine sur le XIXe siècle"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "Le coup d’État du 2 décembre 1851",
+  "texte": [
+   "Pour les libéraux, c’est un « coup d’État royal ».",
+   "Au matin du **2 décembre 1851**, anniversaire d’Austerlitz, des affiches annoncent la **dissolution de l’Assemblée**, l’état de siège, le **rétablissement du suffrage universel** et une nouvelle constitution, pour « fermer l’ère des révolutions ».",
+   "Le **plébiscite des 20-21 décembre 1851** approuve le coup d’État par environ 7,5 millions de « oui ».",
+   "Le coup d’État de 1851 révèle la **politisation des campagnes** (résistance du Midi).",
+   "Né d’un coup d’État, l’« **attentat de décembre** » selon Gambetta, et achevé par l’une des pires défaites de l’histoire de France, le Second Empire a longtemps été réduit à ces deux images."
+  ],
+  "chapitres": [
+   "Chapitre 1. La Restauration (1814-1830) : un compromis postrévolutionnaire progressivement défait",
+   "Chapitre 3. La Deuxième République (1848-1851) : l’apprentissage de la démocratie de masse et sa fracture",
+   "Chapitre 4. Le Second Empire (1852-1870) : autorité, modernisation, libéralisation"
+  ]
+ },
+ {
+  "type": "evenement",
+  "nom": "La Commune de Paris",
+  "texte": [
+   "Un **Conseil de la Commune** est élu le 26 mars : il expérimente une forme de **démocratie directe** et de défense des « petits ».",
+   "Lors de la **Semaine sanglante (21-28 mai 1871)**, l’armée de Mac-Mahon reprend Paris.",
+   "Paradoxalement, l’écrasement de la Commune rassure les possédants : la République se montre capable de **défendre l’ordre social** et n’est plus synonyme de révolution sociale.",
+   "La République est désormais aux républicains : retour des Chambres à Paris, *Marseillaise* hymne national (1879), **14 juillet** fête nationale (1880), amnistie des communards (1880).",
+   "Les grèves de la fin des années 1860 culminent dans la **Commune** et la Semaine sanglante, où les chefs militaires veulent « purger Paris » de ses classes dangereuses (Robert Tombs)."
+  ],
+  "chapitres": [
+   "Chapitre 5. La Troisième République (1870-1914) : installer et défendre la démocratie libérale",
+   "Chapitre 9. Société bloquée, société mobile ? Notables, question sociale et classes moyennes"
+  ],
+  "date": "21-28 mai 1871"
+ },
+ {
+  "type": "evenement",
+  "nom": "L’affaire Dreyfus",
+  "texte": [
+   "Retenir **1898-1899**, c’est souligner l’affaire Dreyfus et l’esprit fin de siècle.",
+   "En 1894, le capitaine **Alfred Dreyfus**, officier juif et alsacien, est condamné pour espionnage au profit de l’Allemagne et déporté en Guyane.",
+   "Rejugé à Rennes, Dreyfus est de nouveau condamné avec circonstances atténuantes (1899), gracié, puis réhabilité en 1906.",
+   "Les crises (boulangisme, Panama, anarchisme, **affaire Dreyfus**) déplacent le nationalisme à droite et provoquent la défense républicaine.",
+   "**Dreyfusards / antidreyfusards** : Camps opposés dans l’Affaire : primauté des droits de l’individu contre primauté de l’armée et de la nation."
+  ],
+  "chapitres": [
+   "Introduction. Penser le XIXe siècle français (1815-1914)",
+   "Chapitre 5. La Troisième République (1870-1914) : installer et défendre la démocratie libérale"
+  ],
+  "date": "1894"
+ },
+ {
+  "type": "evenement",
+  "nom": "La loi de 1905",
+  "texte": [
+   "À leur gauche, les **radicaux** (Clemenceau) défendent le programme de Belleville (1869) : impôt sur le revenu, séparation des Églises et de l’État, suppression du Sénat et de la présidence.",
+   "La **loi du 9 décembre 1905** de **séparation des Églises et de l’État** garantit la liberté de conscience et le libre exercice des cultes, mais la République « ne reconnaît, ne salarie ni ne subventionne aucun culte » ; les biens sont confiés à des associations cultuelles.",
+   "La République radicale réalise la **séparation des Églises et de l’État (1905)**, tandis que partis et syndicats se structurent."
+  ],
+  "chapitres": [
+   "Chapitre 5. La Troisième République (1870-1914) : installer et défendre la démocratie libérale"
+  ],
+  "date": "1905"
+ },
+ {
+  "type": "evenement",
+  "nom": "La conquête de l’Algérie",
+  "texte": [
+   "C’est aussi le temps de la conquête de l’Algérie, traitée au chapitre colonial.",
+   "La **conquête de l’Algérie (1830)**, lancée par la Restauration finissante, s’explique à la fois par la rivalité franco-britannique en Méditerranée, un contentieux financier avec la régence d’Alger, dépendante de l’Empire ottoman, et la volonté de détourner l’attention de l’opinion.",
+   "La monarchie de Juillet poursuit la conquête, avec ses violences extrêmes : action de **Bugeaud**, « **enfumades** » des grottes du Dahra par le colonel Pélissier (1845).",
+   "Après 1848, l’**Algérie** est considérée comme partie intégrante du territoire : trois départements à administration civile et des territoires gérés par l’armée.",
+   "Deux temps : abolition de 1848 et conquête de l’Algérie (1830-1870) ; **nouvel impérialisme** après 1880."
+  ],
+  "chapitres": [
+   "Chapitre 2. La monarchie de Juillet (1830-1848) : la France des notables, de la résistance à l’épuisement",
+   "Chapitre 12. Métropole et colonies : le siècle de la colonisation en débat"
+  ],
+  "date": "1830"
+ },
+ {
+  "type": "evenement",
+  "nom": "L’abolition de l’esclavage (1848)",
+  "texte": [
+   "Les mesures se succèdent dans l’urgence, sous la double pression des socialistes et du peuple parisien, souvent plus symboliques qu’appliquées : abolition de la **peine de mort en matière politique** (26 février), liberté totale de la presse et de réunion, **suffrage universel masculin** (décret du 2 mars, organisé le 5 mars) qui fait passer le corps électoral à environ **9 millions** d’hommes de 21 ans justifiant de six mois de résidence, ouverture de la Garde nationale à tous (8 mars) et **abolition de l’esclavage** dans les colonies (27 avril), à l’initiative de **Victor Schœlcher**, sous-secrétaire d’État à la Marine.",
+   "1848 : suffrage universel masculin (environ 9 millions d’électeurs), abolition de l’esclavage, droit au travail : une **expérience fondatrice** de démocratisation.",
+   "Le **décret du 27 avril 1848**, inspiré par **Victor Schœlcher**, abolit l’esclavage et fait des « nouveaux libres » des citoyens.",
+   "Exemple : en 1848, suffrage universel masculin et abolition de l’esclavage ; mais l’Algérie, puis l’indigénat, montrent les limites de l’émancipation."
+  ],
+  "chapitres": [
+   "Chapitre 3. La Deuxième République (1848-1851) : l’apprentissage de la démocratie de masse et sa fracture",
+   "Chapitre 12. Métropole et colonies : le siècle de la colonisation en débat"
+  ]
+ }
+];
+// ZOOM-FIN
