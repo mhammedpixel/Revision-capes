@@ -39,154 +39,154 @@ window.AUDIO = {
  ],
  "h1": [
   {
-   "titre": "Introduction. La Grèce classique",
+   "titre": "La Grèce classique · avec l’introduction",
    "duree": "2 min",
    "fichier": "h1-00.mp3"
   },
   {
-   "titre": "Chapitre 1. Grecs et Perses",
+   "titre": "Grecs et Perses · avec le chapitre 1",
    "duree": "4 min",
    "fichier": "h1-01.mp3"
   },
   {
-   "titre": "Chapitre 2. La pentékontaétie, ou Athènes entre deux guerres",
+   "titre": "La pentékontaétie, ou Athènes entre deux guerres · avec le chapitre 2",
    "duree": "4 min",
    "fichier": "h1-02.mp3"
   },
   {
-   "titre": "Chapitre 3. La guerre du Péloponnèse",
+   "titre": "La guerre du Péloponnèse · avec le chapitre 3",
    "duree": "4 min",
    "fichier": "h1-03.mp3"
   },
   {
-   "titre": "Chapitre 4. Citoyens et non-citoyens à Athènes",
+   "titre": "Citoyens et non-citoyens à Athènes · avec le chapitre 10",
    "duree": "4 min",
    "fichier": "h1-04.mp3"
   },
   {
-   "titre": "Chapitre 5. Citoyens et non-citoyens à Sparte, en Crète, en Béotie et en Thessalie",
+   "titre": "Citoyens et non-citoyens à Sparte, en Crète, en Béotie et en Thessalie · avec le chapitre 10",
    "duree": "4 min",
    "fichier": "h1-05.mp3"
   },
   {
-   "titre": "Chapitre 6. L'évolution démocratique à Athènes",
+   "titre": "L'évolution démocratique à Athènes · avec le chapitre 10",
    "duree": "4 min",
    "fichier": "h1-06.mp3"
   },
   {
-   "titre": "Chapitre 7. L'évolution culturelle au cinquième siècle",
+   "titre": "L'évolution culturelle au cinquième siècle · avec le chapitre 15",
    "duree": "4 min",
    "fichier": "h1-07.mp3"
   },
   {
-   "titre": "Chapitre 8. Bilan du cinquième siècle",
+   "titre": "Bilan du cinquième siècle · avec le chapitre 3",
    "duree": "2 min",
    "fichier": "h1-08.mp3"
   },
   {
-   "titre": "Chapitre 9. L'hégémonie de Sparte, de la victoire à la paix d'Antalcidas",
+   "titre": "L'hégémonie de Sparte, de la victoire à la paix d'Antalcidas · avec le chapitre 4",
    "duree": "2 min",
    "fichier": "h1-09.mp3"
   },
   {
-   "titre": "Chapitre 10. La fin de l'hégémonie spartiate, de la paix d'Antalcidas à Leuctres",
+   "titre": "La fin de l'hégémonie spartiate, de la paix d'Antalcidas à Leuctres · avec le chapitre 4",
    "duree": "2 min",
    "fichier": "h1-10.mp3"
   },
   {
-   "titre": "Chapitre 11. L'hégémonie de Thèbes",
+   "titre": "L'hégémonie de Thèbes · avec le chapitre 5",
    "duree": "2 min",
    "fichier": "h1-11.mp3"
   },
   {
-   "titre": "Chapitre 12. L'ascension de Philippe de Macédoine",
+   "titre": "L'ascension de Philippe de Macédoine · avec le chapitre 6",
    "duree": "2 min",
    "fichier": "h1-12.mp3"
   },
   {
-   "titre": "Chapitre 13. L'établissement de la domination macédonienne en Grèce",
+   "titre": "L'établissement de la domination macédonienne en Grèce · avec le chapitre 6",
    "duree": "2 min",
    "fichier": "h1-13.mp3"
   },
   {
-   "titre": "Chapitre 14. La conquête de l'Orient par Alexandre",
+   "titre": "La conquête de l'Orient par Alexandre · avec le chapitre 6",
    "duree": "2 min",
    "fichier": "h1-14.mp3"
   },
   {
-   "titre": "Chapitre 15. La Grèce d'Occident au quatrième siècle",
+   "titre": "La Grèce d'Occident au quatrième siècle · avec le chapitre 7",
    "duree": "2 min",
    "fichier": "h1-15.mp3"
   },
   {
-   "titre": "Chapitre 16. Sociétés et économies en Grèce au quatrième siècle",
+   "titre": "Sociétés et économies en Grèce au quatrième siècle · avec le chapitre 14",
    "duree": "3 min",
    "fichier": "h1-16.mp3"
   },
   {
-   "titre": "Chapitre 17. Institutions et vie politique au quatrième siècle",
+   "titre": "Institutions et vie politique au quatrième siècle · avec le chapitre 10",
    "duree": "3 min",
    "fichier": "h1-17.mp3"
   },
   {
-   "titre": "Chapitre 18. Réflexion politique, monarchie et formes au-delà de la cité",
+   "titre": "Réflexion politique, monarchie et formes au-delà de la cité · avec le chapitre 10",
    "duree": "2 min",
    "fichier": "h1-18.mp3"
   },
   {
-   "titre": "Chapitre 19. Religion et culture grecques au quatrième siècle",
+   "titre": "Religion et culture grecques au quatrième siècle · avec le chapitre 15",
    "duree": "3 min",
    "fichier": "h1-19.mp3"
   }
  ],
  "h2": [
   {
-   "titre": "Introduction. La fin de la République romaine, un succès et une tragédie",
+   "titre": "La fin de la République romaine, un succès et une tragédie · avec l’introduction",
    "duree": "2 min",
    "fichier": "h2-00.mp3"
   },
   {
-   "titre": "Chapitre 1. La cité de Rome à la fin du troisième siècle",
+   "titre": "La cité de Rome à la fin du troisième siècle · avec le chapitre 1",
    "duree": "4 min",
    "fichier": "h2-01.mp3"
   },
   {
-   "titre": "Chapitre 2. La puissance de Rome à l'issue de la deuxième guerre punique",
+   "titre": "La puissance de Rome à l'issue de la deuxième guerre punique · avec le chapitre 2",
    "duree": "4 min",
    "fichier": "h2-02.mp3"
   },
   {
-   "titre": "Chapitre 3. Les enjeux de la conquête",
+   "titre": "Les enjeux de la conquête · avec le chapitre 2",
    "duree": "4 min",
    "fichier": "h2-03.mp3"
   },
   {
-   "titre": "Chapitre 4. Les nouveaux équilibres économiques et sociaux",
+   "titre": "Les nouveaux équilibres économiques et sociaux · avec le chapitre 2",
    "duree": "4 min",
    "fichier": "h2-04.mp3"
   },
   {
-   "titre": "Chapitre 5. Réformes et pratiques politiques nouvelles : les Gracques",
+   "titre": "Réformes et pratiques politiques nouvelles : les Gracques · avec le chapitre 3",
    "duree": "4 min",
    "fichier": "h2-05.mp3"
   },
   {
-   "titre": "Chapitre 6. Les premiers grands imperatores : Marius et Sylla",
+   "titre": "Les premiers grands imperatores : Marius et Sylla · avec le chapitre 3",
    "duree": "4 min",
    "fichier": "h2-06.mp3"
   },
   {
-   "titre": "Chapitre 7. Pompée ou le faux équilibre",
+   "titre": "Pompée ou le faux équilibre · avec le chapitre 3",
    "duree": "4 min",
    "fichier": "h2-07.mp3"
   },
   {
-   "titre": "Chapitre 8. César ou la naissance de la monarchie",
+   "titre": "César ou la naissance de la monarchie · avec le chapitre 3",
    "duree": "4 min",
    "fichier": "h2-08.mp3"
   },
   {
-   "titre": "Chapitre 9. Les dernières guerres civiles, de 44 à 31",
+   "titre": "Les dernières guerres civiles, de 44 à 31 · avec le chapitre 3",
    "duree": "4 min",
    "fichier": "h2-09.mp3"
   }

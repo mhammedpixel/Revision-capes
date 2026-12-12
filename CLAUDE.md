@@ -16,6 +16,7 @@ Site statique (HTML, CSS, JavaScript, sans build) publié sur GitHub Pages. Tout
 ### Format
 
 - `lecons` : liste de chapitres `{ titre, texte: [paragraphes], points?: [..], parties?: [{titre, texte, points?}], retenir?: [..], notions?: [{mot, def}], chrono?: [{date, evt}], auteurs?: [..], encadre?: {titre, texte}, encadres?: [{titre, texte}] }`. Un sommaire est généré automatiquement.
+- Chronologie : l'onglet range les `chrono` par année. Avant J.-C., mettre `avjc: true` dans `CONTENU.<id>` (thème entièrement avant notre ère) ou écrire « av. J.-C. » dans la date ; un repère peut aussi porter `annee` (nombre, négatif avant J.-C.) pour forcer le classement (ex. Rome, qui mêle les deux ères).
 - `quiz` : liste de `{ q, choix: [..], bonne: index (à partir de 0), expl }`. Vrai ou faux : `choix: ["Vrai", "Faux"]`.
 - `exercices` : liste d'objets avec un `type` :
   - `chrono` : `items: [{date, evt}]` **dans l'ordre correct** (le site les mélange).

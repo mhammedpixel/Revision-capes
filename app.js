@@ -363,11 +363,18 @@ function resumeDe(d, L) {
   if (!best.s || plain(best.s).toLowerCase() === plain(d.evt).toLowerCase()) return "";
   return best.s.length > 260 ? best.s.slice(0, best.s.lastIndexOf(" ", 250)) + "…" : best.s;
 }
+// clé de tri d'un repère : `annee` (négative avant J.-C.) si elle est donnée, sinon l'année lue dans la date,
+// comptée avant J.-C. si le thème a `avjc: true` ou si la date contient « av. »
+const anneeTri = (d, c) => {
+  if (typeof d.annee === "number") return d.annee;
+  const y = year(d.date);
+  return y !== 9999 && (/\bav\./.test(d.date) || (c.avjc && !/\bapr\./.test(d.date))) ? -y : y;
+};
 function chronoPage(t, c) {
   const seen = new Set(), items = [];
   (c.lecons || []).forEach((l, i) => (l.chrono || []).forEach(d => {
     const k = d.date + "|" + d.evt;
-    if (!seen.has(k)) { seen.add(k); items.push({ date: d.date, evt: d.evt, resume: d.resume, y: year(d.date), ch: i, n: items.length }); }
+    if (!seen.has(k)) { seen.add(k); items.push({ date: d.date, evt: d.evt, resume: d.resume, y: anneeTri(d, c), ch: i, n: items.length }); }
   }));
   items.sort((a, b) => a.y - b.y || a.n - b.n);
   const L = c.lecons || [];
